@@ -3198,11 +3198,11 @@
     "id": "priv-osakaseiko",
     "name": "大阪星光学院高等学校",
     "website": "http://www.osakaseiko.ac.jp/",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 3,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error [Errno -3] Temporary failure in name resolution>）"
+    "note": ""
   },
   {
     "id": "priv-osakaseiryo",
@@ -3510,11 +3510,39 @@
     "id": "priv-hs-fuksi-kagk-u",
     "name": "関西福祉科学大学高等学校",
     "website": "http://www.hs.fuksi-kagk-u.ac.jp",
-    "reached": false,
-    "pages": 0,
-    "events": [],
-    "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "reached": true,
+    "pages": 4,
+    "events": [
+      {
+        "date": "2026-11-28",
+        "label": "入試説明会",
+        "reservation": "required",
+        "confidence": "high",
+        "source": "https://www.hs.fuksi-kagk-u.ac.jp/open-campus_top/",
+        "evidence": "要予約 2026年12月20日（日） 要予約 三重県 学校・入試説明会 2026年11月28日（土） 要予約 全コース 名張産業振興センター アスピア 10：00～11：00 文化祭 2026年9月19日（土） 要予約 終了しました。 全コ"
+      },
+      {
+        "date": "2026-12-05",
+        "label": "入試説明会",
+        "reservation": "required",
+        "confidence": "high",
+        "source": "https://www.hs.fuksi-kagk-u.ac.jp/open-campus_top/",
+        "evidence": "予約 全コース 2026年11月15日（日） 要予約 学校・入試説明会 2026年8月23日（日） 要予約 終了しました。 全コース 本校 10：00～12：30 2026年11月1日（日） 要予約 2026年12月5日（土） 要予約 2026年12月20日（日） 要予約 三重県 学校・入試説明会 2026年11月28"
+      },
+      {
+        "date": "2026-12-20",
+        "label": "入試説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.hs.fuksi-kagk-u.ac.jp/topics/news/2026/11/15/29692/",
+        "evidence": "い体験講座となりました。 &nbsp; &nbsp; 学校・入試説明会 １２月５日（土）、１２月２０日（日） （ともに10：00～12：30） に実施します。 たくさんのご来校お待ちしております。 前の記事へ トピックス一覧へ トピックスカテゴリー"
+      }
+    ],
+    "apply": {
+      "url": "https://mirai-compass.net/usr/fkskgkuh/event/evtIndex.jsf",
+      "label": "申込フォーム"
+    },
+    "note": ""
   },
   {
     "id": "priv-sis-kwansei",
@@ -3727,7 +3755,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://koubun.ed.jp/exp/guidance/",
-        "evidence": "費について直接聞きたい！ FOR PARENTS 保護者対象説明会 11/21 （土） 10:00〜 受付終了しました 11/28 （土） 10:00〜 予約受付中 学校の特色や入試情報など、 受験生の保護者向けの内容をご説明します。 ［内容］ 全体説明会 学校概要 入試概要"
+        "evidence": "費について直接聞きたい！ FOR PARENTS 保護者対象説明会 11/21 （土） 10:00〜 受付終了しました 11/28 （土） 10:00〜 受付終了しました 学校の特色や入試情報など、 受験生の保護者向けの内容をご説明します。 ［内容］ 全体説明会 学校概要 入試"
       },
       {
         "date": "2026-12-05",
@@ -3766,11 +3794,23 @@
     "id": "priv-nevers-hs",
     "name": "香里ヌヴェール学院高等学校",
     "website": "http://www.seibo.ed.jp/nevers-hs/",
-    "reached": false,
-    "pages": 0,
-    "events": [],
-    "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "reached": true,
+    "pages": 4,
+    "events": [
+      {
+        "date": "2026-12-05",
+        "label": "入試説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.seibo.ed.jp/nevers-hs/shs_exam/21137.php",
+        "evidence": "！ 2026.11.25 高校入試説明会 第１部満員御礼！ １２月５日（土）に今年度最後の高校入試説明会を実施します。 近年の出題傾向や、出願についての説明を行います。 また、希望者対象の個別相談も併せて実施します。 来場者には昨年度の過去問を"
+      }
+    ],
+    "apply": {
+      "url": "https://mirai-compass.net/usr/oskonvrh/event/evtIndex.jsf",
+      "label": "申込フォーム"
+    },
+    "note": ""
   },
   {
     "id": "priv-kohs",
@@ -3784,13 +3824,13 @@
         "label": "プレテスト",
         "reservation": null,
         "confidence": "high",
-        "source": "https://www.kohs.ed.jp/topics/39644/",
-        "evidence": "まして】 TOPICS 中学NEWS 中学入試情報 ⁡ 明日11月28日（土）は「第3回プレテスト＆学校説明会」を開催いたします！📢 お申し込みいただいた皆さまのご来校を、教職員一同、心よりお待ちしております😌🏫 ⁡ Instagramで"
+        "source": "https://www.kohs.ed.jp/topics/39646/",
+        "evidence": "ト＆学校説明会】 TOPICS 中学NEWS 中学入試情報 11月28日（土）に「第3回プレテスト＆学校説明会」を開催しました！📝 緊張しながらも、集中してテストに取り組んでおられる受験生の皆さんの様子が伺えました✍️😌 また、プレテスト"
       },
       {
         "date": "2026-12-05",
         "label": "学校説明会",
-        "reservation": "required",
+        "reservation": null,
         "confidence": "high",
         "source": "https://www.kohs.ed.jp/information/38416/",
         "evidence": "受付中 高校・学校説明会（12/5,12/19） 受付中 12月5日（土）・12月19日（土） に学校説明会を開催いたします（※すべて午前10時より開始です）。 学校説明会では学校紹介、入試や募集要項について説明を行います。そのあとは自由に校内見学"
@@ -3928,11 +3968,11 @@
     "id": "priv-hs",
     "name": "樟蔭高等学校",
     "website": "http://www.osaka-shoin.ac.jp/hs",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 1,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error [Errno -3] Temporary failure in name resolution>）"
+    "note": ""
   },
   {
     "id": "priv-highs-josho",
@@ -3962,20 +4002,8 @@
     "website": "https://www.keiko.josho.ac.jp",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-11-28",
-        "label": "説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.keiko.josho.ac.jp/",
-        "evidence": "2027年度教員募集 2026/11/18 受験生（高校） 11/28（土）高校説明会（午前）について 2026/02/21 卒業生 「ようこそ先輩！未来トーク」講師登録について もっと見る News すべて 全校 中学校 高"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/jskeikoh/event/evtIndex.jsf",
-      "label": "申込フォーム"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -4130,7 +4158,7 @@
     "pages": 0,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error [Errno -3] Temporary failure in name resolution>）"
+    "note": "robots.txt で拒否"
   },
   {
     "id": "priv-seimei-gakuin",
@@ -4183,7 +4211,15 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://senshin-gakuen.jp/",
-        "evidence": "第20回「保育フェスタ」 入試情報 入試イベント お知らせ 2026年10月18日（日） 11/28（土）「第４回オープンスクール」開催予定！ 学校生活 お知らせ 2026年6月26日（金） 漫画『恋せよまやかし天使ども』アニメ化決定！ 一覧を見る - 宣真高校公式 S"
+        "evidence": "P NEWS 一覧を見る 入試情報 入試イベント お知らせ 2026年11月28日（土） 第４回オープンスクールが開催されました！ 学校生活 お知らせ 2026年6月26日（金） 漫画『恋せよまやかし天使ども』アニメ化決定！ 一覧を見る - 宣真高校公"
+      },
+      {
+        "date": "2026-12-12",
+        "label": "オープンスクール",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://senshin-gakuen.jp/os261128/",
+        "evidence": "りがとうございました！ 次回は今年最後の入試イベント「第５回オープンスクール」、１２月１２日（土）１０：００スタートです。皆さまのご予約をお待ちしております。 だんだんと寒くなってまいりましたね。 風邪などをひかれませんよう、体調に気をつ"
       }
     ],
     "apply": {
@@ -4297,23 +4333,40 @@
         "confidence": "high",
         "source": "https://www.tokai-gyosei.ed.jp/",
         "evidence": "oseiの雰囲気を体験してみませんか？ 入試イベント 高校 2026/11/28（土） 入試説明会 要予約 校長のひと息だより 学びの意味、これからの教育、そして子どもたちに伝えたいこと。校長としての思いや考えを、折々の出来事とともに発信"
+      },
+      {
+        "date": "2026-12-01",
+        "label": "個別相談会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.tokai-gyosei.ed.jp/",
+        "evidence": "1.28 イベント お知らせ 中等部 入試 高校 受験直前 個別相談会（12月1日（火）～12日（土））開催のお知らせ 2026.11.28 イベント 入試 高校 高校入試説明会を実施しました。 2026.11.21 イベント"
       }
     ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/tgyoseih/event/evtIndex.jsf",
-      "label": "申し込みはこちら"
-    },
+    "apply": null,
     "note": ""
   },
   {
     "id": "priv-kori-doshisha",
     "name": "同志社香里高等学校",
     "website": "http://www.kori.doshisha.ac.jp",
-    "reached": false,
-    "pages": 0,
-    "events": [],
-    "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "reached": true,
+    "pages": 4,
+    "events": [
+      {
+        "date": "2027-01-16",
+        "label": "個別相談会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.kori.doshisha.ac.jp/exa/",
+        "evidence": "報・イベント］ 2026.09.19 2026秋のオンライン個別相談会のお知らせ 一覧を見る 2027年度入試日程・募集人員 日 程 募集人員 中 学 校 前期 2027年1月16日(土) 後期 2027年1月18日(月) 前期 約190名(男子約95名 女子約95名) *内部進学者を含む 後期 約50名(男子約25名"
+      }
+    ],
+    "apply": {
+      "url": "https://www.kori.doshisha.ac.jp/news/20260607_ocs2/",
+      "label": "［入試情報・イベント］ 2026.05.16 6/7 (日)第2回春のオープンキ"
+    },
+    "note": ""
   },
   {
     "id": "priv-okazakitoho",
@@ -4392,17 +4445,45 @@
     "pages": 0,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error [Errno 101] Network is unreachable>）"
+    "note": "robots.txt で拒否"
   },
   {
     "id": "priv-baika-jh",
     "name": "梅花高等学校",
     "website": "http://www.baika-jh.ed.jp",
-    "reached": false,
-    "pages": 0,
-    "events": [],
-    "apply": null,
-    "note": "取得できず（timed out）"
+    "reached": true,
+    "pages": 4,
+    "events": [
+      {
+        "date": "2026-12-05",
+        "label": "プレテスト",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.baika-jh.ed.jp/junior-high-school/exam/infosession/",
+        "evidence": "6年生対象 詳細 WEB お申し込み 申し込み受付中 第３回プレテスト（国語・算数・英語） 日時 12/5（土） 対象 小学6年生対象 詳細 WEB お申し込み 申し込み受付中 個別相談会 日時 12/16（水）～12/24（木） ※12/20（日）を"
+      },
+      {
+        "date": "2026-12-12",
+        "label": "入試説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.baika-jh.ed.jp/high-school/exam/infosession/",
+        "evidence": "保護者対象 詳細 WEB お申し込み 申し込み受付中 第2回入試説明会（入試問題解説会） 日時 12/12（土） 対象 中学3年生、保護者対象 詳細 WEB お申し込み 申し込み受付中 個別相談会 日時 12/16（水）～12/24（木） ※12/20"
+      },
+      {
+        "date": "2026-12-16",
+        "label": "個別相談会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.baika-jh.ed.jp/high-school/exam/infosession/",
+        "evidence": "年生、保護者対象 詳細 WEB お申し込み 申し込み受付中 個別相談会 日時 12/16（水）～12/24（木） ※12/20（日）をのぞく 対象 中学3年生、保護者対象 詳細 WEB お申し込み 12/1~お申し込み開始 申し込み受"
+      }
+    ],
+    "apply": {
+      "url": "https://www.baika-jh.ed.jp/contact/form4/",
+      "label": "申し込み受付中"
+    },
+    "note": ""
   },
   {
     "id": "priv-hagoromo-gakuen",
@@ -4572,20 +4653,12 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-11-28",
-        "label": "入試説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.meisei.ed.jp/news/2026/11/912_1_82210_00.html",
-        "evidence": "11/28(土) 第３回 中学校入試説明会［11/7(土)10 : 00受付開始］ | 大阪明星学園 明星中学校・明星高等学校 メニュー 最新情報 学園情報 理事長・学校長挨拶 明星"
-      },
-      {
         "date": "2026-12-05",
         "label": "入試説明会",
         "reservation": null,
         "confidence": "high",
         "source": "http://www.meisei.ed.jp/",
-        "evidence": "2026年） 高校入試『 英語リスニング問題の音源公開 』 2026.11.6 12/5(土) 第2回 高等学校入試説明会［11/14(土)10 : 00受付開始］ 2026.11.2 11/28(土) 第３回 中学校入試説明会［11/7(土)10 : 00受付"
+        "evidence": "2026年） 高校入試『 英語リスニング問題の音源公開 』 2026.11.6 12/5(土) 第2回 高等学校入試説明会［11/14(土)10 : 00受付開始］ 2026.10.29 明星同窓会総会のご案内 ABOUT SCHOOL LIFE 学校生活を知る"
       }
     ],
     "apply": {
@@ -4638,21 +4711,33 @@
     "id": "priv-tondabayashi",
     "name": "利晶学園高等学校",
     "website": "http://www.hatsushiba.ed.jp/tondabayashi/",
-    "reached": false,
-    "pages": 0,
-    "events": [],
-    "apply": null,
-    "note": "取得できず（<urlopen error [Errno 101] Network is unreachable>）"
+    "reached": true,
+    "pages": 4,
+    "events": [
+      {
+        "date": "2026-11-28",
+        "label": "個別相談会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.rishogakuen.ed.jp/tondabayashi/nyushi-jh/event/",
+        "evidence": ") 0:00 ～ 11月25日(水) 17：00 開催日時 2026年 11 月 28 日(土) 9：00 開催場所 富田林 すばるホール 詳細はこちら 最終個別相談会 申込期間 11月5日(木) 0:00 ～ 12月2日(水) 17：00 開催日時 2026年 12 月 5 日(土) 9：00 開催場所"
+      }
+    ],
+    "apply": {
+      "url": "https://mirai-compass.net/usr/htndbysj/event/evtIndex.jsf",
+      "label": "申込フォーム"
+    },
+    "note": ""
   },
   {
     "id": "priv-hatsushiba-ritsumeikan",
     "name": "利晶学園大阪立命館高等学校",
     "website": "http://www.hatsushiba.ed.jp/ritsumeikan/",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 4,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error [Errno 101] Network is unreachable>）"
+    "note": ""
   },
   {
     "id": "priv-riseisha",
