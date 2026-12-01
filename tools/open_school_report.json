@@ -2025,7 +2025,7 @@
     "name": "大阪府立農芸高等学校",
     "website": "https://osaka-nougei.ed.jp/",
     "reached": true,
-    "pages": 4,
+    "pages": 3,
     "events": [
       {
         "date": "2026-12-19",
@@ -2341,8 +2341,20 @@
     "website": "https://sano-h.ed.jp/",
     "reached": true,
     "pages": 4,
-    "events": [],
-    "apply": null,
+    "events": [
+      {
+        "date": "2027-01-16",
+        "label": "オープンスクール",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://sano-h.ed.jp/topics/page-8084/",
+        "evidence": "めました 2026.12.01 投稿者： hp_admin 1月16日(土)開催予定のオープンスクールの申込受付をはじめました。 こちら から内容をご確認ください。 申込期間：12月1日(火)～12月18日(金)予定 PREV 令和９年度募集"
+      }
+    ],
+    "apply": {
+      "url": "https://sano-h.ed.jp/topics/page-8084/",
+      "label": "オープンスクール冬の申込受付をはじめました 2026.12.01"
+    },
     "note": ""
   },
   {
@@ -2613,16 +2625,32 @@
     "pages": 3,
     "events": [
       {
+        "date": "2026-12-01",
+        "label": "学校説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://minoh-high-school.com/blog/?p=11796",
+        "evidence": "うございます。 参加人数に若干の余裕がございますので、第２回学校説明会の追加募集を下記の日程でおこないます。 2026年12月1日（火） 10:15 ～ 2026年12月9日(水) 12:00 定数になり次第、募集を締め切らせていただきますので、ご了承ください。 申し込みは下"
+      },
+      {
+        "date": "2026-12-10",
+        "label": "学校説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://minoh-high-school.com/blog/?p=11796",
+        "evidence": "込み確認のメールをお送りします。（追加で申し込みされた方は、12月10日(木)までに登録確認メールを送ります。） 【学校説明会に関する質問】 その他、学校説明会に関するご質問やご不明な点等がございましたら、以下のリンクよりお問い合わせ内容をご入力ください。担当者より"
+      },
+      {
         "date": "2026-12-12",
         "label": "学校説明会",
         "reservation": "required",
         "confidence": "high",
-        "source": "https://minoh-high-school.com/blog/?p=11782",
-        "evidence": "学校説明会 申し込みForm」よりお申込みください。 第2回学校説明会 【日程】：2026年12月12日（土） 【場所】：大阪府立 箕面高等学校 【対象】：中学生の生徒およびその保護者 ※生徒１名につき保護者１名まで 【定員】：1200名 （※）先着"
+        "source": "https://minoh-high-school.com/blog/?p=11796",
+        "evidence": "、12月10日(木)までに登録確認メールを送ります。 第2回学校説明会 【日程】：2026年12月12日（土） 【場所】：大阪府立 箕面高等学校 【対象】：中学生の生徒およびその保護者 ※生徒１名につき保護者１名まで 【定員】：1200名 （※）先着"
       }
     ],
     "apply": {
-      "url": "https://forms.gle/KUX5yfp4ebKUaLP16",
+      "url": "https://forms.gle/khAwE6Y1A5L9aZUL8",
       "label": "申込フォーム"
     },
     "note": ""
@@ -2985,14 +3013,6 @@
     "reached": true,
     "pages": 4,
     "events": [
-      {
-        "date": "2026-11-30",
-        "label": "個別相談会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.kokusai-h.oiu.ed.jp/high/event/",
-        "evidence": "試説明会 国際バカロレアコース入試説明会 （終了しました） 11月30日（月）～ 高校個別相談会 11/25（水）から予約開始いたします。 予約ページにて、現在お申込み受付中のイベントが表示されます。 なお、校内イベントのお申込みには、"
-      },
       {
         "date": "2026-12-12",
         "label": "個別相談会",
@@ -4198,20 +4218,8 @@
     "website": "http://www.kori.doshisha.ac.jp",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2027-01-16",
-        "label": "個別相談会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.kori.doshisha.ac.jp/exa/",
-        "evidence": "報・イベント］ 2026.09.19 2026秋のオンライン個別相談会のお知らせ 一覧を見る 2027年度入試日程・募集人員 日 程 募集人員 中 学 校 前期 2027年1月16日(土) 後期 2027年1月18日(月) 前期 約190名(男子約95名 女子約95名) *内部進学者を含む 後期 約50名(男子約25名"
-      }
-    ],
-    "apply": {
-      "url": "https://www.kori.doshisha.ac.jp/news/20260607_ocs2/",
-      "label": "［入試情報・イベント］ 2026.05.16 6/7 (日)第2回春のオープンキ"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -4287,11 +4295,39 @@
     "id": "priv-naniwa",
     "name": "浪速高等学校",
     "website": "http://www.naniwa.ed.jp/",
-    "reached": false,
-    "pages": 0,
-    "events": [],
-    "apply": null,
-    "note": "robots.txt で拒否"
+    "reached": true,
+    "pages": 4,
+    "events": [
+      {
+        "date": "2026-12-05",
+        "label": "個別相談会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.naniwa.ed.jp/high/admission/event/",
+        "evidence": "いては 下記をご参照ください 年間包括傷害保険 入試説明会・個別相談会 12月5日(土) 12月12日(土) 中学3年生 対象 12月 5日 第3回高校入試説明会 12月 12日 第4回高校入試説明会 申込受付中 イベント申込 校内見学会・個別相談"
+      },
+      {
+        "date": "2026-12-07",
+        "label": "個別相談会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.naniwa.ed.jp/junior/admission/event/",
+        "evidence": "いては 下記をご参照ください 年間包括傷害保険 校内見学会・個別相談会 12月7日(月)～21日(月) (12日は除く) 小4～小6対象 申込受付中 イベント申込 プレテスト 11月14日(土) 終了いたしました プレテスト 1"
+      },
+      {
+        "date": "2026-12-12",
+        "label": "個別相談会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.naniwa.ed.jp/high/admission/event/",
+        "evidence": "いては 下記をご参照ください 年間包括傷害保険 入試説明会・個別相談会 12月5日(土) 12月12日(土) 中学3年生 対象 12月 5日 第3回高校入試説明会 12月 12日 第4回高校入試説明会 申込受付中 イベント申込 校内見学会・個別相談"
+      }
+    ],
+    "apply": {
+      "url": "https://mirai-compass.net/usr/naniwaj/event/evtIndex.jsf",
+      "label": "イベント申込"
+    },
+    "note": ""
   },
   {
     "id": "priv-baika-jh",
@@ -4385,12 +4421,20 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-11-30",
+        "date": "2026-12-04",
         "label": "入試相談会",
         "reservation": "required",
         "confidence": "high",
         "source": "https://www.hdk.ed.jp/entrance/mrrf430000009ors.html",
-        "evidence": "、当日はご都合の良いお時間にご来校ください。 イブニング個別入試相談会（事前申込制） ＜開催日時＞ 令和8年11月30日（月）～令和8年12月4日（金） 令和8年12月7日（月）～令和8年12月11日（金） ＜開催場所＞ 阪南大学高等学校 ＜内容＞ ・入試相談コーナ"
+        "evidence": "、当日はご都合の良いお時間にご来校ください。 イブニング個別入試相談会（事前申込制） ＜開催日時＞ 令和8年11月30日（月）～令和8年12月4日（金） 令和8年12月7日（月）～令和8年12月11日（金） ＜開催場所＞ 阪南大学高等学校 ＜内容＞ ・入試相談コーナー ・授業料・奨学金コーナー ・校舎見学（各自） サ"
+      },
+      {
+        "date": "2026-12-07",
+        "label": "入試相談会",
+        "reservation": "required",
+        "confidence": "high",
+        "source": "https://www.hdk.ed.jp/entrance/mrrf430000009ors.html",
+        "evidence": "、当日はご都合の良いお時間にご来校ください。 イブニング個別入試相談会（事前申込制） ＜開催日時＞ 令和8年11月30日（月）～令和8年12月4日（金） 令和8年12月7日（月）～令和8年12月11日（金） ＜開催場所＞ 阪南大学高等学校 ＜内容＞ ・入試相談コーナー ・授業料・奨学金コーナー ・校舎見学（各自） サ"
       }
     ],
     "apply": {
@@ -4467,14 +4511,6 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-01",
-        "label": "個別相談会",
-        "reservation": "none",
-        "confidence": "high",
-        "source": "https://poole.ed.jp/",
-        "evidence": "（月） 【中学入試】出願開始 受付中 準備中 中学 下書きは１２月１日（火）～可能です 12.17 （木） 9：30〜16：30 入試直前個別相談会（全３回） 受付中 中高合同 入試に向けての個別相談会を実施します 12.18 （金） 16:00〜17:30頃 【申込不要】 クリスマス・"
-      },
-      {
         "date": "2026-12-05",
         "label": "説明会",
         "reservation": null,
@@ -4492,8 +4528,8 @@
       }
     ],
     "apply": {
-      "url": "https://poole.ed.jp/news/post-9305/",
-      "label": "2026.11.16 はたちの感謝礼拝の申し込みページを公開しました"
+      "url": "https://poole.ed.jp/event/post-1328/",
+      "label": "12.18 （金） 16:00〜17:30頃 【申込不要】 クリスマス・キャンド"
     },
     "note": ""
   },
