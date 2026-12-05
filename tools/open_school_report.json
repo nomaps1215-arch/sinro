@@ -1198,16 +1198,7 @@
     "website": "https://www3.osaka-c.ed.jp/miyakojima-t",
     "reached": true,
     "pages": 2,
-    "events": [
-      {
-        "date": "2027-02-13",
-        "label": "部活動体験",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www3.osaka-c.ed.jp/miyakojima-t/",
-        "evidence": "日（日） 都工祭～文化祭～ &nbsp;■2月 &nbsp;2月13日（土） 学校説明見学会 部活動体験 クラブ活動の紹介​ 部活動体験受付中 第３回目 令和8年11月28日（土）午後 ※終了いたしました。来年度よろしくお願いいたします。 各部"
-      }
-    ],
+    "events": [],
     "apply": null,
     "note": ""
   },
@@ -3257,16 +3248,13 @@
       {
         "date": "2026-12-05",
         "label": "プレテスト",
-        "reservation": "required",
+        "reservation": null,
         "confidence": "high",
-        "source": "https://www.osakatoin.ed.jp/archives/23258/",
-        "evidence": "っておりますのでお早めにお申し込みください。 中学入学試験 プレテストのご案内 【日時】 令和８年１２月５日（土） １０時集合・点呼 【会場】 大阪桐蔭中学校高等学校 【申込期日】 令和８年９月２日（火）～１２月２日（水）１３時 【注意事項】 受験票は、"
+        "source": "https://www.osakatoin.ed.jp/archives/23266/",
+        "evidence": "入試説明会を開催いたしました。 2026.12.05 入試 12月5日(土)中学入試プレテストおよび入試説明会を開催いたしました。 今年度も1000名以上の小学生の皆さまに、入試さながらの緊張感のなか、一生懸命試験に取り組んでいただき"
       }
     ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/osktoinj/common/login.jsf",
-      "label": "≪申込はこちらから≫"
-    },
+    "apply": null,
     "note": ""
   },
   {
@@ -3278,11 +3266,11 @@
     "events": [
       {
         "date": "2026-12-05",
-        "label": "説明会",
+        "label": "学校説明会",
         "reservation": null,
         "confidence": "high",
-        "source": "https://www.oyg.ed.jp/news/exam/261128-info-session3-finished.html",
-        "evidence": "・講堂内での案内や施設見学のガイド役等で活躍しました。 次回12月５日(土)が最後の説明会です。受験を検討されている方はぜひご参加ください。 申込： https://mirai-compass.net/usr/oygh/event"
+        "source": "https://www.oyg.ed.jp/news/exam/261205-info-session4-finished.html",
+        "evidence": "26.12.05 入試情報 第４回学校説明会を実施しました 12月５日(土)、第４回学校説明会を実施しました。 校長 日野田直彦による学校説明と、入試要項・入試問題集を用いた説明を行いました。 試験が終わり自宅学習日でしたが、ボランテ"
       }
     ],
     "apply": {
@@ -3321,20 +3309,20 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-05",
-        "label": "説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.osk-ohtani.ed.jp/",
-        "evidence": "vents 入試イベント情報 中学入試EVENTS Sat 12/5 (土) オータニ サタデー サイエンス⑦ Tue 12/8 (火) ハルカスミニ説明会［12/8］ 中学入試イベント情報一覧 高校入試EVENTS Sat 12/5 (土) 過去問解説会（高校入試） Sun 12/13 (日)"
-      },
-      {
         "date": "2026-12-08",
         "label": "説明会",
         "reservation": null,
         "confidence": "high",
         "source": "https://www.osk-ohtani.ed.jp/",
-        "evidence": "vents 入試イベント情報 中学入試EVENTS Sat 12/5 (土) オータニ サタデー サイエンス⑦ Tue 12/8 (火) ハルカスミニ説明会［12/8］ 中学入試イベント情報一覧 高校入試EVENTS Sat 12/5 (土) 過去問解説会（高校入試） Sun 12/13 (日)"
+        "evidence": "vents 入試イベント情報 中学入試EVENTS Tue 12/8 (火) ハルカスミニ説明会［12/8］ Sat 12/12 (土) 第二回個別相談会＆ミニ説明会 中学入試イベント情報一覧 高校入試EVENTS Sat 12/5 ("
+      },
+      {
+        "date": "2026-12-12",
+        "label": "個別相談会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.osk-ohtani.ed.jp/",
+        "evidence": "12/8 (火) ハルカスミニ説明会［12/8］ Sat 12/12 (土) 第二回個別相談会＆ミニ説明会 中学入試イベント情報一覧 高校入試EVENTS Sat 12/5 (土) 過去問解説会（高校入試） Sun 12/13 (日)"
       },
       {
         "date": "2026-12-13",
@@ -3358,14 +3346,6 @@
     "reached": true,
     "pages": 4,
     "events": [
-      {
-        "date": "2026-12-05",
-        "label": "個別相談会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://kaimei.ed.jp/",
-        "evidence": "個別見学会」開催のお知らせ 2026-10-29 入試情報 12/５（土）開催｜「高校」入試個別相談会 2026-10-07 入試情報 外部説明会（８月～11月開催分） 2026-06-24 入試情報 令和９年度「高校１次」生徒募集要項のお知"
-      },
       {
         "date": "2026-12-07",
         "label": "説明会",
@@ -3739,7 +3719,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://koubun.ed.jp/exp/guidance/",
-        "evidence": "ました 11/14 （土） 10:00〜 受付終了しました 12/5 （土） 10:00〜 予約受付中 全体説明会から、コース別の体験、校内見学まで。 1日で好文学園がまるごとわかります。 POINT 01 全体説明会 学校長のあいさつや生徒による学校紹"
+        "evidence": "ました 11/14 （土） 10:00〜 受付終了しました 12/5 （土） 10:00〜 受付終了しました 全体説明会から、コース別の体験、校内見学まで。 1日で好文学園がまるごとわかります。 POINT 01 全体説明会 学校長のあいさつや生徒による学校紹"
       },
       {
         "date": "2026-12-12",
@@ -3752,7 +3732,7 @@
     ],
     "apply": {
       "url": "https://mirai-compass.net/usr/koubungh/event/evtIndex.jsf",
-      "label": "申込フォーム"
+      "label": "お申し込みはコチラ"
     },
     "note": ""
   },
@@ -3948,8 +3928,28 @@
     "website": "http://www.highs.josho.ac.jp/",
     "reached": true,
     "pages": 4,
-    "events": [],
-    "apply": null,
+    "events": [
+      {
+        "date": "2026-12-05",
+        "label": "入試説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.highs.josho.ac.jp/",
+        "evidence": ")高校「追加入試説明会」開催します！ 2026.12.05 入試説明会 12/5（土）「第3回高校入試説明会」を実施しました 2026.12.02 入学試験 12/8（火）より出願案内「出願について」を公開します 2026.1"
+      },
+      {
+        "date": "2026-12-12",
+        "label": "入試説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.highs.josho.ac.jp/",
+        "evidence": "ト）」「第2回中学入試説… 高校入試 2026.12.05 入試説明会 12/12(土)高校「追加入試説明会」開催します！ 2026.12.05 入試説明会 12/5（土）「第3回高校入試説明会」を実施しました 2026.12."
+      }
+    ],
+    "apply": {
+      "url": "https://mirai-compass.net/usr/joshogj/event/evtIndex.jsf",
+      "label": "各種イベント申込み"
+    },
     "note": ""
   },
   {
@@ -4678,20 +4678,8 @@
     "website": "http://www.meisei.ed.jp",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-05",
-        "label": "入試説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "http://www.meisei.ed.jp/",
-        "evidence": "2026年） 高校入試『 英語リスニング問題の音源公開 』 2026.11.6 12/5(土) 第2回 高等学校入試説明会［11/14(土)10 : 00受付開始］ ABOUT SCHOOL LIFE 学校生活を知る 一覧を見る リベラルスタディーズ 学校行事"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/omeiseih/event/evtIndex.jsf",
-      "label": "申込フォーム"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
