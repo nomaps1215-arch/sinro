@@ -19912,7 +19912,7 @@
         "checkedAt": "2026-12-06",
         "applyUrl": "https://mirai-compass.net/usr/oskseish/event/evtIndex.jsf",
         "applyLabel": "申込フォーム",
-        "evidence": "port HTML5 video tag. 重要なお知らせ 2026.12.03 12/6(日)「第3回オープンスクール（第4回学校説明会）」のため来校される皆さまへ PICK UP TOPICS お知らせにて最新情報をお届け 📣 View More 12/6"
+        "evidence": "催しました！ 2026.12.06 校長室だより 入試情報 12/6(日)「第3回オープンスクール（第4回学校説明会）」のため来校される皆さまへ 2026.12.03 入試情報 アーチェリー部杉本さん全国選抜へ！ 2026.12.02 ク"
       },
       "admissionFee": {
         "amount": 200000,
@@ -21533,7 +21533,31 @@
         }
       ],
       "photoSource": "Wikimedia Commons",
-      "photoFetchedAt": "2026-09-10"
+      "photoFetchedAt": "2026-09-10",
+      "openSchool": {
+        "events": [
+          {
+            "date": "2026-12-12",
+            "label": "個別相談会",
+            "reservation": null,
+            "confidence": "high",
+            "source": "https://hagoromogakuen.ed.jp/candidates/"
+          },
+          {
+            "date": "2026-12-19",
+            "label": "個別相談会",
+            "reservation": null,
+            "confidence": "high",
+            "source": "https://hagoromogakuen.ed.jp/candidates/"
+          }
+        ],
+        "reservation": "required",
+        "source": "https://hagoromogakuen.ed.jp/candidates/",
+        "checkedAt": "2026-12-06",
+        "applyUrl": "https://hagoromogakuen.ed.jp/news/admission_event_in_202612/",
+        "applyLabel": "2026.11.06 中高共通 【イベント】【12月5日・12日・19日】入試個",
+        "evidence": "・高校共通イベント 日程 時間 12月 5日（土）午前 入試個別相談会（事前予約不要） 12月12日（土）午前 入試個別相談会（事前予約不要） 12月19日（土）午前 入試個別相談会（事前予約不要） &nbsp; &nbsp; 学校外部でのイベン"
+      }
     },
     {
       "id": "priv-hannan-univ",

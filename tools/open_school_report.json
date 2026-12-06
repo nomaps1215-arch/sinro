@@ -3850,7 +3850,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www.osaka-seisho.ed.jp/",
-        "evidence": "port HTML5 video tag. 重要なお知らせ 2026.12.03 12/6(日)「第3回オープンスクール（第4回学校説明会）」のため来校される皆さまへ PICK UP TOPICS お知らせにて最新情報をお届け 📣 View More 12/6"
+        "evidence": "催しました！ 2026.12.06 校長室だより 入試情報 12/6(日)「第3回オープンスクール（第4回学校説明会）」のため来校される皆さまへ 2026.12.03 入試情報 アーチェリー部杉本さん全国選抜へ！ 2026.12.02 ク"
       },
       {
         "date": "2026-12-12",
@@ -3874,7 +3874,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www.osaka-seisho.ed.jp/topics/1885/",
-        "evidence": "解説） ・12/14(月)～12/18(金) 個別相談会 ・12/20(日) 第２回入試説明会（英・社の入試問題解説） もすでにネット予約受付を開始しております。ご都合に合わせてこちらにもご参加下さい。 記事一覧に 戻る 前の 記事へ"
+        "evidence": "解説） ・12/14(月)～12/18(金) 個別相談会 ・12/20(日) 第２回入試説明会（英・社の入試問題解説） もすでにネット予約受付を開始しております。ご都合に合わせてこちらにもご参加下さい。 次の 記事へ 記事一覧に 戻る"
       }
     ],
     "apply": {
@@ -4223,9 +4223,29 @@
     "name": "羽衣学園高等学校",
     "website": "http://www.hagoromogakuen.ed.jp/",
     "reached": true,
-    "pages": 1,
-    "events": [],
-    "apply": null,
+    "pages": 4,
+    "events": [
+      {
+        "date": "2026-12-12",
+        "label": "個別相談会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://hagoromogakuen.ed.jp/candidates/",
+        "evidence": "・高校共通イベント 日程 時間 12月 5日（土）午前 入試個別相談会（事前予約不要） 12月12日（土）午前 入試個別相談会（事前予約不要） 12月19日（土）午前 入試個別相談会（事前予約不要） &nbsp; &nbsp; 学校外部でのイベン"
+      },
+      {
+        "date": "2026-12-19",
+        "label": "個別相談会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://hagoromogakuen.ed.jp/candidates/",
+        "evidence": "） 12月12日（土）午前 入試個別相談会（事前予約不要） 12月19日（土）午前 入試個別相談会（事前予約不要） &nbsp; &nbsp; 学校外部でのイベント 日時 イベント 4月5日（日） 私立中学受験フェス2026in梅田 (終"
+      }
+    ],
+    "apply": {
+      "url": "https://hagoromogakuen.ed.jp/news/admission_event_in_202612/",
+      "label": "2026.11.06 中高共通 【イベント】【12月5日・12日・19日】入試個"
+    },
     "note": ""
   },
   {
