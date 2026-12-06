@@ -1652,14 +1652,6 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-05",
-        "label": "進学説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://tennoji-hs.jp/",
-        "evidence": "間発表会 2026.11.18 進路指導の取り組み 海外大学進学説明会を実施しました 一覧を見る NEW 2026.12.05 12月5日（土）・今日の自習室 NEW 2026.12.05 マオリ…..悩んでます… NEW 2026.12.03 M-1グランプリから見る漫才の構成 2"
-      },
-      {
         "date": "2026-12-12",
         "label": "説明会",
         "reservation": null,
@@ -1669,7 +1661,7 @@
       }
     ],
     "apply": {
-      "url": "https://forms.gle/2iMrcAzsri2tgEJy8",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtJ_QvUQ-CR1nBhBJusltUz9se3f8T29f2qZo97wdxaSgfkA/viewform?usp=dialog",
       "label": "申込フォーム"
     },
     "note": ""
@@ -1783,14 +1775,6 @@
     "reached": true,
     "pages": 4,
     "events": [
-      {
-        "date": "2026-12-05",
-        "label": "学校説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://higashi-sumiyoshi-sougou.ed.jp/briefing/",
-        "evidence": "00分 ～13時15分 開会:9時00分 ～ 14時00分 12月5日（土） 第2回学校説明会 受付:9時30分 ～ 9時50分&nbsp; &nbsp; &nbsp; 開会:10時00分 ～ 1月16日（土） 第3回学校説明会 受付"
-      },
       {
         "date": "2027-01-16",
         "label": "学校説明会",
@@ -2091,20 +2075,8 @@
     "website": "https://sakai-t.ed.jp/",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-05",
-        "label": "学校見学会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://sakai-t.ed.jp/2026/11/13/%e5%ad%a6%e6%a0%a1%e8%a6%8b%e5%ad%a6%e4%bc%9a%ef%bc%8b%e9%80%b2%e5%ad%a6%e7%9b%b8%e8%ab%87%e4%bc%9a%e3%80%80%e7%94%b3%e3%81%97%e8%be%bc%e3%81%bf%e5%8f%97%e4%bb%98%e9%96%8b%e5%a7%8b/",
-        "evidence": "ouka/functions.php on line 73 １２月５（土）に実施する学校見学会＋進学相談会の受付を開始します！ 詳細、お申込みは こちらをクリック してください。 &nbsp; お知らせ 進学相談会は１月１６日（土）に"
-      }
-    ],
-    "apply": {
-      "url": "https://sakai-t.ed.jp/briefing/",
-      "label": "進学相談会へのお申込み"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -2771,14 +2743,6 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-05",
-        "label": "入試説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://uenomiya-taishi.ed.jp/examinfo/entry-event/",
-        "evidence": "概要 2026. 11.14 （土） 14:00～ 第1回入試説明会 中学生・保護者 PDF 2026. 12.05 （土） 14:00～ 第2回入試説明会 中学生・保護者 PDF 2026. 12.13 （日） 14:00～ 第3回入試説明会 「入試過去問題解説"
-      },
-      {
         "date": "2026-12-13",
         "label": "入試説明会",
         "reservation": null,
@@ -2893,20 +2857,12 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-05",
-        "label": "入試説明会",
-        "reservation": "required",
-        "confidence": "high",
-        "source": "https://www.osaka-kaisei.ac.jp/exam/event/",
-        "evidence": "行います。 ※予約は約1ヶ月前からの受付となります。 第1回入試説明会 12月5日（土） 第2回入試説明会 12月19日（土） 入試説明会 予約フォーム オープンスクール 大阪偕星ってどんな学校？？大阪偕星を知ってもらうための学"
-      },
-      {
         "date": "2026-12-19",
         "label": "入試説明会",
         "reservation": "required",
         "confidence": "high",
         "source": "https://www.osaka-kaisei.ac.jp/exam/event/",
-        "evidence": "す。 第1回入試説明会 12月5日（土） 第2回入試説明会 12月19日（土） 入試説明会 予約フォーム オープンスクール 大阪偕星ってどんな学校？？大阪偕星を知ってもらうための学校紹介（説明会）、イベント、クラブ見学体験などを行"
+        "evidence": "受付となります。 第1回入試説明会 12月5日（土） 第2回入試説明会 12月19日（土） 入試説明会 予約フォーム オープンスクール 大阪偕星ってどんな学校？？大阪偕星を知ってもらうための学校紹介（説明会）、イベント、クラブ見学"
       }
     ],
     "apply": {
@@ -2931,20 +2887,8 @@
     "website": "https://www.osakagakugei.ac.jp/senior/",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-05",
-        "label": "個別相談会",
-        "reservation": "required",
-        "confidence": "high",
-        "source": "https://www.osakagakugei.ac.jp/senior/",
-        "evidence": "験会特設ページ＜11/9更新＞ 2026.11.07 入試 11月28日（土）・12月5日（土）個別相談会のお知らせ（※要予約） 2026.11.06 国際教育 【国際科】韓国忠州商業高校との交流 2026.11.06 クラブ 【陸上競技部（男女"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/oskgkgh/common/login.jsf",
-      "label": "申込フォーム"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -2964,14 +2908,6 @@
     "reached": true,
     "pages": 4,
     "events": [
-      {
-        "date": "2026-12-05",
-        "label": "入試説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.osakagyoko.ed.jp/opencampus/index.php",
-        "evidence": "終了しました 以前の様子 受付中 --> 講座一覧 --> 12/5 (土) 入試説明会 受付中 以前の様子 受付中 --> 講座一覧 --> 2026年度 学校見学会・個別相談会 学校見学会 9/26 (土) 16時～19時"
-      },
       {
         "date": "2026-12-15",
         "label": "個別相談会",
@@ -3010,14 +2946,6 @@
     "reached": true,
     "pages": 4,
     "events": [
-      {
-        "date": "2026-12-05",
-        "label": "プレテスト",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.kun-ei.jp/admission/jhs_events/",
-        "evidence": "説明会 2026年9月19日(土) 10:00～12:00 2026年12月5日(土) 10:00～12:00 中学入試プレテスト （１）2026年10月10日(土) 8:45～12:45 （２）2026年11月21日(土) 8:45～12:45 プレテスト解説会（プレ"
-      },
       {
         "date": "2026-12-06",
         "label": "オープンキャンパス",
@@ -3106,20 +3034,8 @@
     "website": "http://www.shodaisakai.ac.jp",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-05",
-        "label": "入試説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.shodaisakai.ac.jp/",
-        "evidence": "2027 &入試説明会 NEXT オープンスクール 終了 入試説明会 12/5 （ 土） 独自のカリキュラムでどこまでも大きく 商大堺の魅力 一人ひとりの目標に合わせて可能性を伸ばす 4つのコース 自学自律をめざす! 特進エキス"
-      }
-    ],
-    "apply": {
-      "url": "https://www.shodaisakai.ac.jp/application/",
-      "label": "第３回 入試説明会 申し込みはコチラ"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -3128,20 +3044,8 @@
     "website": "http://www.osaka-jogakuin.ed.jp",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-05",
-        "label": "入試説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.osaka-jogakuin.ed.jp/event/2559/",
-        "evidence": "保護者 受験生 2026.12.5 第2回高校入試説明会 入試説明会の内容について 対象 受験生、保護者 日時 2026年12月5日（土）13時00分〜14時00分 （受付開始時間：12時30分） 会場 チャペル 注意事項 ウェブ申し込みは不要です。 2027年度高等学校入試の"
-      }
-    ],
-    "apply": {
-      "url": "https://form.run/@2026winter-evening",
-      "label": "申込期間：11/21(土)0時〜12/2(水)"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -3222,20 +3126,8 @@
     "website": "http://www.dentsu.ed.jp/",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-05",
-        "label": "入試説明会",
-        "reservation": "required",
-        "confidence": "high",
-        "source": "http://www.dentsu.ed.jp/",
-        "evidence": "ース＆トピックス一覧へ Instagram 【まだ間に合う！12/5(土) 第5回 入試説明会(最終回)のお知らせ✨】 全5回にわたって開催してきた入試説明会も… 【大学見学】健康スポーツコースの生徒が「大阪体育大学」へ！🏫✨ 先日、"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/odentsuh/common/login.jsf",
-      "label": "申込フォーム"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -3244,16 +3136,7 @@
     "website": "http://www.osakatoin.ed.jp",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-05",
-        "label": "プレテスト",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.osakatoin.ed.jp/archives/23266/",
-        "evidence": "入試説明会を開催いたしました。 2026.12.05 入試 12月5日(土)中学入試プレテストおよび入試説明会を開催いたしました。 今年度も1000名以上の小学生の皆さまに、入試さながらの緊張感のなか、一生懸命試験に取り組んでいただき"
-      }
-    ],
+    "events": [],
     "apply": null,
     "note": ""
   },
@@ -3263,20 +3146,8 @@
     "website": "http://www.oyg.ed.jp",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-05",
-        "label": "学校説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.oyg.ed.jp/news/exam/261205-info-session4-finished.html",
-        "evidence": "26.12.05 入試情報 第４回学校説明会を実施しました 12月５日(土)、第４回学校説明会を実施しました。 校長 日野田直彦による学校説明と、入試要項・入試問題集を用いた説明を行いました。 試験が終わり自宅学習日でしたが、ボランテ"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/oygh/event/evtIndex.jsf",
-      "label": "入試イベント申込"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -3285,20 +3156,8 @@
     "website": "http://www.osakaryokuryo.ed.jp/",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-05",
-        "label": "入試説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.osakaryokuryo.ed.jp/news/topics/8450/",
-        "evidence": "0 / 22 お知らせ・トピックス 入試説明会を開催します 11月22日(日)・11月29日(日)・12月5日(土)に入試説明会を開催します。 全日程9:30〜12:00 (受付は9:00〜)となっております。 プログラムは「学校説明」「入試説明」「入試問題 解説講座"
-      }
-    ],
-    "apply": {
-      "url": "https://www.osakaryokuryo.ed.jp/event/",
-      "label": "イベント申し込み"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -3440,14 +3299,6 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-05",
-        "label": "説明会",
-        "reservation": "required",
-        "confidence": "high",
-        "source": "https://www.kansai-u.ac.jp/hokuyo/topics2026/11/post_854.html",
-        "evidence": "のほか、希望者には個別相談もお受けいたします。 入試前最後の説明会となります。参加ご希望の方は、12月5日(土)9:00～ 入試イベント申し込みページ よりお申し込みください。 ※説明内容はこれまでの入試説明会と同内容です。 ※クラブ見学や模擬授業、施"
-      },
-      {
         "date": "2026-12-13",
         "label": "説明会",
         "reservation": null,
@@ -3469,14 +3320,6 @@
     "reached": true,
     "pages": 4,
     "events": [
-      {
-        "date": "2026-12-05",
-        "label": "入試説明会",
-        "reservation": "required",
-        "confidence": "high",
-        "source": "https://www.hs.fuksi-kagk-u.ac.jp/open-campus_top/",
-        "evidence": "予約 全コース 2026年11月15日（日） 要予約 学校・入試説明会 2026年8月23日（日） 要予約 終了しました。 全コース 本校 10：00～12：30 2026年11月1日（日） 要予約 2026年12月5日（土） 要予約 2026年12月20日（日） 要予約 三重県 学校・入試説明会 2026年11月28"
-      },
       {
         "date": "2026-12-20",
         "label": "入試説明会",
@@ -3610,7 +3453,7 @@
     ],
     "apply": {
       "url": "https://kinran.ed.jp/entry-events/3/",
-      "label": "受付中 12.12（土） 12月12日 第3回 高校入試説明会 ●学校紹介 › "
+      "label": "締切間近 12.12（土） 12月12日 第3回 高校入試説明会 ●学校紹介 ›"
     },
     "note": ""
   },
@@ -3630,20 +3473,8 @@
     "website": "http://www.keonguk.ac.jp",
     "reached": true,
     "pages": 3,
-    "events": [
-      {
-        "date": "2026-12-05",
-        "label": "入試説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://keonguk.ac.jp/21712/",
-        "evidence": "いただきます。 ③入試説明会 ※過去問解説授業あり ・日時：12月5日（土）10:00～12:30 ・入試説明会と本校の過去問についての解説を行います。 実際の高等学校の先生による授業となりますので、過去問の説明はもちろん、実際の先生の授業を受けてみた"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/kenkokuh/event/evtIndex.jsf",
-      "label": "申込フォーム"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -3673,14 +3504,6 @@
     "reached": true,
     "pages": 4,
     "events": [
-      {
-        "date": "2026-12-05",
-        "label": "学校説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.kokoku.ed.jp/briefing/",
-        "evidence": "7日（土） 13:00～ 10月31日（土） 13:00～ 12月5日（土） 13:00～ 内容 第1回 学校説明会＆個別相談会 SAD・PADコース学校説明会 （アドバンスコースに特化した 説明会になります。） 第2回 学校説明会＆個別相談会 参加方法"
-      },
       {
         "date": "2026-12-19",
         "label": "学校説明会",
@@ -3714,14 +3537,6 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-05",
-        "label": "説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://koubun.ed.jp/exp/guidance/",
-        "evidence": "ました 11/14 （土） 10:00〜 受付終了しました 12/5 （土） 10:00〜 受付終了しました 全体説明会から、コース別の体験、校内見学まで。 1日で好文学園がまるごとわかります。 POINT 01 全体説明会 学校長のあいさつや生徒による学校紹"
-      },
-      {
         "date": "2026-12-12",
         "label": "入試説明会",
         "reservation": null,
@@ -3752,20 +3567,8 @@
     "website": "http://www.seibo.ed.jp/nevers-hs/",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-05",
-        "label": "入試説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.seibo.ed.jp/nevers-hs/shs_exam/21137.php",
-        "evidence": "！ 2026.11.25 高校入試説明会 第１部満員御礼！ １２月５日（土）に今年度最後の高校入試説明会を実施します。 近年の出題傾向や、出願についての説明を行います。 また、希望者対象の個別相談も併せて実施します。 来場者には昨年度の過去問を"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/oskonvrh/event/evtIndex.jsf",
-      "label": "申込フォーム"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -3776,20 +3579,12 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-05",
-        "label": "学校説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.kohs.ed.jp/information/38416/",
-        "evidence": "受付中 高校・学校説明会（12/5,12/19） 受付中 12月5日（土）・12月19日（土） に学校説明会を開催いたします（※すべて午前10時より開始です）。 学校説明会では学校紹介、入試や募集要項について説明を行います。そのあとは自由に校内見学"
-      },
-      {
         "date": "2026-12-19",
         "label": "学校説明会",
         "reservation": null,
         "confidence": "high",
         "source": "https://www.kohs.ed.jp/information/38416/",
-        "evidence": "受付中 高校・学校説明会（12/5,12/19） 受付中 12月5日（土）・12月19日（土） に学校説明会を開催いたします（※すべて午前10時より開始です）。 学校説明会では学校紹介、入試や募集要項について説明を行います。そのあとは自由に校内見学"
+        "evidence": "2/19） 受付中 高校・学校説明会（12/19） 受付中 12月19日（土） に学校説明会を開催いたします。 学校説明会では学校紹介、入試や募集要項について説明を行います。そのあとは自由に校内見学や個別相談コーナーで受験・部活・奨"
       }
     ],
     "apply": {
@@ -3860,14 +3655,6 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-05",
-        "label": "入試説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://jh.shijonawate-gakuen.ac.jp/exam/",
-        "evidence": "mp;保護者 イベントへの申し込み プレテストはこちらから 入試説明会＜入試対策会＞ 入試本番に備えよう！国語・算数直前対策講座 12月5日（土）10:00～12:00 対象：児童&amp;保護者 イベントへの申し込み Web出願はこちらから 全てのイベントはこちらから --> Cop"
-      },
-      {
         "date": "2027-01-16",
         "label": "入試説明会",
         "reservation": null,
@@ -3929,14 +3716,6 @@
     "reached": true,
     "pages": 4,
     "events": [
-      {
-        "date": "2026-12-05",
-        "label": "入試説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.highs.josho.ac.jp/",
-        "evidence": ")高校「追加入試説明会」開催します！ 2026.12.05 入試説明会 12/5（土）「第3回高校入試説明会」を実施しました 2026.12.02 入学試験 12/8（火）より出願案内「出願について」を公開します 2026.1"
-      },
       {
         "date": "2026-12-12",
         "label": "入試説明会",
@@ -4066,14 +3845,6 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-05",
-        "label": "学校説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.osaka-seisho.ed.jp/topics/1885/",
-        "evidence": "p; ▼直前のお申し込み対応について ネット予約終了後となる12/5（土）のお申し込みについては、「第4回学校説明会」「学校見学コース（前半10:00～or後半10:30～）」「特進アドバンスコースミニ授業体験【英語】」「硬式野球部クラブ体験見学会」「剣道"
-      },
-      {
         "date": "2026-12-06",
         "label": "オープンスクール",
         "reservation": null,
@@ -4119,14 +3890,6 @@
     "reached": true,
     "pages": 4,
     "events": [
-      {
-        "date": "2026-12-05",
-        "label": "学校説明会",
-        "reservation": "required",
-        "confidence": "high",
-        "source": "https://www.seifu.ac.jp/",
-        "evidence": "明会 10/17（土）に中学校プレテスト実施決定‼ --> 2026年12月5日(土) 第3回 学校説明会【事前予約必要】 イベント情報一覧 お申込みはこちら 2026年12月6日(日) 高校入試個別相談会【事前予約必要】 イベント情報一覧 お申"
-      },
       {
         "date": "2026-12-06",
         "label": "個別相談会",
@@ -4280,20 +4043,8 @@
     "website": "http://www.tezuka-i-h.jp",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-05",
-        "label": "学校見学会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.tezuka-i-h.jp/admission/junior/",
-        "evidence": "ー(TEL:072-293-1416)までご連絡ください。 学校見学会 12月5日(土) 対象 小学4年･5年･6年生 時間 10：00～11：30 説明会＆体験プログラムで泉ヶ丘校を紹介します。 終了しました 学校見学会 中学"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/tdymizmj/event/evtIndex.jsf",
-      "label": "申込フォーム"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -4363,14 +4114,6 @@
     "reached": true,
     "pages": 4,
     "events": [
-      {
-        "date": "2026-12-05",
-        "label": "説明会",
-        "reservation": "required",
-        "confidence": "high",
-        "source": "http://www.nagaodani.ed.jp/schoolbriefing/",
-        "evidence": "会場相談会 2026年度 学校説明会の日程 ※2025年度の説明会は終了しました。お電話にて個別相談をご予約ください。 0120-750-150 --> 5月9日（土） 5月23日（土） 6月6日（土） 6月20日（土） 7月11日（土） 7月25日（土） 8月29日（土） 9月12日（土） 9月26日（土） 10月1"
-      },
       {
         "date": "2026-12-19",
         "label": "説明会",
@@ -4453,14 +4196,6 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-05",
-        "label": "プレテスト",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.baika-jh.ed.jp/junior-high-school/exam/infosession/",
-        "evidence": "6年生対象 詳細 WEB お申し込み 申し込み受付中 第３回プレテスト（国語・算数・英語） 日時 12/5（土） 対象 小学6年生対象 詳細 WEB お申し込み 申し込み受付中 個別相談会 日時 12/16（水）～12/24（木） ※12/20（日）を"
-      },
-      {
         "date": "2026-12-12",
         "label": "入試説明会",
         "reservation": null,
@@ -4488,29 +4223,9 @@
     "name": "羽衣学園高等学校",
     "website": "http://www.hagoromogakuen.ed.jp/",
     "reached": true,
-    "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-05",
-        "label": "オープンキャンパス",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://hagoromogakuen.ed.jp/candidates/",
-        "evidence": "パス (終了しました) 11月28日（土）午後 高校 第４回オープンキャンパス (終了しました) &nbsp; 中学・高校共通イベント 日程 時間 12月 5日（土）午前 入試個別相談会（事前予約不要） 12月12日（土）午前 入試個別相談会（事前予約不要） 12月19日（土）午前 入試個別相談会（事前予"
-      },
-      {
-        "date": "2026-12-19",
-        "label": "個別相談会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://hagoromogakuen.ed.jp/candidates/",
-        "evidence": "） 12月12日（土）午前 入試個別相談会（事前予約不要） 12月19日（土）午前 入試個別相談会（事前予約不要） &nbsp; &nbsp; 学校外部でのイベント 日時 イベント 4月5日（日） 私立中学受験フェス2026in梅田 (終"
-      }
-    ],
-    "apply": {
-      "url": "https://hagoromogakuen.ed.jp/news/admission_event_in_202612/",
-      "label": "2026.11.06 中高共通 【イベント】【12月5日・12日・19日】入試個"
-    },
+    "pages": 1,
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -4580,14 +4295,6 @@
     "reached": true,
     "pages": 4,
     "events": [
-      {
-        "date": "2026-12-05",
-        "label": "個別相談会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://higashiohtani.ac.jp/",
-        "evidence": "採用 大谷学園 ふるさと納税 入試イベント情報 入試説明会・個別相談会 2026. 12.05 （土） 入試説明会・個別相談会(最終) 2026. 12.12 （土） instagram YouTube News お知らせ ALL お知らせ"
-      },
       {
         "date": "2026-12-12",
         "label": "個別相談会",
@@ -4659,16 +4366,7 @@
     "website": "http://www.meijo.ed.jp",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-05",
-        "label": "入試説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.meijo.ed.jp/news/%e3%80%9011%e6%9c%8821%e6%97%a5%e3%80%91%e7%ac%ac5%e5%9b%9e%e3%82%aa%e3%83%bc%e3%83%97%e3%83%b3%e3%82%b9%e3%82%af%e3%83%bc%e3%83%ab%e9%96%8b%e5%82%ac%e5%a0%b1%e5%91%8a/",
-        "evidence": "ございました。 12月も入試に向けたイベントを開催します！ 12月5日（土）入試説明会 学校紹介をはじめ、入試やWEB出願について詳しくご説明します。 12月19日（土）入試対策講座 入試に向けた対策講座を実施します。 いよい"
-      }
-    ],
+    "events": [],
     "apply": null,
     "note": ""
   },
@@ -4688,20 +4386,8 @@
     "website": "http://www.momoyamagakuin-h.ed.jp/",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-05",
-        "label": "入試説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.momoyamagakuin-h.ed.jp/senior/admissions/event.html",
-        "evidence": "11月23日（祝・月） 10：00～12：00 第３回 高校入試説明会 本校 済&nbsp; 2026年12月5日（土） 14：30～16：30 第４回 高校入試説明会 &nbsp; 本校&nbsp; &nbsp; &nbsp; 参加予定の外部主催イベント（合"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/momoymgh/event/evtIndex.jsf",
-      "label": "申込フォーム"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -4722,14 +4408,6 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-05",
-        "label": "個別相談会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.rishogakuen.ed.jp/tondabayashi/nyushi-jh/event/",
-        "evidence": "開催場所 富田林 すばるホール 詳細はこちら --> 最終個別相談会 申込期間 11月5日(木) 0:00 ～ 12月2日(水) 17：00 開催日時 2026年 12 月 5 日(土) 9：00 開催場所 本校 内容 各回 入試説明・個別相談を実施します 詳細はこちら FOLLOW US 〒584-0058 大阪府富"
-      },
-      {
         "date": "2026-12-12",
         "label": "学校見学会",
         "reservation": null,
@@ -4739,7 +4417,7 @@
       }
     ],
     "apply": {
-      "url": "https://mirai-compass.net/usr/htndbysj/event/evtIndex.jsf",
+      "url": "https://mirai-compass.net/usr/htndbysh/event/evtIndex.jsf",
       "label": "申込フォーム"
     },
     "note": ""
@@ -4762,20 +4440,12 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-05",
-        "label": "個別相談会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://riseisha.ed.jp/hs/admissions/briefing/",
-        "evidence": "年11月28日（土） 09:30 〜 12:00 受付終了 個別相談会（土曜日開催） 2026年12月5日（土） 13:30 〜 16:30 受付終了 個別相談 皆さまのご都合やご希望に合わせて、次の４つの相談スタイルからお選びいただけます。 来校相談"
-      },
-      {
         "date": "2026-12-06",
         "label": "プレテスト",
         "reservation": null,
         "confidence": "high",
         "source": "https://riseisha.ed.jp/jhs/admissions/briefing/",
-        "evidence": "やその詳細についてご確認いただけます。 受付中 学校説明会 プレテスト 2026年12月6日（日） 09:00 〜 10:30 詳細はこちら 個別相談会（土曜日開催） 2026年12月19日（土） 13:30 〜 16:00 詳細はこちら"
+        "evidence": "日（土） 09:00 〜 10:30 受付終了 学校説明会 プレテスト 2026年12月6日（日） 09:00 〜 10:30 受付終了 個別相談 皆さまのご都合やご希望に合わせて、次の４つの相談スタイルからお選びいただけます。 来校相談"
       },
       {
         "date": "2026-12-12",
@@ -4791,7 +4461,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://riseisha.ed.jp/jhs/admissions/briefing/",
-        "evidence": "12月6日（日） 09:00 〜 10:30 詳細はこちら 個別相談会（土曜日開催） 2026年12月19日（土） 13:30 〜 16:00 詳細はこちら 個別相談会（入試直前） 2027年1月9日（土） 10:00 〜 12:00 詳細はこちら 受付"
+        "evidence": "どの開催日時やその詳細についてご確認いただけます。 受付中 個別相談会（土曜日開催） 2026年12月19日（土） 13:30 〜 16:00 詳細はこちら 個別相談会（入試直前） 2027年1月9日（土） 10:00 〜 12:00 詳細はこちら 受付"
       },
       {
         "date": "2027-01-09",
