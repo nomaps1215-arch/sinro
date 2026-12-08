@@ -549,6 +549,14 @@
         "confidence": "high",
         "source": "https://www2.osaka-c.ed.jp/suitahigashi/news/34973/",
         "evidence": "第２回学校説明会について 2026/11/02 重要 第２回学校説明会について 2026年12月12日(土) 開催 第２回学校説明会の受付は定員数に達したため受付を終了しました。（11/8 17:18) 予約確認メールを一斉送信いたしました。届かな"
+      },
+      {
+        "date": "2027-01-16",
+        "label": "説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www2.osaka-c.ed.jp/suitahigashi/folder_0/post-111/",
+        "evidence": "ンスクールおよび学校見学会 第３回学校説明会について 日時：2027/1/16（土） 内容：説明会、校舎見学、個別相談、部活見学（実施している部活のみ） ※第２回学校説明会と同内容です。 ※第３回学校説明会は中学２年生の方も参加可能です！"
       }
     ],
     "apply": null,
@@ -1766,7 +1774,7 @@
       }
     ],
     "apply": {
-      "url": "https://forms.gle/mcBsPcQiWufP5XRG7",
+      "url": "https://forms.gle/WHPCQbWVbTB6kzko8",
       "label": "申込フォーム"
     },
     "note": ""
@@ -1788,14 +1796,6 @@
     "reached": true,
     "pages": 4,
     "events": [
-      {
-        "date": "2026-12-07",
-        "label": "学校説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www2.osaka-c.ed.jp/imamiya-t/open-schools/2025oc-lessons/",
-        "evidence": "年生 11月26日(木) 和泉市立光明台中学校 中学2年生 12月7日(月) 大阪市立墨江丘中学校 中学2年生 ■(中学校への)学校説明会 日付 実施場所 対象学年 7月1日（水） 大阪市立難波中学校 中学3年生 7月13日(月) 大阪市立鶴見橋中学校 中学3年生 12月10日"
-      },
       {
         "date": "2026-12-10",
         "label": "学校説明会",
@@ -1868,19 +1868,11 @@
     "events": [
       {
         "date": "2027-01-23",
-        "label": "体験入学",
+        "label": "学校説明会",
         "reservation": "required",
         "confidence": "high",
         "source": "https://www2.osaka-c.ed.jp/sakaikami/middleschooler/schooltour/",
-        "evidence": "クスピア大阪] 令和８年１１月７日（土） 第１回学校説明会・体験入学 [本校]（事前申込必要） 令和９年１月２３日（土） 第２回学校説明会 [本校] 令和９年２月２０日（土） 第３回学校説明会 [本校] 大阪府立堺上高等学校 〒593-8311 大阪府堺市西区"
-      },
-      {
-        "date": "2027-02-20",
-        "label": "学校説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www2.osaka-c.ed.jp/sakaikami/middleschooler/schooltour/",
-        "evidence": "要） 令和９年１月２３日（土） 第２回学校説明会 [本校] 令和９年２月２０日（土） 第３回学校説明会 [本校] 大阪府立堺上高等学校 〒593-8311 大阪府堺市西区上61 TEL:(072)-271-0808 FAX:(072)-271"
+        "evidence": "土） 第１回学校説明会・体験入学 [本校]（事前申込必要） 令和９年１月２３日（土） 第２回学校説明会 [本校] 事前申込必要 一時募集受付期間 １２月１１日(金) ～ １月１７日(日) 二次募集受付期間 １月１８日(月) ～ １月２２日(金"
       }
     ],
     "apply": {
@@ -2671,7 +2663,7 @@
     "name": "アナン学園高等学校",
     "website": "https://www.anangakuen.ed.jp/",
     "reached": true,
-    "pages": 3,
+    "pages": 4,
     "events": [],
     "apply": null,
     "note": ""
@@ -3099,20 +3091,8 @@
     "website": "http://www.dentsu.ed.jp/",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-07",
-        "label": "入試説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "http://www.dentsu.ed.jp/",
-        "evidence": "験おつかれさまでした！そして2年生はいよいよ沖縄へ🌺✈️】 12月1日(火)〜12月7日(月)まで実施されてい… 【第5回 入試説明会 ご来場ありがとうございました✨】 昨日12月5日(土)に「第5回 入試説明会」を開催いたしまし… 【まだ間に合う！12/5(土) 第5回"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/odentsuh/common/login.jsf",
-      "label": "申込フォーム"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -3189,20 +3169,8 @@
     "website": "https://www.kaimei.ed.jp/",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-07",
-        "label": "説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://kaimei.ed.jp/",
-        "evidence": "）開催｜「中学」授業見学会 2026-11-11 入試情報 12/７（月）開催｜【保護者対象】「中学」イブニング説明会 2026-10-31 入試情報 「中学個別見学会」開催のお知らせ 2026-10-31 入試情報 「高校個別見学会」開催のお知らせ 202"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/kaimeij/event/evtIndex.jsf",
-      "label": "中学校イベント申込"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -3849,11 +3817,11 @@
     "id": "priv-seifunankai",
     "name": "清風南海高等学校",
     "website": "http://www.seifunankai.ac.jp",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 4,
     "events": [],
     "apply": null,
-    "note": "robots.txt で拒否"
+    "note": ""
   },
   {
     "id": "priv-seimei-gakuin",
@@ -4098,14 +4066,6 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-07",
-        "label": "個別相談会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.naniwa.ed.jp/high/admission/event/",
-        "evidence": "第4回高校入試説明会 申込受付中 イベント申込 校内見学会・個別相談会 12月7日(月)～21日(月) 12月12日(土)は除く 中学3年生 対象 申込受付中 イベント申込 個別相談会 11月28日(土) 終了いたしました オー"
-      },
-      {
         "date": "2026-12-12",
         "label": "個別相談会",
         "reservation": null,
@@ -4188,20 +4148,12 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-07",
-        "label": "入試相談会",
-        "reservation": "required",
-        "confidence": "high",
-        "source": "https://www.hdk.ed.jp/entrance/mrrf430000009ors.html",
-        "evidence": "会・イベント 令和８年度説明会・イベント一覧 イブニング個別入試相談会（事前申込制） ＜開催日時＞ 令和8年11月30日（月）～令和8年12月4日（金） 令和8年12月7日（月）～令和8年12月11日（金） ＜開催場所＞ 阪南大学高等学校 ＜内容＞ ・入試相談コーナー ・授業料・奨学金コーナー ・校舎見学（各自） イ"
-      },
-      {
         "date": "2026-12-11",
         "label": "入試相談会",
         "reservation": "required",
         "confidence": "high",
         "source": "https://www.hdk.ed.jp/entrance/mrrf430000009ors.html",
-        "evidence": "（月）～令和8年12月4日（金） 令和8年12月7日（月）～令和8年12月11日（金） ＜開催場所＞ 阪南大学高等学校 ＜内容＞ ・入試相談コーナー ・授業料・奨学金コーナー ・校舎見学（各自） イブニング個別入試相談会 詳細はこちら！ サマーフェスティバル（事前申込制） ＜開催日時＞ 令和8年8月22日（土）※終了い"
+        "evidence": "会・イベント 令和８年度説明会・イベント一覧 イブニング個別入試相談会（事前申込制） ＜開催日時＞ 令和8年11月30日（月）～令和8年12月4日（金） 令和8年12月7日（月）～令和8年12月11日（金） ＜開催場所＞ 阪南大学高等学校 ＜内容＞ ・入試相談コーナー ・授業料・奨学金コーナー ・校舎見学（各自） イブ"
       }
     ],
     "apply": {
@@ -4248,12 +4200,12 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-07",
-        "label": "入試説明会",
+        "date": "2026-12-12",
+        "label": "個別相談会",
         "reservation": null,
         "confidence": "high",
         "source": "https://higashiohtani.ac.jp/",
-        "evidence": "大谷学園 ふるさと納税 入試イベント情報 個別相談ウィーク 2026. 12.07 （月） 入試説明会・個別相談会(最終) 2026. 12.12 （土） instagram YouTube News お知らせ ALL お知らせ 入試関連情報"
+        "evidence": "別相談ウィーク 2026. 12.07 （月） 入試説明会・個別相談会(最終) 2026. 12.12 （土） instagram YouTube News お知らせ ALL お知らせ 入試関連情報 行事 部活動 高大連携 2026.11.09 【入"
       }
     ],
     "apply": {
@@ -4270,12 +4222,12 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-12",
+        "date": "2026-12-17",
         "label": "個別相談会",
-        "reservation": null,
+        "reservation": "required",
         "confidence": "high",
-        "source": "https://poole.ed.jp/event/post-2765/",
-        "evidence": "試直前個別相談会（全３回） 受付中 中高合同 入試に向けての個別相談会を実施します 日時 2026.12.12 （土） 9：30〜16：30 12日(土）の枠は残りわずかです（12/5現在） 対象 小学６年生・中学３年生 女子（保護者のみでも可） 会場 本校"
+        "source": "https://poole.ed.jp/event/post-4730/",
+        "evidence": "試直前個別相談会（全３回） 受付中 中高合同 入試に向けての個別相談会を実施します（完全予約制） 日時 2026.12.17 （木） 9：30〜16：30 12日(土）17日（木）、19日（土）の３回実施 対象 小学６年生・中学３年生 女子（保護者のみでも可） 会場 本校"
       }
     ],
     "apply": {
