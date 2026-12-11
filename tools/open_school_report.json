@@ -24,8 +24,8 @@
       }
     ],
     "apply": {
-      "url": "https://forms.gle/dB7uufb7acrnucLv7",
-      "label": "参加申込フォーム"
+      "url": "https://forms.gle/s5BCK6SYbgBYbDUC6",
+      "label": "申込フォーム"
     },
     "note": ""
   },
@@ -194,7 +194,7 @@
         "reservation": "required",
         "confidence": "high",
         "source": "https://www.osaka-c.ed.jp/ryokufukan/",
-        "evidence": "は、該当URLまたは資料、さくら連絡網等で連絡いたします。 2026.11.19 12月12日(土)第二回学校説明会（要予約）開場予定時刻は９時２０分です。⇒詳しくは コチラ 2026.11.24 【連絡】正門工事中のため、ご迷惑おかけいたします。通行は可"
+        "evidence": "は、該当URLまたは資料、さくら連絡網等で連絡いたします。 2026.11.19 12月12日(土)第二回学校説明会（要予約）開場予定時刻は９時２０分です。⇒詳しくは コチラ 2026.12.3 12月12日(土)第二回学校説明会のキャンセルフォームを掲載"
       }
     ],
     "apply": null,
@@ -612,7 +612,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www2.osaka-c.ed.jp/akutagawa/",
-        "evidence": "動 News 重要なお知らせ 2026/12/03 【広報】12/12(土)個別相談会の申込について 2026/11/04 【広報】11/14(土)オープンスクール申し込みについて(終了) 2026/09/15 【広報】202"
+        "evidence": "動 News 重要なお知らせ 2026/12/10 【広報】12/12(土)個別相談会の申込について 2026/11/04 【広報】11/14(土)オープンスクール申し込みについて(終了) 2026/09/15 【広報】202"
       },
       {
         "date": "2027-01-16",
@@ -633,7 +633,7 @@
     ],
     "apply": {
       "url": "https://www2.osaka-c.ed.jp/akutagawa/news/35137",
-      "label": "2026/12/03 【広報】12/12(土)個別相談会の申込について"
+      "label": "2026/12/10 【広報】12/12(土)個別相談会の申込について"
     },
     "note": ""
   },
@@ -1813,8 +1813,20 @@
     "website": "https://www2.osaka-c.ed.jp/nagayoshi",
     "reached": true,
     "pages": 4,
-    "events": [],
-    "apply": null,
+    "events": [
+      {
+        "date": "2026-12-12",
+        "label": "学校説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www2.osaka-c.ed.jp/nagayoshi/",
+        "evidence": "map 問い合わせ 問い合わせ News 重要なお知らせ 2026/12/10 12/12(土)第２回学校説明会の授業体験が決定しました！ 2026/10/16 10/24(土)第１回学校説明会の授業体験が決定しました！ 2026/10/06 【同窓会"
+      }
+    ],
+    "apply": {
+      "url": "https://www2.osaka-c.ed.jp/nagayoshi/folder/openschool3",
+      "label": "学校説明会(特別選抜のお申し込み)"
+    },
     "note": ""
   },
   {
@@ -1824,14 +1836,6 @@
     "reached": true,
     "pages": 4,
     "events": [
-      {
-        "date": "2026-12-10",
-        "label": "学校説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www2.osaka-c.ed.jp/imamiya-t/open-schools/2025oc-lessons/",
-        "evidence": "3年生 7月13日(月) 大阪市立鶴見橋中学校 中学3年生 12月10日(木) 岬町立岬中学校 中学2年生 ■(本校外での)学校説明会など ※順不同 日付 イベント名称 実施場所 7月11日(土) 鶴見区高校説明会 鶴見区民センター 8月2日(日) 阿倍野区高校説明会 阿倍"
-      },
       {
         "date": "2027-01-16",
         "label": "個別相談会",
@@ -1882,7 +1886,7 @@
       }
     ],
     "apply": {
-      "url": "https://forms.gle/JRpR9afmwR9fvVg69",
+      "url": "https://forms.gle/Xk3ghuxonsSgfiUN8",
       "label": "申込フォーム"
     },
     "note": ""
@@ -2085,7 +2089,7 @@
         "reservation": "required",
         "confidence": "high",
         "source": "https://semboku-h.ed.jp/blog/10880/",
-        "evidence": "2026/11/20 中学3年生・保護者のみなさまへ：第2回学校説明会のご案内 令和８年12月12日（土）に、令和8年度 第２回学校説明会を開催いたします。 事前予約制になり… 2026/10/29 事務室より：各種証明書発行休止期間について 卒"
+        "evidence": "2026/12/10 中学3年生・保護者のみなさまへ：第2回学校説明会のご案内 令和８年12月12日（土）に、令和8年度 第２回学校説明会を開催いたします。 事前予約制になり… 2026/11/26 保健室より：スポーツ振興センターの請求方法変更"
       }
     ],
     "apply": {
@@ -2168,7 +2172,10 @@
         "evidence": "&nbsp; &nbsp; &nbsp;&nbsp; 第２回学校説明会（学校説明・校内見学） １ /16（土） &nbsp; &nbsp; &nbsp; １部制 13：00受付/13：30開始 大阪府立泉大津高等学校 〒595-0012 大阪府泉大津"
       }
     ],
-    "apply": null,
+    "apply": {
+      "url": "https://forms.gle/fFRyNEB7Lkyjep2k6",
+      "label": "第２回学校説明会申し込みフォーム"
+    },
     "note": ""
   },
   {
@@ -2194,7 +2201,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www2.osaka-c.ed.jp/hakata/folder_0/post-28/",
-        "evidence": "第2回オープンスクールについて.pdf 令和８年度 第３回 オープンスクール 日 時 ： 令和９年１月１６日（土）予定 場 所 ： 大阪府立伯太高等学校 令和８年度 第１回 オープンスクール（終了しました） 日 時 ： 令和８年８月２１日（金） 場 所"
+        "evidence": "在地 TOP オープンスクールのご案内 令和８年度 第３回 オープンスクール 日 時 ： 令和９年１月１６日（土）14時00分～15時10分 場 所 ： 大阪府立伯太高等学校 2026年 第3回オープンスクール.pdf 令和８年度 第１回 オープンスクー"
       }
     ],
     "apply": null,
@@ -2617,14 +2624,6 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-10",
-        "label": "学校説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://minoh-high-school.com/blog/?p=11796",
-        "evidence": "込み確認のメールをお送りします。（追加で申し込みされた方は、12月10日(木)までに登録確認メールを送ります。） 【学校説明会に関する質問】 その他、学校説明会に関するご質問やご不明な点等がございましたら、以下のリンクよりお問い合わせ内容をご入力ください。担当者より"
-      },
-      {
         "date": "2026-12-12",
         "label": "学校説明会",
         "reservation": null,
@@ -2770,7 +2769,7 @@
     "name": "英風高等学校",
     "website": "https://eifu.ed.jp/",
     "reached": true,
-    "pages": 2,
+    "pages": 3,
     "events": [],
     "apply": null,
     "note": ""
@@ -2792,14 +2791,6 @@
     "reached": true,
     "pages": 4,
     "events": [
-      {
-        "date": "2026-12-10",
-        "label": "入試説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.otemon-js.ed.jp/posts/view/7776/",
-        "evidence": "いません。データにてご提供いたします。 〇お申込み期限 ： 12月10日(木) 〇お申込み方法 ： 来校型または動画配信型をご選択ください ※本イベントと第1回入試説明会（9月12日開催)、第2回入試説明会(10月24日開催)はすべて同じ内容です。 ※上記ご注意をご確認の上、申込サイトの【第3回高校入試説明会"
-      },
       {
         "date": "2026-12-12",
         "label": "入試説明会",
@@ -3502,13 +3493,13 @@
         "label": "説明会",
         "reservation": null,
         "confidence": "high",
-        "source": "https://kinran.ed.jp/",
-        "evidence": "開始しました 2026年12月1日 イベント情報 【受付中】12/11(金)イブニング説明会 2026年11月24日 イベント情報 【イベントレポート】9/26開催オープンスクール 2026年9月28日 イベント情報 【イベントレポ"
+        "source": "https://kinran.ed.jp/event/48812/",
+        "evidence": "ち物】特になし 【申込締切日】12月10日（木）12:00 12/11(金)イブニング説明会 お申込みはこちら イベント情報 関連記事 【受付中】高校入試説明会 2026年12月10日 【イベントレポート】9/26開催オープンスクー"
       }
     ],
     "apply": {
-      "url": "https://kinran.ed.jp/entry-events/3/",
-      "label": "締切間近 12.12（土） 12月12日 第3回 高校入試説明会 ●学校紹介 ›"
+      "url": "https://kinran.ed.jp/admissions/",
+      "label": "12/11(金)イブニング説明会お申込みはこちら"
     },
     "note": ""
   },
@@ -3683,7 +3674,15 @@
         "reservation": null,
         "confidence": "high",
         "source": "http://konkoyao.ed.jp/event/",
-        "evidence": "/12 SAT 【サタデー個別相談会】 対象：小6 サタデー個別相談会 12/12(土)・19(土)の2日間 9：00～17：00の間でご都合の良い時間帯を選択ください。 各時間帯とも相談枠に限りがありますので、お申し込みはお早"
+        "evidence": "/19 SAT 【サタデー個別相談会】 対象：小6 サタデー個別相談会 12/12(土)・19(土)の2日間 9：00～17：00の間でご都合の良い時間帯を選択ください。 各時間帯とも相談枠に限りがありますので、お申し込みはお早"
+      },
+      {
+        "date": "2026-12-15",
+        "label": "個別相談会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "http://konkoyao.ed.jp/event/",
+        "evidence": "TUE 【アフタヌーン個別相談会】 対象：小6 アフタヌーン個別相談会 12/9(水)～12/15(火) 14：00～19：00の間で ご都合の良い時間帯を選択ください。 各時間帯とも相談枠に限りがありますので お申し込みはお早めに！ ご都合が"
       }
     ],
     "apply": {
@@ -3831,7 +3830,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "http://www.oskshoyo.ed.jp/",
-        "evidence": "高等学校 ニュース 2026.12.09 いよいよ最終回！ 12月12日(土) 第4回体験入学 学校生活 2026.12.09 「税に関する高校生の作文」表彰 昇陽中学校 ニュース 2026.11.21 入試説明会・プレテスト②を実施"
+        "evidence": "高等学校 ニュース 2026.12.10 いよいよ最終回！ 12月12日(土) 第4回体験入学 ニュース 2026.12.10 令和９年度入学志願書類(高校)に関する訂正 昇陽中学校 ニュース 2026.11.21 入試説明会・プレテ"
       }
     ],
     "apply": {
@@ -3846,8 +3845,20 @@
     "website": "http://www.seika-h.ed.jp/",
     "reached": true,
     "pages": 4,
-    "events": [],
-    "apply": null,
+    "events": [
+      {
+        "date": "2026-12-12",
+        "label": "入試説明会",
+        "reservation": "none",
+        "confidence": "high",
+        "source": "https://www.seika-h.ed.jp/from-office/%e3%81%84%e3%82%88%e3%81%84%e3%82%88%e6%98%8e%e6%97%a5%ef%bc%81%e7%b2%be%e8%8f%af%e9%ab%98%e6%a0%a1%e7%ac%ac%ef%bc%92%e5%9b%9e%e5%85%a5%e8%a9%a6%e8%aa%ac%e6%98%8e%e4%bc%9a%e3%81%a7%e3%81%99%ef%bc%81/",
+        "evidence": "第２回入試説明会です！ &nbsp; いよいよ明日開催！！ 2026年12月12日（土） 第2回 入試説明会 今年度最後の入試イベント！ 見て！ 聞いて！ 体験して！ 精華高校をまるごと知る一日！ 当日受付もOK！！ いよいよ明日に迫りました！ 今"
+      }
+    ],
+    "apply": {
+      "url": "https://mirai-compass.net/usr/oseikah/event/evtIndex.jsf",
+      "label": "申込フォーム"
+    },
     "note": ""
   },
   {
