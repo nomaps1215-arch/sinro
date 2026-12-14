@@ -162,11 +162,11 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www2.osaka-c.ed.jp/neyagawa/folder_1/post-26/",
-        "evidence": "（土） 時間：13：00～ ３部制 案内 申し込み 第３回 学校説明会 １月23日（土） 時間：13：00～ ３部制 オープンスクール 11月７日（土） 午前：授業見学・午後：学校説明会・部活動見学 案内 申し込み 部活動体験"
+        "evidence": "（土） 時間：13：00～ ３部制 ※終了しました 第３回 学校説明会 １月23日（土） 時間：13：00～ ２部制 案内 申し込み オープンスクール 11月７日（土） 午前：授業見学・午後：学校説明会・部活動見学 ※終了しまし"
       }
     ],
     "apply": {
-      "url": "https://www2.osaka-c.ed.jp/blog/neyagawa/jh/390025",
+      "url": "https://www2.osaka-c.ed.jp/blog/neyagawa/jh/395073",
       "label": "申し込み"
     },
     "note": ""
@@ -409,7 +409,7 @@
     "name": "大阪府立狭山高等学校",
     "website": "https://www.osaka-c.ed.jp/sayama/",
     "reached": true,
-    "pages": 3,
+    "pages": 4,
     "events": [],
     "apply": null,
     "note": ""
@@ -487,7 +487,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www2.osaka-c.ed.jp/suitahigashi/folder_0/post-111/",
-        "evidence": "ンスクールおよび学校見学会 第３回学校説明会について 日時：2027/1/16（土） 内容：説明会、校舎見学、個別相談、部活見学（実施している部活のみ） ※第２回学校説明会と同内容です。 ※第３回学校説明会は中学２年生の方も参加可能です！"
+        "evidence": "ンスクールおよび学校見学会 第３回学校説明会について 日時：2027/1/16（土） 内容：説明会、校舎見学、個別相談、部活見学（実施している部活のみ） ※第２回学校説明会と同内容です。 ※第３回学校説明会は中学２年生、１年生の方も参加可"
       }
     ],
     "apply": null,
@@ -525,8 +525,8 @@
         "label": "学校説明会",
         "reservation": null,
         "confidence": "high",
-        "source": "https://www2.osaka-c.ed.jp/akutagawa/folder_0/post-28/",
-        "evidence": "動見学・授業体験など） 個別相談会① 12/12（土）AM 学校説明会① 01/16（土）AM 個別相談会② 02/13（土）AM 大阪府立芥川高等学校 〒569-1027 大阪府高槻市浦堂1-12－1 TEL:072-689-0"
+        "source": "https://www2.osaka-c.ed.jp/akutagawa/",
+        "evidence": "動 News 重要なお知らせ 2026/12/14 【広報】1/16(土)学校説明会の申し込みについて 2026/12/10 【広報】12/12(土)個別相談会の申込について 2026/11/04 【広報】11/14(土)オ"
       },
       {
         "date": "2027-02-13",
@@ -538,8 +538,8 @@
       }
     ],
     "apply": {
-      "url": "https://www2.osaka-c.ed.jp/akutagawa/news/35137",
-      "label": "2026/12/10 【広報】12/12(土)個別相談会の申込について"
+      "url": "https://www2.osaka-c.ed.jp/akutagawa/news/35262",
+      "label": "2026/12/14 【広報】1/16(土)学校説明会の申し込みについて"
     },
     "note": ""
   },
@@ -909,7 +909,7 @@
     "pages": 0,
     "events": [],
     "apply": null,
-    "note": "取得できず（The read operation timed out）"
+    "note": "取得できず（<urlopen error timed out>）"
   },
   {
     "id": "pref-higashiosakamirai-t",
@@ -1241,16 +1241,16 @@
         "label": "個別相談会",
         "reservation": null,
         "confidence": "high",
-        "source": "https://obf-hs.com/admissions/events/open_school/",
-        "evidence": "の詳細を見る Consultation Meeting 入試個別相談会 Day 1 令和9年2月12日(金) 16:00〜18:00 Day 2 令和9年2月13日(土) 9:00〜12:00 Day 3 令和9年2月15日(月) 16:00〜18"
+        "source": "https://obf-hs.com/",
+        "evidence": "ink Business. Act Global. ~ 入試個別相談会 Day 1 令和9年2月12日（金） 16:00～18:00 Day 2 令和9年2月13日（土） 9:00～12:00 Day 3 令和9年2月15日（月） 16:00～18"
       },
       {
         "date": "2027-02-15",
         "label": "個別相談会",
         "reservation": null,
         "confidence": "high",
-        "source": "https://obf-hs.com/admissions/events/open_school/",
-        "evidence": "令和9年2月13日(土) 9:00〜12:00 Day 3 令和9年2月15日(月) 16:00〜18:00 個別相談会の詳細を見る 問い合わせ先 大阪府立大阪ビジネスフロンティア高等学校 教務部広報戦略 〒543-0042 大阪府大阪市天王寺区烏ヶ辻2-9-"
+        "source": "https://obf-hs.com/",
+        "evidence": "令和9年2月13日（土） 9:00～12:00 Day 3 令和9年2月15日（月） 16:00～18:00 入試個別相談会情報 入学者選抜情報 ,1,google01,{\"servicetype\":\"1\",\"designid\":\"google01\",\"domei"
       }
     ],
     "apply": null,
@@ -2065,13 +2065,16 @@
       {
         "date": "2027-01-30",
         "label": "オープンスクール",
-        "reservation": null,
+        "reservation": "required",
         "confidence": "high",
         "source": "https://www2.osaka-c.ed.jp/kaizukaminami/",
-        "evidence": "ブログ更新！（R8.11.07） 2026/11/14 秋のオープンスクール ご参加ありがとうございました。次回は１月30日（土）！ 2026/09/19 ２学期始業式 式辞 2026/07/17 １学期終業式式辞 お知らせ一覧 Information 最新情報 202"
+        "evidence": "​ 進路指導 部活動 ボランティア活動 卒業生の皆さまへ​ １月３０日(土)冬のオープンスクール申し込み​ News 重要なお知らせ 2026/12/14 NEW 【１月３０日(土)第３回オープンスクール】 2026/11/30 ✨🆕✨"
       }
     ],
-    "apply": null,
+    "apply": {
+      "url": "https://www2.osaka-c.ed.jp/kaizukaminami/folder_0/2026",
+      "label": "１月３０日(土)冬のオープンスクール申し込み​"
+    },
     "note": ""
   },
   {
@@ -2458,20 +2461,8 @@
     "website": "http://www.uenomiya-taishi.ed.jp",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-13",
-        "label": "入試説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://uenomiya-taishi.ed.jp/examinfo/entry-event/",
-        "evidence": "） 14:00～ 第2回入試説明会 中学生・保護者 PDF 2026. 12.13 （日） 14:00～ 第3回入試説明会 「入試過去問題解説会」 中学生・保護者 PDF 2026. 11.14 （土） 14:00～ おもなイベント 第1回入試説明会 対象 中学"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/utaishih/event/evtIndex.jsf",
-      "label": "お申込み"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -2929,16 +2920,8 @@
     "name": "大谷高等学校",
     "website": "http://www.osk-ohtani.ed.jp",
     "reached": true,
-    "pages": 4,
+    "pages": 3,
     "events": [
-      {
-        "date": "2026-12-13",
-        "label": "個別相談会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.osk-ohtani.ed.jp/",
-        "evidence": "］ 中学入試イベント情報一覧 高校入試EVENTS Sun 12/13 (日) 個別相談会（高校入試） 高校入試イベント情報一覧 受け継がれる大谷の女子教育 3つの教育方針 Three educational policies 4"
-      },
       {
         "date": "2026-12-17",
         "label": "説明会",
@@ -2984,13 +2967,13 @@
         "label": "オープンキャンパス",
         "reservation": null,
         "confidence": "high",
-        "source": "https://liberte.ed.jp/news/8091.php",
-        "evidence": "の作品を順にご紹介しています💇 次回の体験授業は ２０２６年１２月２０日（日） ヘアアレンジ＆パーマ基礎 美容大好きさん集まれ～❣💙 次回の 体験授業（オープンキャンパス）の詳細はHP で発表🙌 ぜひご覧ください👀 みなさまのご参加お待ちしております😊🙌 お申込はこちら 👉オープンキャンパス（12/20）の詳"
+        "source": "https://liberte.ed.jp/oc-news/8086.php",
+        "evidence": "体験❣ 興味あるコースを体験してくださいね🎵 今年度最終回オープンキャンパス12/20（日）10：00～ お気軽にご参加くださいませ😊✨✨ お待ちしております&nbsp;(ღ*ˇ ˇ*)｡o ▶▶オープンキャンパス詳細 ▶▶オープン"
       }
     ],
     "apply": {
       "url": "https://liberte.ed.jp/opencampus/reserve",
-      "label": "お申込はこちら"
+      "label": "▶▶オープンキャンパスお申し込み"
     },
     "note": ""
   },
@@ -3054,17 +3037,25 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-13",
-        "label": "入試説明会",
+        "date": "2027-02-19",
+        "label": "説明会",
         "reservation": null,
         "confidence": "high",
-        "source": "https://www.kansai-u.ac.jp/hokuyo/news2026/11/post_854.html",
-        "evidence": "合否可能性に関するご質問にはお答えできません。 〈第2回ミニ入試説明会〉 日時：12月13日(日) ①9:00～ ②11:00~ ③13:00～ （同内容三部制） 会場：本校高校校舎 人数：各回200名 （各家庭受験生保護者合わせて2名ま"
+        "source": "https://www.kansai-u.ac.jp/hokuyo/admission/capacity.html",
+        "evidence": "る保護者説明会にて書類提出となります。 --> （3）保護者説明会 専願 2027年2月19日(金) 10：00 併願 2027年3月18日(木) 13：00 ※兵庫県公立高校との併願合格者に限り、保護者説明会を3月18日(金)13:00に"
+      },
+      {
+        "date": "2027-03-18",
+        "label": "説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.kansai-u.ac.jp/hokuyo/admission/capacity.html",
+        "evidence": "&nbsp;&nbsp;13：00までに生徒情報WEB入力 2027年3月18日(木) 保護者説明会にて書類提出 ※兵庫県公立高校との併願合格者に限り、入学金納入期限を3月18日(金)13:00とします。また同日に実施する保護者説明会にて書"
       }
     ],
     "apply": {
-      "url": "https://mirai-compass.net/usr/khokuyoh/event/evtIndex.jsf",
-      "label": "入試イベント申し込みページ"
+      "url": "https://mirai-compass.net/usr/khokuyoh/common/login.jsf",
+      "label": "申込フォーム"
     },
     "note": ""
   },
@@ -3488,21 +3479,21 @@
         "label": "個別相談会",
         "reservation": null,
         "confidence": "high",
-        "source": "https://www.osaka-seisho.ed.jp/topics/1933/",
-        "evidence": "「12/20(日)第２回入試説明会」 「12/14(月)～12/18(金)個別相談会」 &nbsp; 以下、当日の注意となります。重要な内容を含んでおりますので、参加される方は 必ずご確認 ください。 &nbsp; ▼来場時"
+        "source": "https://www.osaka-seisho.ed.jp/topics/1918/",
+        "evidence": "した！ 12/12(土)第１回入試説明会 12/14(月)～12/18(金)個別相談会 12/20(日)第２回入試説明会 &nbsp; 入試説明会とは 「学校説明会」と「入試説明会」は何が違うのですか？という疑問を持たれる方が"
       },
       {
         "date": "2026-12-20",
         "label": "入試説明会",
         "reservation": null,
         "confidence": "high",
-        "source": "https://www.osaka-seisho.ed.jp/topics/1933/",
-        "evidence": "リック （現在受付可能のイベント） 「12/12(土)第１回入試説明会」 「12/20(日)第２回入試説明会」 「12/14(月)～12/18(金)個別相談会」 &nbsp; 以下、当日の注意となります。重要な内容を含んでおりますの"
+        "source": "https://www.osaka-seisho.ed.jp/topics/1918/",
+        "evidence": "回入試説明会 12/14(月)～12/18(金)個別相談会 12/20(日)第２回入試説明会 &nbsp; 入試説明会とは 「学校説明会」と「入試説明会」は何が違うのですか？という疑問を持たれる方が多くいらっしゃいます。「学校説明会"
       }
     ],
     "apply": {
       "url": "https://mirai-compass.net/usr/oskseish/event/evtIndex.jsf",
-      "label": "申込フォーム"
+      "label": "《申し込みはこちらをクリック！（miraicompass）》"
     },
     "note": ""
   },
@@ -3554,20 +3545,8 @@
     "website": "http://senshin-gakuen.jp",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-13",
-        "label": "オープンスクール",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://senshin-gakuen.jp/",
-        "evidence": "お知らせ TOP NEWS 一覧を見る 入試情報 お知らせ 2026年12月13日（日） １２月・１月（年末年始）の入試に関するお問い合わせについて 入試情報 入試イベント お知らせ 2026年12月12日（土） 第５回オープンスクールが開催されました！ 吹奏楽部 クラブ活動 2026年12月8日（火） 「池田市ウィン"
-      }
-    ],
-    "apply": {
-      "url": "https://senshin-gakuen.jp/form/",
-      "label": "参加申し込みフォーム"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -3596,11 +3575,11 @@
     "id": "priv-daisho",
     "name": "大商学園高等学校",
     "website": "http://www.daisho.ac.jp",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 4,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "note": ""
   },
   {
     "id": "priv-hs-2",
@@ -3658,20 +3637,8 @@
     "website": "https://www.tokai-gyosei.ed.jp/",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-13",
-        "label": "個別相談会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.tokai-gyosei.ed.jp/",
-        "evidence": "知らせ 中等部 入試 高校 「 五ツ木模擬テスト会連携 入試個別相談会12/13（日）」のご案内 2026.12.01 イベント お知らせ 中等部 高校 「 Team 仰星 二十歳のつどい」のご案内 2026.11.28 イベ"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/tgyoseij/common/login.jsf",
-      "label": "申込フォーム"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
