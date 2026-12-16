@@ -2954,15 +2954,17 @@
           {
             "date": "2027-01-16",
             "label": "説明会",
-            "reservation": null,
+            "reservation": "required",
             "confidence": "high",
             "source": "https://www2.osaka-c.ed.jp/suitahigashi/folder_0/post-111/"
           }
         ],
-        "reservation": null,
+        "reservation": "required",
         "source": "https://www2.osaka-c.ed.jp/suitahigashi/folder_0/post-111/",
         "checkedAt": "2026-12-16",
-        "evidence": "ンスクールおよび学校見学会 第３回学校説明会について 日時：2027/1/16（土） 内容：説明会、校舎見学、個別相談、部活見学（実施している部活のみ） ※第２回学校説明会と同内容です。 ※第３回学校説明会は中学２年生の方も参加可能です！"
+        "applyUrl": "https://www2.osaka-c.ed.jp/suitahigashi/news/35347",
+        "applyLabel": "2026/12/16 第３回学校説明会について（予約フォーム）",
+        "evidence": "および学校見学会 第３回学校説明会 （予約フォーム） 日時：2027/1/16（土） 内容：説明会、校舎見学、個別相談、部活見学（実施している部活のみ） ※第２回学校説明会と同内容です。 ※第３回学校説明会は中学２年生の方も参加可能です！"
       }
     },
     {
@@ -15437,26 +15439,26 @@
       "openSchool": {
         "events": [
           {
-            "date": "2026-12-16",
-            "label": "入試説明会",
-            "reservation": null,
-            "confidence": "high",
-            "source": "https://www.osaka-jogakuin.ed.jp/event/2565/"
-          },
-          {
             "date": "2026-12-19",
             "label": "オープンキャンパス",
             "reservation": null,
             "confidence": "high",
             "source": "https://www.osaka-jogakuin.ed.jp/event/2865/"
+          },
+          {
+            "date": "2027-03-13",
+            "label": "オープンキャンパス",
+            "reservation": null,
+            "confidence": "high",
+            "source": "https://www.osaka-jogakuin.ed.jp/event/2567/"
           }
         ],
         "reservation": "required",
-        "source": "https://www.osaka-jogakuin.ed.jp/event/2565/",
+        "source": "https://www.osaka-jogakuin.ed.jp/event/2865/",
         "checkedAt": "2026-12-16",
-        "applyUrl": "https://form.run/@2026-kobetsu1",
-        "applyLabel": "申込フォーム",
-        "evidence": "受験生 2026.12.16 中学校・高等学校個別相談会 入試説明会の内容について 対象 受験生・保護者 日時 2026年12月16日（水）14時30分〜16時50分 （受付開始時間：14時15分） 会場 南校舎 申し込み方法 当日実施の公開クリスマスに合わせてご参加いただける時"
+        "applyUrl": "https://form.run/@2026-OJFlora",
+        "applyLabel": "12/5 11:00より お申し込み開始",
+        "evidence": "クセス ホーム お知らせ TOPICS イベント イベント オープンキャンパス 保護者 小学４年 小学３年 小学２年 2026.12.19 中学校 OJ フローラ 対象 小学２年〜４年の女子とその保護者 日時 2026年12月19日（土）10時00分〜12時30分 （受付開始時間：9時30分） 会場 中学校校舎 申し込"
       }
     },
     {
@@ -16242,7 +16244,24 @@
         }
       ],
       "photoSource": "Wikimedia Commons",
-      "photoFetchedAt": "2026-09-10"
+      "photoFetchedAt": "2026-09-10",
+      "openSchool": {
+        "events": [
+          {
+            "date": "2027-01-12",
+            "label": "説明会",
+            "reservation": null,
+            "confidence": "high",
+            "source": "https://www.oyg.ed.jp/"
+          }
+        ],
+        "reservation": "required",
+        "source": "https://www.oyg.ed.jp/",
+        "checkedAt": "2026-12-16",
+        "applyUrl": "https://mirai-compass.net/usr/oygh/event/evtIndex.jsf",
+        "applyLabel": "入試イベント申込",
+        "evidence": "--> 2026.12.16 お知らせ 教員募集について【2027年1月12日(火)必着】 2026.09.03 お知らせ ※終了しました※【9月12日(土)】教員採用説明会を実施します 2026.08.28 お知らせ 【四條畷市･なわて教育フェスティバル】 2026.06.10 お知らせ 新しいパンフレットが完"
+      }
     },
     {
       "id": "priv-osakaryokuryo",
