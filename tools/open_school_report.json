@@ -673,7 +673,16 @@
     "website": "https://www2.osaka-c.ed.jp/kasugaoka",
     "reached": true,
     "pages": 4,
-    "events": [],
+    "events": [
+      {
+        "date": "2026-12-19",
+        "label": "学校説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www2.osaka-c.ed.jp/kasugaoka/news/35088/",
+        "evidence": "校説明会に関する情報を公開しました（26/12/17公開） 12/19(土) の第３回学校説明会に参加される方は、事前に以下の資料をご確認の上お越しください。（26/12/17公開） 2026_第3回_実施前連絡.pdf 2026_第3"
+      }
+    ],
     "apply": null,
     "note": ""
   },
@@ -1032,7 +1041,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www3.osaka-c.ed.jp/owa/juniorhs/post-104/",
-        "evidence": "ました。 １０/３１（土） １３：００〜１６：００ 第３回 オープンスクール → 申込は こちら １２/２４（木）１３：００〜１６：００ 学校説明会・個別相談会 １/３０（土）１３：３０～１６：００ 大阪府立桜和高等学校​ 〒530-0037 大阪府大阪"
+        "evidence": "ました。 １０/３１（土） １３：００〜１６：００ 第３回 オープンスクール → 申込は こちら １２/２４（木）１３：００〜１６：００ 学校説明会・個別相談会 １/３０（土）１３：３０～１６：００ 学校公式SNS 学校の様子について発信を行っております"
       },
       {
         "date": "2027-01-30",
@@ -1040,7 +1049,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www3.osaka-c.ed.jp/owa/juniorhs/post-104/",
-        "evidence": "こちら １２/２４（木）１３：００〜１６：００ 学校説明会・個別相談会 １/３０（土）１３：３０～１６：００ 大阪府立桜和高等学校​ 〒530-0037 大阪府大阪市北区松ヶ枝町1-38 TEL:(06)-6351-0036"
+        "evidence": "こちら １２/２４（木）１３：００〜１６：００ 学校説明会・個別相談会 １/３０（土）１３：３０～１６：００ 学校公式SNS 学校の様子について発信を行っております。 ぜひ、遊びに来てください。 ▼詳しいレポート・エピソードは"
       }
     ],
     "apply": null,
@@ -1052,7 +1061,16 @@
     "website": "https://www3.osaka-c.ed.jp/sakuranomiya",
     "reached": true,
     "pages": 1,
-    "events": [],
+    "events": [
+      {
+        "date": "2027-01-16",
+        "label": "オープンスクール",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www3.osaka-c.ed.jp/sakuranomiya/",
+        "evidence": "財団 奨学金募集のご案内（１年生対象） お知らせ一覧 第６回オープンスクール １月１６日（土） 第７回オープンスクール １月３０日（土） 申込開始しました​ ​普通科、人間スポーツ科学科説明会、部活動見学、個別相談を行います。 現在、"
+      }
+    ],
     "apply": null,
     "note": ""
   },
@@ -2750,14 +2768,6 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-16",
-        "label": "入試説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.shodaisakai.ac.jp/application/",
-        "evidence": "て ホーム ＞ WEB出願・イベント予約 オープンスクール・入試説明会について 12月16日(水)～12月19日(土)、12月21日(月)、12月22日(火)に実施する、学校見学会の申し込みを受付中です。 以下の申し込みサイトからご登録く"
-      },
-      {
         "date": "2026-12-19",
         "label": "学校見学会",
         "reservation": null,
@@ -2831,7 +2841,7 @@
         "reservation": "required",
         "confidence": "high",
         "source": "https://www.osaka-shinai.ac.jp/",
-        "evidence": "News お知らせ 一覧を見る 2026.12.16 大学 3月21日（日）に『春のオープンキャンパス』（事前予約制・定員制）を開催いたします。 2026.12.11 お知らせ 【プレスリリース】大阪信愛学院がOsaka Metro今里筋線2"
+        "evidence": "：２０歳の集い（成人の祝福式） 2026.12.16 大学 3月21日（日）に『春のオープンキャンパス』（事前予約制・定員制）を開催いたします。 2026.12.11 お知らせ 【プレスリリース】大阪信愛学院がOsaka Metro今里筋線2"
       }
     ],
     "apply": {
@@ -3499,7 +3509,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www.seika-h.ed.jp/",
-        "evidence": "その他 学校電話受付時間のお知らせ 2026 12/15 個別相談会12月20日（日）まだ申し込み可能です！ 2026 12/14 【入試関連】第２回 入試説明会 2026 12/12 いよいよ明日！精華高校第２回入試説明会で"
+        "evidence": "2/16 学校電話受付時間のお知らせ 2026 12/15 個別相談会12月20日（日）まだ申し込み可能です！ 2026 12/14 【入試関連】第２回 入試説明会 2026 12/12 いよいよ明日！精華高校第２回入試説明会で"
       }
     ],
     "apply": {
@@ -3542,21 +3552,21 @@
         "label": "個別相談会",
         "reservation": null,
         "confidence": "high",
-        "source": "https://www.osaka-seisho.ed.jp/topics/1918/",
-        "evidence": "した！ 12/12(土)第１回入試説明会 12/14(月)～12/18(金)個別相談会 12/20(日)第２回入試説明会 &nbsp; 入試説明会とは 「学校説明会」と「入試説明会」は何が違うのですか？という疑問を持たれる方が"
+        "source": "https://www.osaka-seisho.ed.jp/topics/1964/",
+        "evidence": "「12/20(日)第２回入試説明会」 「12/14(月)～12/18(金)個別相談会」 &nbsp; 以下、当日の注意となります。重要な内容を含んでおりますので、参加される方は 必ずご確認 ください。 &nbsp; ▼来場時"
       },
       {
         "date": "2026-12-20",
         "label": "入試説明会",
         "reservation": null,
         "confidence": "high",
-        "source": "https://www.osaka-seisho.ed.jp/topics/1918/",
-        "evidence": "回入試説明会 12/14(月)～12/18(金)個別相談会 12/20(日)第２回入試説明会 &nbsp; 入試説明会とは 「学校説明会」と「入試説明会」は何が違うのですか？という疑問を持たれる方が多くいらっしゃいます。「学校説明会"
+        "source": "https://www.osaka-seisho.ed.jp/",
+        "evidence": "port HTML5 video tag. 重要なお知らせ 2026.12.17 12/20(日)第2回入試説明会にご参加の皆様へ 2026.12.07 12/12,20入試説明会・12/14～18個別相談会 申込受付中！ PICK UP TOPICS"
       }
     ],
     "apply": {
-      "url": "https://mirai-compass.net/usr/oskseish/event/evtIndex.jsf",
-      "label": "《申し込みはこちらをクリック！（miraicompass）》"
+      "url": "https://www.osaka-seisho.ed.jp/topics/1918/",
+      "label": "2026.12.07 12/12,20入試説明会・12/14～18個別相談会 申"
     },
     "note": ""
   },
@@ -3690,8 +3700,20 @@
     "website": "http://www.tg-group.ac.jp/tgkoko",
     "reached": true,
     "pages": 4,
-    "events": [],
-    "apply": null,
+    "events": [
+      {
+        "date": "2027-02-27",
+        "label": "説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://tg-group.ac.jp/tgkoko/i/ipc/session/",
+        "evidence": "0 土 転編入 新入学 都合により日程が変更になりました。 2/27（土）に開催します。 2/27 土 転編入 新入学 &nbsp; CONTENTS MENU 美術コースの体験授業＆説明会 下記内容で美術コースの体験授業を実施します。美術コースに興味のある方は是非ご参加ください。当日の道具・準備物はすべてこちらで用意"
+      }
+    ],
+    "apply": {
+      "url": "https://tg-group.ac.jp/tgkoko/i/ipc/session/reserve-consultation/",
+      "label": "申込フォーム"
+    },
     "note": ""
   },
   {
@@ -3772,7 +3794,10 @@
         "evidence": "会場相談会 2026年度 学校説明会の日程 ※2025年度の説明会は終了しました。お電話にて個別相談をご予約ください。 0120-750-150 --> 5月9日（土） 5月23日（土） 6月6日（土） 6月20日（土） 7月11日（土） 7月25日（土） 8月29日（土） 9月12日（土） 9月26日（土） 10月1"
       }
     ],
-    "apply": null,
+    "apply": {
+      "url": "https://www.nagaodani.ed.jp/future/how-to-apply/",
+      "label": "申込フォーム"
+    },
     "note": ""
   },
   {
@@ -3793,12 +3818,12 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-16",
+        "date": "2026-12-24",
         "label": "個別相談会",
         "reservation": null,
         "confidence": "high",
         "source": "https://www.baika-jh.ed.jp/high-school/exam/infosession/",
-        "evidence": "年生、保護者対象 詳細 WEB お申し込み 申し込み受付中 個別相談会 日時 12/16（水）～12/24（木） ※12/20（日）をのぞく 対象 中学3年生、保護者対象 詳細 WEB お申し込み 12/1~お申し込み開始 申し込み受"
+        "evidence": "年生、保護者対象 詳細 WEB お申し込み 申し込み受付中 個別相談会 日時 12/16（水）～12/24（木） ※12/20（日）をのぞく 対象 中学3年生、保護者対象 詳細 WEB お申し込み 12/1~お申し込み開始 申し込み受付中 --> 20"
       }
     ],
     "apply": {
