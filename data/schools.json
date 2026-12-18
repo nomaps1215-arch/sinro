@@ -2534,7 +2534,7 @@
           {
             "date": "2027-01-30",
             "label": "学校説明会",
-            "reservation": null,
+            "reservation": "required",
             "confidence": "high",
             "source": "https://www.osaka-c.ed.jp/fujiidera-t/zennichi/info_session/index.html"
           }
@@ -2542,9 +2542,9 @@
         "reservation": "required",
         "source": "https://www.osaka-c.ed.jp/fujiidera-t/zennichi/info_session/index.html",
         "checkedAt": "2026-12-18",
-        "applyUrl": "https://docs.google.com/forms/d/1RQV5cWjlVSCmONIo1OsXpwg9ySjlgBZ5YkrtA_dHVwM/edit",
-        "applyLabel": "申込フォーム",
-        "evidence": "加申し込みは、開催日の約１か月前に案内いたします。 ●第３回学校説明会 開催日時 : 令和９年 １月 ３０日(土) １４:００～１６:００（受付 １３:３０～） ※参加申し込みは、開催日の約１か月前に案内いたします。 体験入学会 （今年度２回開催） 【開"
+        "applyUrl": "https://forms.gle/UbMXiQ3AHWzUod749",
+        "applyLabel": "【申し込みフォーム】",
+        "evidence": "加申し込みは、開催日の約１か月前に案内いたします。 ●第３回学校説明会⇒ 【申し込みフォーム】 開催日時 : 令和９年 １月 ３０日(土) １４:００～１６:００（受付 １３:３０～） ※参加申し込みは、開催日の約１か月前に案内いたします。 ※申し込み締め切りは、１月２８日（木"
       },
       "photos": [
         {
@@ -7157,7 +7157,7 @@
         "checkedAt": "2026-12-18",
         "applyUrl": "https://forms.gle/MkdNp1EQhVmJU9ck7",
         "applyLabel": "1月16日(土)学校説明会申し込みはこちら【12月21日(月)16時から申込開始",
-        "evidence": "udents お知らせ 台湾研修旅行ブログ NEW --> 2026/12/14 1月16日(土)学校説明会申し込みはこちら【12月21日(月)16時から申込開始】 NEW 2026/12/2 12月 学校説明会【第二次募集】定員に達したため締め切"
+        "evidence": "お知らせ 2026/12/18 台湾研修旅行ブログ NEW 2026/12/14 1月16日(土)学校説明会申し込みはこちら【12月21日(月)16時から申込開始】 NEW 2026/12/2 12月 学校説明会【第二次募集】定員に達したため締め切"
       }
     },
     {
@@ -11823,13 +11823,27 @@
             "reservation": "required",
             "confidence": "high",
             "source": "https://www.osaka-c.ed.jp/kaizuka/open-school.html"
+          },
+          {
+            "date": "2027-01-16",
+            "label": "学校説明会",
+            "reservation": "required",
+            "confidence": "high",
+            "source": "https://www.osaka-c.ed.jp/kaizuka/open-school.html"
+          },
+          {
+            "date": "2027-02-13",
+            "label": "学校説明会",
+            "reservation": "required",
+            "confidence": "high",
+            "source": "https://www.osaka-c.ed.jp/kaizuka/open-school.html"
           }
         ],
         "reservation": "required",
         "source": "https://www.osaka-c.ed.jp/kaizuka/open-school.html",
         "checkedAt": "2026-12-18",
-        "applyUrl": "https://forms.gle/M2VdsTiBCUEE8y2B9",
-        "applyLabel": "お申し込みはコチラ",
+        "applyUrl": "https://forms.gle/rejqn9gALUn95c7w5",
+        "applyLabel": "申込フォーム",
         "evidence": "、こちらからお申し込みいただけます。 学校説明会詳細 第1回学校説明会 日時 2026年12月19日(土)10:00~11:30(受付開始 9:30) 申込期間 12月1日(火)~ 12月19日(土) お申し込みフォーム（Googleフォーム）"
       },
       "photos": [
@@ -18205,15 +18219,13 @@
             "label": "学校説明会",
             "reservation": null,
             "confidence": "high",
-            "source": "https://www.kohs.ed.jp/information/38416/"
+            "source": "https://www.kohs.ed.jp/topics/39751/"
           }
         ],
-        "reservation": "required",
-        "source": "https://www.kohs.ed.jp/information/38416/",
+        "reservation": null,
+        "source": "https://www.kohs.ed.jp/topics/39751/",
         "checkedAt": "2026-12-18",
-        "applyUrl": "https://mirai-compass.net/usr/knkohsh/event/evtIndex.jsf",
-        "applyLabel": "申込フォーム",
-        "evidence": "2/19） 受付中 高校・学校説明会（12/19） 受付中 12月19日（土） に学校説明会を開催いたします。 学校説明会では学校紹介、入試や募集要項について説明を行います。そのあとは自由に校内見学や個別相談コーナーで受験・部活・奨"
+        "evidence": "つきまして】 TOPICS 高校NEWS 高校入試情報 ⁡ 12月19日（土）10時から「第4回学校説明会」を開催いたします！📢 ※今年度としては、最後の開催となります。 ⁡ お申し込みいただいた皆さまのご参加を、教職員・生徒一同、心よりお待ちし"
       }
     },
     {
@@ -18941,7 +18953,24 @@
         }
       ],
       "photoSource": "Wikimedia Commons",
-      "photoFetchedAt": "2026-09-10"
+      "photoFetchedAt": "2026-09-10",
+      "openSchool": {
+        "events": [
+          {
+            "date": "2027-01-04",
+            "label": "入試説明会",
+            "reservation": null,
+            "confidence": "high",
+            "source": "https://www.highs.josho.ac.jp/"
+          }
+        ],
+        "reservation": "required",
+        "source": "https://www.highs.josho.ac.jp/",
+        "checkedAt": "2026-12-18",
+        "applyUrl": "https://mirai-compass.net/usr/joshogj/event/evtIndex.jsf",
+        "applyLabel": "各種イベント申込み",
+        "evidence": "ただきます。 ■冬期休業期間 2026年12月26日（土）～2027年1月4日（月） 上記期間中は、お電話での対応、パンフレットの資料発送などがお休みとなり... 2026.12.12 入試お知らせ 入試説明会 中学校 高等学校 12/12（土）「追加入試説明会」を実施しました 本日、本校に一度も来られたことがない小学"
+      }
     },
     {
       "id": "priv-keiko-josho",
