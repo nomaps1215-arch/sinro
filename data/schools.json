@@ -8506,15 +8506,22 @@
             "label": "学校説明会",
             "reservation": null,
             "confidence": "high",
-            "source": "https://sumiyoshi.ed.jp/blog/2026/12/19/post-8699/"
+            "source": "https://sumiyoshi.ed.jp/"
+          },
+          {
+            "date": "2027-01-16",
+            "label": "学校説明会",
+            "reservation": null,
+            "confidence": "high",
+            "source": "https://sumiyoshi.ed.jp/2026/12/19/post-8612/"
           }
         ],
         "reservation": "required",
-        "source": "https://sumiyoshi.ed.jp/blog/2026/12/19/post-8699/",
+        "source": "https://sumiyoshi.ed.jp/",
         "checkedAt": "2026-12-19",
         "applyUrl": "https://sumiyoshi.ed.jp/category/for-junior/",
         "applyLabel": "学校説明会 お申し込みご案内はこちら",
-        "evidence": "6651-0525 FAX 06-6653-9163 第2回学校説明会を開催しました 2026 年 12 月 19 日 (土) ホーム 住高ブログ 第2回学校説明会を開催しました 12月19日（土）午前に本校と北畠会館（同窓会館）で第2回学校説明会を開催いたしました"
+        "evidence": "風で、 世界に羽ばたく人材を 育成する 新着情報 NEWS 2026 年 12 月 19 日 (土) 中学生の皆様へ 追加実施決定！令和８年度 第３回学校説明会について 2026 年 10 月 29 日 (木) お知らせ 【お知らせ】望遠鏡で月や土星を見よう！「住高★星空教室」開催のご案内（11/1"
       }
     },
     {
@@ -8913,14 +8920,14 @@
             "label": "学校説明会",
             "reservation": null,
             "confidence": "high",
-            "source": "https://www2.osaka-c.ed.jp/hannan/folder_0/post-93/"
+            "source": "https://www2.osaka-c.ed.jp/hannan/"
           }
         ],
         "reservation": "required",
         "source": "https://www2.osaka-c.ed.jp/hannan/",
         "checkedAt": "2026-12-19",
-        "applyUrl": "https://www2.osaka-c.ed.jp/hannan/news/35141",
-        "applyLabel": "2026/11/19 【申込受付中】 12/19(土) 第３回学校説明会",
+        "applyUrl": "https://www2.osaka-c.ed.jp/hannan/news/35389",
+        "applyLabel": "2026/12/19 【申込受付中】1月16日(土)第４回学校説明会",
         "evidence": "事業者の募集について 2026/11/19 【申込受付中】 12/19(土) 第３回学校説明会 2026/10/08 【申込受付中】 11/7(土)クラブ体験/オープンスクール 2026/10/01 67期 北海道修学旅行ブログを開設"
       },
       "photos": [
@@ -14231,7 +14238,7 @@
         "checkedAt": "2026-12-19",
         "applyUrl": "https://mirai-compass.net/usr/ototemaj/event/evtIndex.jsf",
         "applyLabel": "入試イベントのお申し込み",
-        "evidence": "中学 NEW 2026.12.12 入試情報 □高校入試□ 12/21(月) 15:30から 特別回 高校入試説明会 を追加開催！ 高校 NEW 2026.12.12 入試情報 □高校入試□ 第3回高校入試説明会を開催しました 高校 NEW 2026.12"
+        "evidence": "続延長 中学 2026.12.12 入試情報 □高校入試□ 12/21(月) 15:30から 特別回 高校入試説明会 を追加開催！ 高校 2026.12.12 入試情報 □高校入試□ 第3回高校入試説明会を開催しました 高校 2026.12.12 入試情報"
       }
     },
     {
@@ -15690,7 +15697,7 @@
         "checkedAt": "2026-12-19",
         "applyUrl": "https://mirai-compass.net/usr/oseikeih/event/evtIndex.jsf",
         "applyLabel": "お申し込みはこちら",
-        "evidence": "9月13日(土)・14日(日)文化祭の見学について --> 12月19日(土)オープンスクールに参加される皆様へお願い 2025年度オープンスクールは全て終了しました。2026年度に実施するオープンスクールについては日程が決まり次第お"
+        "evidence": "9月13日(土)・14日(日)文化祭の見学について --> 12月19日(土)オープンスクールに参加される皆様へお願い --> 2025年度オープンスクールは全て終了しました。2026年度に実施するオープンスクールについては日程が決ま"
       },
       "admissionFee": {
         "amount": 200000,
@@ -16568,7 +16575,24 @@
         }
       ],
       "photoSource": "Wikimedia Commons",
-      "photoFetchedAt": "2026-09-10"
+      "photoFetchedAt": "2026-09-10",
+      "openSchool": {
+        "events": [
+          {
+            "date": "2026-12-19",
+            "label": "説明会",
+            "reservation": null,
+            "confidence": "high",
+            "source": "https://kaimei.ed.jp/"
+          }
+        ],
+        "reservation": "required",
+        "source": "https://kaimei.ed.jp/",
+        "checkedAt": "2026-12-19",
+        "applyUrl": "https://mirai-compass.net/usr/kaimeij/event/evtIndex.jsf",
+        "applyLabel": "中学校イベント申込",
+        "evidence": "）開催｜「中学」授業見学会 2026-11-12 入試情報 12/19（土）開催｜「中学」授業見学会 2026-10-31 入試情報 「中学個別見学会」開催のお知らせ 2026-10-07 入試情報 外部説明会（８月～11月開催分） 2026-06-24 入試情報 令和９年度「高校１次」生徒募集要項のお知らせ 2026"
+      }
     },
     {
       "id": "priv-kaorugaoka-liberte",
@@ -18239,15 +18263,15 @@
           {
             "date": "2026-12-19",
             "label": "学校説明会",
-            "reservation": null,
+            "reservation": "required",
             "confidence": "high",
-            "source": "https://www.kohs.ed.jp/topics/39751/"
+            "source": "https://www.kohs.ed.jp/topics/39708/"
           }
         ],
-        "reservation": null,
-        "source": "https://www.kohs.ed.jp/topics/39751/",
+        "reservation": "required",
+        "source": "https://www.kohs.ed.jp/topics/39708/",
         "checkedAt": "2026-12-19",
-        "evidence": "つきまして】 TOPICS 高校NEWS 高校入試情報 ⁡ 12月19日（土）10時から「第4回学校説明会」を開催いたします！📢 ※今年度としては、最後の開催となります。 ⁡ お申し込みいただいた皆さまのご参加を、教職員・生徒一同、心よりお待ちし"
+        "evidence": "って、有意義な時間となっていましたら幸いです💭✨ ⁡ 次回の学校説明会は･･･ 【12月19日（土）】に開催いたします！📢 今年度最後の説明会となりますので、本校に少しでも興味をお持ちくださっている皆さま、ぜひご参加をお待ちしております！🙂"
       }
     },
     {
