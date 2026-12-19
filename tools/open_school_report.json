@@ -316,7 +316,7 @@
     "name": "大阪府立大塚高等学校",
     "website": "https://www.otsuka.ed.jp/",
     "reached": true,
-    "pages": 3,
+    "pages": 4,
     "events": [
       {
         "date": "2027-01-16",
@@ -933,11 +933,11 @@
     "id": "pref-joto-tech",
     "name": "大阪府立城東工科高等学校",
     "website": "https://joto-tech.ed.jp/",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 2,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "note": ""
   },
   {
     "id": "pref-higashiosakamirai-t",
@@ -1343,7 +1343,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www2.osaka-c.ed.jp/higashiyodogawa/",
-        "evidence": "ews 重要なお知らせ 2026/12/15 【📢受付中!】1月16日(土) 開催 「第3回 学校説明会」 のお知らせ(中学生・保護者の皆さまへ） 2026/12/12 【📢受付中!】1月16日(土) 開催 「第3回 学校説明会」（ 🟢多文化生"
+        "evidence": "の学校閉庁日のお知らせ 2026/12/15 【📢受付中!】1月16日(土) 開催 「第3回 学校説明会」 のお知らせ(中学生・保護者の皆さまへ） 2026/12/12 【📢受付中!】1月16日(土) 開催 「第3回 学校説明会」（ 🟢多文化生"
       }
     ],
     "apply": {
@@ -1532,8 +1532,20 @@
     "website": "https://sumiyoshi.ed.jp/",
     "reached": true,
     "pages": 4,
-    "events": [],
-    "apply": null,
+    "events": [
+      {
+        "date": "2026-12-19",
+        "label": "学校説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://sumiyoshi.ed.jp/blog/2026/12/19/post-8699/",
+        "evidence": "6651-0525 FAX 06-6653-9163 第2回学校説明会を開催しました 2026 年 12 月 19 日 (土) ホーム 住高ブログ 第2回学校説明会を開催しました 12月19日（土）午前に本校と北畠会館（同窓会館）で第2回学校説明会を開催いたしました"
+      }
+    ],
+    "apply": {
+      "url": "https://sumiyoshi.ed.jp/category/for-junior/",
+      "label": "学校説明会 お申し込みご案内はこちら"
+    },
     "note": ""
   },
   {
@@ -2710,6 +2722,14 @@
         "confidence": "high",
         "source": "https://www.kun-ei.jp/admission/hs_events/",
         "evidence": "00 2026年11月28日(土) 10:00～12:00 オープンキャンパスを兼ねます 2026年12月 6日(日) 10:00～12:00 2026年12月20日(日) 10:00～12:00 留学フェア 2026年7月20日(月・祝) 14:00～15:00 2026年10月25日(日) 14:00～15"
+      },
+      {
+        "date": "2027-01-21",
+        "label": "プレテスト",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.kun-ei.jp/admission/jhs_events/",
+        "evidence": ":00 2026年12月5日(土) 10:00～12:00 2027年1月21日(木) 17:30～18:30（D日程対象） 中学入試プレテスト （１）2026年10月10日(土) 8:45～12:45 （２）2026年11月21日(土) 8:45～12:45 プレテスト解説会（プレ"
       }
     ],
     "apply": {
@@ -3033,17 +3053,14 @@
     "events": [
       {
         "date": "2026-12-20",
-        "label": "オープンキャンパス",
+        "label": "説明会",
         "reservation": null,
         "confidence": "high",
-        "source": "https://liberte.ed.jp/oc-news/8136.php",
-        "evidence": "ンキャンパス開催！ 🌸 今年最後のオープンキャンパス開催！ オープンキャンパス 2026.12.14 12月20日（日）、香ヶ丘リベルテ高校で今年最後のオープンキャンパスを開催します！ 今回もリベルテならではの魅力や楽しさがいっぱい！ 美容・メイク・ネイル・フ"
+        "source": "https://liberte.ed.jp/oc-news/8155.php",
+        "evidence": "迷っているみなさんも、ぜひお越しください！ 📅【開催日時】 12月20日（日） 受付 9:20～ 全体説明会 10:10～ ✨今年最後のオープンキャンパス！ 教職員・在校生一同、みなさんにお会いできることを楽しみにしています！ ‹ 前の記事 記事一"
       }
     ],
-    "apply": {
-      "url": "https://liberte.ed.jp/opencampus/reserve",
-      "label": "▶▶オープンキャンパスお申し込み"
-    },
+    "apply": null,
     "note": ""
   },
   {
@@ -3557,14 +3574,6 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-18",
-        "label": "個別相談会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.osaka-seisho.ed.jp/topics/1964/",
-        "evidence": "「12/20(日)第２回入試説明会」 「12/14(月)～12/18(金)個別相談会」 &nbsp; 以下、当日の注意となります。重要な内容を含んでおりますので、参加される方は 必ずご確認 ください。 &nbsp; ▼来場時"
-      },
-      {
         "date": "2026-12-20",
         "label": "入試説明会",
         "reservation": null,
@@ -3627,20 +3636,8 @@
     "website": "http://senshin-gakuen.jp",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-18",
-        "label": "オープンスクール",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://senshin-gakuen.jp/",
-        "evidence": "薬物乱用防止講習会を行いました！ 授業 学校行事 学校生活 2026年12月18日（金） 第５回オープンスクールが開催されました！ 入試情報 入試イベント お知らせ 2026年12月12日（土） 「池田市ウィンドフェスティバル」に出演します♪ 吹奏楽部"
-      }
-    ],
-    "apply": {
-      "url": "https://senshin-gakuen.jp/form/",
-      "label": "参加申し込みフォーム"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -3942,17 +3939,17 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-19",
-        "label": "個別相談会",
-        "reservation": "required",
+        "date": "2027-02-20",
+        "label": "学校説明会",
+        "reservation": null,
         "confidence": "high",
-        "source": "https://poole.ed.jp/event/post-4731/",
-        "evidence": "試直前個別相談会（全３回） 受付中 中高合同 入試に向けての個別相談会を実施します（完全予約制） 日時 2026.12.19 （土） 9：30〜16：30 12日(土）、17日（木）、19日（土）の３回実施 対象 小学６年生・中学３年生 女子（保護者のみでも可） 会場 本"
+        "source": "https://poole.ed.jp/event/post-1312/",
+        "evidence": "対象≫ 2.20 （土） 14:00 【中学校】2027春の学校説明会≪保護者対象≫ 受付中 準備中 中学 2027年度スタートに向けて まずはプール学院中学校を知ってください 日時 2027.2.20 （土） 14:00 対象 新小４～６年生女子（新小１～３年生も参加可能）の保護者 会場 本校 お知らせ 申し込みは２"
       }
     ],
     "apply": {
-      "url": "https://poole.ed.jp/event/post-1328/",
-      "label": "12.18 （金） 16:00〜17:30頃 【申込不要】 クリスマス・キャンド"
+      "url": "https://mirai-compass.net/usr/oskplgkj/event/evtIndex.jsf",
+      "label": "申込フォームはこちら"
     },
     "note": ""
   },
@@ -4022,8 +4019,20 @@
     "website": "http://www.hatsushiba.ed.jp/tondabayashi/",
     "reached": true,
     "pages": 4,
-    "events": [],
-    "apply": null,
+    "events": [
+      {
+        "date": "2026-12-19",
+        "label": "学校見学会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.rishogakuen.ed.jp/tondabayashi/nyushi-h/event/",
+        "evidence": "12 日(土) 9：00 開催場所 本校 詳細はこちら 最終学校見学会part② 申込期間 12月1日(火) 17:00 ～ 12月18日(金) 17:00 開催日時 2026年 12 月 19 日(土) 9：00 開催場所 本校 詳細はこちら FOLLOW US 〒584-0058 大阪府富田林市彼方1801番地 T"
+      }
+    ],
+    "apply": {
+      "url": "https://mirai-compass.net/usr/htndbysh/event/evtIndex.jsf",
+      "label": "申込フォーム"
+    },
     "note": ""
   },
   {
@@ -4049,7 +4058,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://riseisha.ed.jp/jhs/admissions/briefing/",
-        "evidence": "どの開催日時やその詳細についてご確認いただけます。 受付中 個別相談会（土曜日開催） 2026年12月19日（土） 13:30 〜 16:00 詳細はこちら 個別相談会（入試直前） 2027年1月9日（土） 10:00 〜 12:00 詳細はこちら 受付"
+        "evidence": "6年12月6日（日） 09:00 〜 10:30 受付終了 個別相談会（土曜日開催） 2026年12月19日（土） 13:30 〜 16:00 受付終了 個別相談 皆さまのご都合やご希望に合わせて、次の４つの相談スタイルからお選びいただけます。 来校相談"
       },
       {
         "date": "2027-01-09",
@@ -4057,7 +4066,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://riseisha.ed.jp/jhs/admissions/briefing/",
-        "evidence": "2月19日（土） 13:30 〜 16:00 詳細はこちら 個別相談会（入試直前） 2027年1月9日（土） 10:00 〜 12:00 詳細はこちら 受付終了 学校説明会 体験授業 2026年5月16日（土） 09:30 〜 12:00 受付終了"
+        "evidence": "どの開催日時やその詳細についてご確認いただけます。 受付中 個別相談会（入試直前） 2027年1月9日（土） 10:00 〜 12:00 詳細はこちら 受付終了 学校説明会 体験授業 2026年5月16日（土） 09:30 〜 12:00 受付終了"
       }
     ],
     "apply": {
