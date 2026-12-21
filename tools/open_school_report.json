@@ -307,23 +307,11 @@
     "id": "pref-otsuka",
     "name": "大阪府立大塚高等学校",
     "website": "https://www.otsuka.ed.jp/",
-    "reached": true,
-    "pages": 4,
-    "events": [
-      {
-        "date": "2027-01-16",
-        "label": "説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.otsuka.ed.jp/school_briefing/outline/",
-        "evidence": "なたでも参加できます 第６回 学校説明会 普通科・体育科合同説明会 クラブ見学 1月16日（土） 10：00～ □事前申し込み不要 当日受付でどなたでも参加できます 投稿日 : 2026年5月8日 カテゴリー : カテゴリー : タグ"
-      }
-    ],
-    "apply": {
-      "url": "https://forms.gle/D6mLtUf4aGigLjpw7",
-      "label": "申込フォーム"
-    },
-    "note": ""
+    "reached": false,
+    "pages": 0,
+    "events": [],
+    "apply": null,
+    "note": "取得できず（HTTP Error 500: Internal Server Error）"
   },
   {
     "id": "pref-ikuno",
@@ -781,14 +769,6 @@
         "confidence": "high",
         "source": "https://yamamoto-shs.ed.jp/for-applicants/orientation/",
         "evidence": "月１４日（土） 第１回学校説明会 １２月１９日（土） 第２回学校説明会 １月１６日（土） 第３回学校説明会 ※ご参加申し込みの詳細等は、各日程約１か月前に当ウェブサイト上でご案内します。 令和８年度学校説明会（外部団体等主催）"
-      },
-      {
-        "date": "2027-01-23",
-        "label": "学校説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://yamamoto-shs.ed.jp/%e7%ac%ac%ef%bc%92%e5%9b%9e%e5%ad%a6%e6%a0%a1%e8%aa%ac%e6%98%8e%e4%bc%9a12-19%e5%ae%9f%e6%96%bd%e7%94%b3%e3%81%97%e8%be%bc%e3%81%bf%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
-        "evidence": "26.12.15 中学生の皆さまへ 学校説明会情報 --> １月23日(土)に行われます学校説明会の申し込みを、12月22日(火)13時より開始いたします。 第3回は、9:30開始の一部のみ開催となっております。 ※お申し込みにつきまして"
       }
     ],
     "apply": {
@@ -856,12 +836,20 @@
     "pages": 4,
     "events": [
       {
+        "date": "2027-01-05",
+        "label": "学校説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://fuse.ed.jp/news/20261221/",
+        "evidence": "月21日 中学生の皆さん 保護者の皆さま 1月16日（土）の学校説明会は、1月5日（火）AM10時より本校のホームページにて募集を開始いたします。 お申込みはコチラ ↓ 令和9年1月 学校説明会について ニュース一覧へ戻る 大阪"
+      },
+      {
         "date": "2027-01-16",
         "label": "学校説明会",
         "reservation": null,
         "confidence": "high",
-        "source": "https://fuse.ed.jp/news/2026%ef%bc%88%e4%bb%a4%e5%92%8c8%ef%bc%89%e5%b9%b4%e5%ba%a6%e5%ad%a6%e6%a0%a1%e8%aa%ac%e6%98%8e%e4%bc%9a%e3%81%8a%e3%82%88%e3%81%b3%e5%ad%a6%e6%a0%a1%e8%a6%8b%e5%ad%a6%e4%bc%9a%e3%81%ab%e3%81%a4/",
-        "evidence": "） 学校説明会（学校説明、校内および部活動見学） 🔹 R9.1月16日（土） 学校説明会（学校説明、校内および部活動見学、布施高生との座談会） ※詳細や申込方法は、 各説明会の1か月前に学校ホームページで案内 します。 ニュース"
+        "source": "https://fuse.ed.jp/",
+        "evidence": "校説明会について 2026.12.21 学校見学会・説明会 令和９年1月1６日（土）学校説明会 【日時・場所】 令和９年1月1６日（土）大阪府立布施高等学校 視聴覚室 【内容】 ① 全体説明会（Googleフォームにて予約必要） 1回"
       }
     ],
     "apply": {
@@ -993,10 +981,10 @@
       {
         "date": "2026-12-24",
         "label": "オープンスクール",
-        "reservation": null,
+        "reservation": "none",
         "confidence": "high",
         "source": "https://www3.osaka-c.ed.jp/owa/juniorhs/post-104/",
-        "evidence": "ました。 １０/３１（土） １３：００〜１６：００ 第３回 オープンスクール → 申込は こちら １２/２４（木）１３：００〜１６：００ 学校説明会・個別相談会 １/３０（土）１３：３０～１６：００ 学校公式SNS 学校の様子について発信を行っております"
+        "evidence": "ました。 １０/３１（土） １３：００〜１６：００ 第３回 オープンスクール →事前 申込は終了しました。当日受付がありますのでぜひお越しください。 １２/２４（木）１３：００〜１６：００ 学校説明会・個別相談会 １/３０（土）１３：３０～１６：００ 学校公式SNS 学校の様子について発信を行っております"
       },
       {
         "date": "2027-01-30",
@@ -1004,7 +992,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www3.osaka-c.ed.jp/owa/juniorhs/post-104/",
-        "evidence": "こちら １２/２４（木）１３：００〜１６：００ 学校説明会・個別相談会 １/３０（土）１３：３０～１６：００ 学校公式SNS 学校の様子について発信を行っております。 ぜひ、遊びに来てください。 ▼詳しいレポート・エピソードは"
+        "evidence": "さい。 １２/２４（木）１３：００〜１６：００ 学校説明会・個別相談会 １/３０（土）１３：３０～１６：００ 学校公式SNS 学校の様子について発信を行っております。 ぜひ、遊びに来てください。 ▼詳しいレポート・エピソードは"
       }
     ],
     "apply": null,
@@ -1548,7 +1536,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www2.osaka-c.ed.jp/hannan/",
-        "evidence": "​ News お知らせ 2026/12/19 【申込受付中】1月16日(土)第４回学校説明会 2026/12/16 学校食堂営業及び自動販売機設置事業者の募集について 2026/11/19 【申込受付中】 12/19(土) 第３回学"
+        "evidence": "（12/29～1/3) 2026/12/19 【申込受付中】1月16日(土)第４回学校説明会 2026/12/16 学校食堂営業及び自動販売機設置事業者の募集について 2026/11/19 【申込受付中】 12/19(土) 第３回学"
       }
     ],
     "apply": {
@@ -1805,20 +1793,8 @@
     "website": "https://ohtori-hs.ed.jp/",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2027-01-16",
-        "label": "個別相談会",
-        "reservation": "required",
-        "confidence": "high",
-        "source": "https://ohtori-hs.ed.jp/2026/12/post-10528/",
-        "evidence": "味・関心ありましたら、以下のリンクからお申し込みください。 令和９年１月16日(土)12:00～15:00 個別相談会 一覧へもどる インフォメーション お知らせ 学校生活 中学生の皆さんへ 在校生の皆さんへ 保護者の皆様へ PTAより 部活動TOPICS"
-      }
-    ],
-    "apply": {
-      "url": "https://forms.gle/3c4xLkm85WtafnTHA",
-      "label": "申込フォーム"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -1830,11 +1806,11 @@
     "events": [
       {
         "date": "2027-01-16",
-        "label": "説明会",
+        "label": "学校説明会",
         "reservation": null,
         "confidence": "high",
         "source": "https://osaka-nougei.ed.jp/openschool/openschool_entry/",
-        "evidence": "第２回 １２月１９日（土） ９：３０～１２：３０ 第３回 １月１６日（土） ９：３０～１２：３０ 第４回 ２月 ６日（土） ９：３０～１２：３０ 説明会内容 全体説明会：入試に関して、進路に関して、学習活動について 見 学 会：各学科の農場や実習施設の見学・説明 欠席・遅刻の連絡 当日の欠席"
+        "evidence": "連絡フォームは こちら ] &nbsp; 令和８年度 第３回学校説明会（１月１６日（土））の時程について 次回の学校説明会は、以下の時程で行います。 １月１６日（土） ９：００～１２： ３０（受付９：３０～） ※詳細は後日掲載予"
       },
       {
         "date": "2027-02-06",
@@ -3355,11 +3331,11 @@
     "id": "priv-daisho",
     "name": "大商学園高等学校",
     "website": "http://www.daisho.ac.jp",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 4,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "note": ""
   },
   {
     "id": "priv-hs-2",
