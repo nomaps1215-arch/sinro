@@ -388,6 +388,14 @@
         "confidence": "high",
         "source": "https://www.osaka-c.ed.jp/fujiidera-t/zennichi/info_session/index.html",
         "evidence": "加申し込みは、開催日の約１か月前に案内いたします。 ●第３回学校説明会⇒ 【申し込みフォーム】 開催日時 : 令和９年 １月 ３０日(土) １４:００～１６:００（受付 １３:３０～） ※参加申し込みは、開催日の約１か月前に案内いたします。 ※申し込み締め切りは、１月２８日（木"
+      },
+      {
+        "date": "2027-02-13",
+        "label": "説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.osaka-c.ed.jp/fujiidera-t/zennichi/info_session/index.html",
+        "evidence": "ます。 ※申し込み締め切りは、１月２８日（木）です。 ●ミニ説明会 開催日時：令和９年２月1３日（土） 10:00～12:00（受付 9:30～） ※参加申し込みは、後日、改めてご案内いたします。 体験入学会 （今年度２回開催） 【開催内容】"
       }
     ],
     "apply": {
@@ -935,13 +943,13 @@
         "label": "学校説明会",
         "reservation": null,
         "confidence": "high",
-        "source": "https://www2.osaka-c.ed.jp/hiraokashofu/tyugakusei/setsumeikai/",
-        "evidence": "水)9:00～12月15日(火)17:00までです) 第３回学校説明会 令和９年 1月30日（土） ９：３０～１１：２０ 【時程】 受 付 ８：４５～ ９：３０ 全体説明 ９：３０～１０：１５ 授業体験 １０：３０～１１：２０＊希望する方"
+        "source": "https://www2.osaka-c.ed.jp/hiraokashofu/news/35399/",
+        "evidence": "案内 2026/12/21 第３回学校説明会のご案内 第３回学校説明会のご案内 令和９年１月30日（土）9:30～11:20 第３回学校説明会を開催します！ 今回は、 全体説明に加え、入試対策講座や本校の特色ある系列授業を体験できるプログラム"
       }
     ],
     "apply": {
-      "url": "https://forms.gle/YA6rUnh14mJLJZtZ8",
-      "label": "第１回学校説明会のお申し込みはこちら"
+      "url": "https://forms.gle/kh783kB2NS1FmC5y5",
+      "label": "第３回学校説明会のお申し込みはこちら"
     },
     "note": ""
   },
@@ -1258,7 +1266,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www.osaka-c.ed.jp/imamiya/",
-        "evidence": "お知らせ 2026/12/18 台湾研修旅行ブログ NEW 2026/12/14 1月16日(土)学校説明会申し込みはこちら【12月21日(月)16時から申込開始】 NEW 2026/12/2 12月 学校説明会【第二次募集】定員に達したため締め切"
+        "evidence": "お知らせ 2026/12/18 台湾研修旅行ブログ NEW 2026/12/14 1月16日(土)学校説明会申し込みはこちら【12月21日(月)16時から申込開始】 NEW 2026/11/30 学校説明会 各部活の活動予定一覧 NEW 2026/"
       }
     ],
     "apply": {
@@ -1682,7 +1690,7 @@
         "reservation": "required",
         "confidence": "high",
         "source": "https://www2.osaka-c.ed.jp/sakaikami/middleschooler/schooltour/",
-        "evidence": "土） 第１回学校説明会・体験入学 [本校]（事前申込必要） 令和９年１月２３日（土） 第２回学校説明会 [本校] 事前申込必要 一時募集受付期間 １２月１１日(金) ～ １月１７日(日) 二次募集受付期間 １月１８日(月) ～ １月２２日(金"
+        "evidence": "土） 第１回学校説明会・体験入学 [本校]（事前申込必要） 令和９年１月２３日（土） 第２回学校説明会 [本校] 事前申込必要 一次募集受付期間 １２月１１日(金) ～ １月１７日(日) 二次募集受付期間 １月１８日(月) ～ １月２２日(金"
       }
     ],
     "apply": {
@@ -2381,20 +2389,8 @@
     "website": "http://www.abeno-shogaku.ed.jp",
     "reached": true,
     "pages": 2,
-    "events": [
-      {
-        "date": "2026-12-20",
-        "label": "クラブ体験",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://abeno-shogaku.ed.jp/entrance-exam/",
-        "evidence": "会 2026年11月29日（日） 第2回入試説明会&amp;クラブ体験会 2026年12月20日（日） 各日程の時間や詳細な内容、申込み方法については各日時のリンク先をご確認ください。 （リンクが無い場合は準備中です。しばらくお待ち下さい）"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/abenosgh/common/login.jsf",
-      "label": "申込フォーム"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -2546,14 +2542,6 @@
     "reached": true,
     "pages": 4,
     "events": [
-      {
-        "date": "2026-12-20",
-        "label": "オープンキャンパス",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.kun-ei.jp/admission/hs_events/",
-        "evidence": "00 2026年11月28日(土) 10:00～12:00 オープンキャンパスを兼ねます 2026年12月 6日(日) 10:00～12:00 2026年12月20日(日) 10:00～12:00 留学フェア 2026年7月20日(月・祝) 14:00～15:00 2026年10月25日(日) 14:00～15"
-      },
       {
         "date": "2026-12-26",
         "label": "個別相談会",
@@ -2873,16 +2861,7 @@
     "website": "http://www.liberte.ed.jp",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-20",
-        "label": "説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://liberte.ed.jp/oc-news/8155.php",
-        "evidence": "迷っているみなさんも、ぜひお越しください！ 📅【開催日時】 12月20日（日） 受付 9:20～ 全体説明会 10:10～ ✨今年最後のオープンキャンパス！ 教職員・在校生一同、みなさんにお会いできることを楽しみにしています！ ‹ 前の記事 記事一"
-      }
-    ],
+    "events": [],
     "apply": null,
     "note": ""
   },
@@ -2974,20 +2953,8 @@
     "website": "http://www.hs.fuksi-kagk-u.ac.jp",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-20",
-        "label": "入試説明会",
-        "reservation": "required",
-        "confidence": "high",
-        "source": "https://www.hs.fuksi-kagk-u.ac.jp/open-campus_top/",
-        "evidence": "1月1日（日） 要予約 2026年12月5日（土） 要予約 2026年12月20日（日） 要予約 三重県 学校・入試説明会 2026年11月28日（土） 要予約 全コース 名張産業振興センター アスピア 10：00～11：00 文化祭 2026年9月19日（土）"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/fkskgkuh/event/evtIndex.jsf",
-      "label": "申込フォーム"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -3007,14 +2974,6 @@
     "reached": true,
     "pages": 1,
     "events": [
-      {
-        "date": "2026-12-20",
-        "label": "オープンスクール",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://koutoku.ac.jp/kinkiosaka/index.html",
-        "evidence": "、LINE・Instagramでお知らせします。 阪南本校のオープンスクールを予約する（Googleフォーム） 姫路キャンパス 11月21日（土） 11月29日（日） 12月12日（土） 12月20日（日） 2027年 1月9日（土） 3月13日（土） 第1部 10:30〜12:00 第2部 13:30〜15:00 山"
-      },
       {
         "date": "2027-01-09",
         "label": "オープンスクール",
@@ -3174,20 +3133,8 @@
     "website": "http://www.konkoutouin.ed.jp",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-20",
-        "label": "説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://konkoutouin.ed.jp/2026/12/05/%e7%ac%ac%ef%bc%92%e5%9b%9e%e3%80%80%e5%85%a5%e8%a9%a6%e7%b5%b5%e8%aa%ac%e6%98%8e%e4%bc%9a/",
-        "evidence": "くの皆様方にご来校いただき誠にありがとうございました。次回、12月20(日)が今年度最後の説明会となります。皆さんのご入学を心よりお待ち申し上げます。 ニュース一覧へ戻る 金光藤蔭高等学校 生野キャンパス 大阪市生野区小路東4-1-26"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/knktoinh/event/evtIndex.jsf",
-      "label": "申込フォーム"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -3330,20 +3277,8 @@
     "website": "http://www.seika-h.ed.jp/",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-20",
-        "label": "個別相談会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.seika-h.ed.jp/",
-        "evidence": "2/16 学校電話受付時間のお知らせ 2026 12/15 個別相談会12月20日（日）まだ申し込み可能です！ 2026 12/14 【入試関連】第２回 入試説明会 2026 12/12 いよいよ明日！精華高校第２回入試説明会で"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/oseikah/event/evtIndex.jsf",
-      "label": "申込フォーム"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -3362,20 +3297,8 @@
     "website": "http://www.osaka-seisho.ed.jp/",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-20",
-        "label": "入試説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.osaka-seisho.ed.jp/",
-        "evidence": "りました！ 2026.12.18 重要なお知らせ 入試情報 12/20(日)第2回入試説明会にご参加の皆様へ 2026.12.17 入試情報 第1回 入試説明会を実施しました！ 2026.12.12 校長室だより 入試情報 View"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/oskseish/event/evtIndex.jsf",
-      "label": "申込フォーム"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -3432,11 +3355,11 @@
     "id": "priv-daisho",
     "name": "大商学園高等学校",
     "website": "http://www.daisho.ac.jp",
-    "reached": true,
-    "pages": 4,
+    "reached": false,
+    "pages": 0,
     "events": [],
     "apply": null,
-    "note": ""
+    "note": "取得できず（<urlopen error timed out>）"
   },
   {
     "id": "priv-hs-2",
@@ -3681,7 +3604,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://poole.ed.jp/event/post-1312/",
-        "evidence": "対象≫ 2.20 （土） 14:00 【中学校】2027春の学校説明会≪保護者対象≫ 受付中 準備中 中学 2027年度スタートに向けて まずはプール学院中学校を知ってください 日時 2027.2.20 （土） 14:00 対象 新小４～６年生女子（新小１～３年生も参加可能）の保護者 会場 本校 お知らせ 申し込みは２"
+        "evidence": "対象≫ 2.20 （土） 14:00 【中学校】2027春の学校説明会≪保護者対象≫ 受付中 準備中 中学 2027年度スタートに向けて まずはプール学院中学校を知ってください 日時 2027.2.20 （土） 14:00 対象 新小４～６年生女子の保護者 会場 本校 お知らせ 申し込みは２０２７年１月２０日（水）～開"
       }
     ],
     "apply": {
