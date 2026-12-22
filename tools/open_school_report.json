@@ -307,11 +307,23 @@
     "id": "pref-otsuka",
     "name": "大阪府立大塚高等学校",
     "website": "https://www.otsuka.ed.jp/",
-    "reached": false,
-    "pages": 0,
-    "events": [],
-    "apply": null,
-    "note": "取得できず（HTTP Error 500: Internal Server Error）"
+    "reached": true,
+    "pages": 4,
+    "events": [
+      {
+        "date": "2027-01-16",
+        "label": "説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.otsuka.ed.jp/school_briefing/outline/",
+        "evidence": "なたでも参加できます 第６回 学校説明会 普通科・体育科合同説明会 クラブ見学 1月16日（土） 10：00～ □事前申し込み不要 当日受付でどなたでも参加できます 投稿日 : 2026年5月8日 カテゴリー : カテゴリー : タグ"
+      }
+    ],
+    "apply": {
+      "url": "https://forms.gle/D6mLtUf4aGigLjpw7",
+      "label": "申込フォーム"
+    },
+    "note": ""
   },
   {
     "id": "pref-ikuno",
@@ -445,7 +457,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www.osaka-c.ed.jp/suita/orientation.html",
-        "evidence": "・B:施設案内・C:校内散策) クラブ見学 個別相談 第4回学校説明会 ［受付フォーム] --> ［案内] --> 2027年2月13日(土) 10:10-12:00 吹田高校 学校説明 校内散策 個別相談 ※今後、変更があった場合はこちらで案内します。 ※本校で行う説明会は、すべ"
+        "evidence": "方にご来校いただきました。ありがとうございました！】 第4回学校説明会 ［受付フォーム] --> ［案内] --> 2027年2月13日(土) 10:10-12:00 吹田高校 学校説明 校内散策 個別相談 ※今後、変更があった場合はこちらで案内します。 ※本校で行う説明会は、すべ"
       }
     ],
     "apply": {
@@ -559,8 +571,20 @@
     "website": "https://www2.osaka-c.ed.jp/ohkanmuri/",
     "reached": true,
     "pages": 4,
-    "events": [],
-    "apply": null,
+    "events": [
+      {
+        "date": "2027-01-23",
+        "label": "オープンスクール",
+        "reservation": "none",
+        "confidence": "high",
+        "source": "https://www2.osaka-c.ed.jp/ohkanmuri/",
+        "evidence": "校 アニメーションを停止 Information 最新情報 2026/12/22 1月23日(土)10時 第４回オープンスクールについて更新しました。【体験入部なし・申込不要】 2026/12/21 事務室からのお知らせを更新しました。 2026/11/17 冬季休業"
+      }
+    ],
+    "apply": {
+      "url": "https://www2.osaka-c.ed.jp/ohkanmuri/news/33621",
+      "label": "2026/12/22 1月23日(土)10時 第４回オープンスクールについて更新"
+    },
     "note": ""
   },
   {
@@ -769,11 +793,19 @@
         "confidence": "high",
         "source": "https://yamamoto-shs.ed.jp/for-applicants/orientation/",
         "evidence": "月１４日（土） 第１回学校説明会 １２月１９日（土） 第２回学校説明会 １月１６日（土） 第３回学校説明会 ※ご参加申し込みの詳細等は、各日程約１か月前に当ウェブサイト上でご案内します。 令和８年度学校説明会（外部団体等主催）"
+      },
+      {
+        "date": "2027-01-23",
+        "label": "学校説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://yamamoto-shs.ed.jp/%e7%ac%ac%ef%bc%93%e5%9b%9e%e5%ad%a6%e6%a0%a1%e8%aa%ac%e6%98%8e%e4%bc%9a1-23%e5%ae%9f%e6%96%bd%e7%94%b3%e3%81%97%e8%be%bc%e3%81%bf/",
+        "evidence": "重要なお知らせ 中学生の皆さまへ 学校説明会情報 --> １月23日(土)に行われます学校説明会の申し込みを、12月22日(火)13時より開始いたします。 今回は9:30開始の一部制となっております。 ※下記の説明をよくお読みになってか"
       }
     ],
     "apply": {
-      "url": "https://yamamoto-shs.ed.jp/%e7%ac%ac%ef%bc%92%e5%9b%9e%e5%ad%a6%e6%a0%a1%e8%aa%ac%e6%98%8e%e4%bc%9a12-19%e5%ae%9f%e6%96%bd%e7%94%b3%e3%81%97%e8%be%bc%e3%81%bf%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
-      "label": "申込フォーム"
+      "url": "https://yamamoto-shs.ed.jp/%e7%ac%ac%ef%bc%93%e5%9b%9e%e5%ad%a6%e6%a0%a1%e8%aa%ac%e6%98%8e%e4%bc%9a1-23%e5%ae%9f%e6%96%bd%e7%94%b3%e3%81%97%e8%be%bc%e3%81%bf/",
+      "label": "2026.12.22 第３回学校説明会(１/23実施)申し込み"
     },
     "note": ""
   },
@@ -1338,7 +1370,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www.osaka-c.ed.jp/yodogawaseiryu/junior/open_school.html",
-        "evidence": "はこちらから 申込のキャンセルはこちら 第３回 ２０２７年 １月９日（土) １３:３０～(説明会・授業体験) 申込受付期間：2026年12月19日(土)17:00から2027年1月5日(火)9:00 申し込みはこちらから 申込後の確認は"
+        "evidence": "から 申込のキャンセルはこちら --> 第３回 ２０２７年 １月９日（土) １３:３０～(説明会・授業体験) 申込受付期間：2026年12月19日(土)17:00から2027年1月5日(火)9:00 申し込みはこちらから 申込後の確認は"
       }
     ],
     "apply": {
@@ -1507,11 +1539,11 @@
     "id": "pref-osaka-city-ib",
     "name": "大阪府立水都国際高等学校",
     "website": "https://osaka-city-ib.jp/",
-    "reached": true,
-    "pages": 4,
+    "reached": false,
+    "pages": 0,
     "events": [],
     "apply": null,
-    "note": ""
+    "note": "取得できず（<urlopen error timed out>）"
   },
   {
     "id": "pref-sumiyoshi-b",
@@ -2393,11 +2425,11 @@
     "id": "priv-josei",
     "name": "ヴェリタス城星学園高等学校",
     "website": "http://www.josei.ed.jp/",
-    "reached": true,
-    "pages": 1,
+    "reached": false,
+    "pages": 0,
     "events": [],
     "apply": null,
-    "note": ""
+    "note": "取得できず（<urlopen error timed out>）"
   },
   {
     "id": "priv-eishingakuen",
@@ -2423,11 +2455,11 @@
     "id": "priv-otemon-jh",
     "name": "追手門学院高等学校",
     "website": "https://www.otemon-jh.ed.jp",
-    "reached": true,
-    "pages": 4,
+    "reached": false,
+    "pages": 0,
     "events": [],
     "apply": null,
-    "note": ""
+    "note": "取得できず（<urlopen error timed out>）"
   },
   {
     "id": "priv-otemon-js",
@@ -2435,20 +2467,8 @@
     "website": "https://www.otemon-js.ed.jp/",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-21",
-        "label": "入試説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.otemon-js.ed.jp/",
-        "evidence": "続延長 中学 2026.12.12 入試情報 □高校入試□ 12/21(月) 15:30から 特別回 高校入試説明会 を追加開催！ 高校 2026.12.12 入試情報 □高校入試□ 第3回高校入試説明会を開催しました 高校 2026.12.12 入試情報"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/ototemaj/event/evtIndex.jsf",
-      "label": "入試イベントのお申し込み"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -2597,28 +2617,8 @@
     "website": "http://www.shodaisakai.ac.jp",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-21",
-        "label": "学校見学会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.shodaisakai.ac.jp/application/",
-        "evidence": "オープンスクール・入試説明会について 12月16日(水)～12月19日(土)、12月21日(月)、12月22日(火)に実施する、学校見学会の申し込みを受付中です。 以下の申し込みサイトからご登録ください。 中学校の先生方へ 下記ファイルをダウンロードのうえ、ご使用ください。 個"
-      },
-      {
-        "date": "2026-12-22",
-        "label": "学校見学会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.shodaisakai.ac.jp/application/",
-        "evidence": "オープンスクール・入試説明会について 12月16日(水)～12月19日(土)、12月21日(月)、12月22日(火)に実施する、学校見学会の申し込みを受付中です。 以下の申し込みサイトからご登録ください。 中学校の先生方へ 下記ファイルをダウンロードのうえ、ご使用ください。 個"
-      }
-    ],
-    "apply": {
-      "url": "https://mirai-compass.net/usr/osksgskh/event/evtIndex.jsf",
-      "label": "申込フォーム"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -3108,7 +3108,7 @@
     "name": "金光藤蔭高等学校",
     "website": "http://www.konkoutouin.ed.jp",
     "reached": true,
-    "pages": 4,
+    "pages": 3,
     "events": [],
     "apply": null,
     "note": ""
@@ -3159,21 +3159,21 @@
     "id": "priv-stnnj",
     "name": "四天王寺高等学校",
     "website": "https://www.shitennoji.ed.jp/stnnj/",
-    "reached": true,
-    "pages": 4,
+    "reached": false,
+    "pages": 0,
     "events": [],
     "apply": null,
-    "note": ""
+    "note": "取得できず（<urlopen error timed out>）"
   },
   {
     "id": "priv-sgjh",
     "name": "四天王寺東高等学校",
     "website": "http://www.shitennojigakuen.ed.jp/sgjh/",
-    "reached": true,
-    "pages": 2,
+    "reached": false,
+    "pages": 0,
     "events": [],
     "apply": null,
-    "note": ""
+    "note": "取得できず（<urlopen error timed out>）"
   },
   {
     "id": "priv-shuoh",
@@ -3331,11 +3331,11 @@
     "id": "priv-daisho",
     "name": "大商学園高等学校",
     "website": "http://www.daisho.ac.jp",
-    "reached": true,
-    "pages": 4,
+    "reached": false,
+    "pages": 0,
     "events": [],
     "apply": null,
-    "note": ""
+    "note": "取得できず（<urlopen error timed out>）"
   },
   {
     "id": "priv-hs-2",
@@ -3345,7 +3345,7 @@
     "pages": 0,
     "events": [],
     "apply": null,
-    "note": "robots.txt で拒否"
+    "note": "取得できず（<urlopen error timed out>）"
   },
   {
     "id": "priv-takatsuki",
@@ -3403,11 +3403,11 @@
     "id": "priv-tokai-gyosei",
     "name": "東海大学付属大阪仰星高等学校",
     "website": "https://www.tokai-gyosei.ed.jp/",
-    "reached": true,
-    "pages": 4,
+    "reached": false,
+    "pages": 0,
     "events": [],
     "apply": null,
-    "note": ""
+    "note": "取得できず（<urlopen error timed out>）"
   },
   {
     "id": "priv-kori-doshisha",
@@ -3512,7 +3512,7 @@
     "name": "羽衣学園高等学校",
     "website": "http://www.hagoromogakuen.ed.jp/",
     "reached": true,
-    "pages": 4,
+    "pages": 1,
     "events": [],
     "apply": null,
     "note": ""
