@@ -217,8 +217,20 @@
     "website": "https://www.osaka-c.ed.jp/shijonawate/",
     "reached": true,
     "pages": 3,
-    "events": [],
-    "apply": null,
+    "events": [
+      {
+        "date": "2027-01-30",
+        "label": "クラブ体験",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.osaka-c.ed.jp/shijonawate/",
+        "evidence": "23 【小学生対象】小学生クラブ体験について 【小学生対象】1/30(土)小学生クラブ体験の参加申込は こちら 2026/11/12 SSHのページ を更新しています。 2026/ 4/09 令和8年度の探究チャレンジⅡ・教員向け"
+      }
+    ],
+    "apply": {
+      "url": "https://forms.gle/j2A7PVcALWWcHZ3t9",
+      "label": "申込フォーム"
+    },
     "note": ""
   },
   {
@@ -1202,28 +1214,8 @@
     "website": "https://www.osaka-c.ed.jp/shimizudani/",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2027-01-16",
-        "label": "クラブ体験",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www2.osaka-c.ed.jp/shimizudani/folder_0/post-22/",
-        "evidence": "11:00～13:00 （12月上旬ごろ受付予定） 第3回 2027年1月16日（土） ① 9:00～11:00 （1月中旬ごろ受付予定） 第4回 2027年2月21日（日） ① &nbsp; 9:00～11:00 （2月上旬ごろ受付予定） 日時（クラブ体験会） 2026年8月19日（水）全日 （7 月上旬ごろ受付予定"
-      },
-      {
-        "date": "2027-02-21",
-        "label": "クラブ体験",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www2.osaka-c.ed.jp/shimizudani/folder_0/post-22/",
-        "evidence": "11:00～13:00 （12月上旬ごろ受付予定） 第3回 2027年1月16日（土） ① 9:00～11:00 （1月中旬ごろ受付予定） 第4回 2027年2月21日（日） ① &nbsp; 9:00～11:00 （2月上旬ごろ受付予定） 日時（クラブ体験会） 2026年8月19日（水）全日 （7 月上旬ごろ受付予定"
-      }
-    ],
-    "apply": {
-      "url": "https://forms.gle/3WLVwxL6hJW8SWJk9",
-      "label": "申し込みページ"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -2822,7 +2814,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://kaimei.ed.jp/",
-        "evidence": "。 中高入試・イベント情報 2026-12-16 入試情報 １/23（土）開催｜「中学」授業見学会 2026-10-31 入試情報 「中学個別見学会」開催のお知らせ 2026-10-07 入試情報 外部説明会（８月～11月開催分） 2026-06-24 入試情報 令和９年度「高校１次」生徒募集要項のお知らせ 2026-"
+        "evidence": "）開催｜「中学」授業見学会 2026-12-16 入試情報 １/23（土）開催｜「中学」授業見学会 2026-10-31 入試情報 「中学個別見学会」開催のお知らせ 2026-10-07 入試情報 外部説明会（８月～11月開催分） 2026-06-24 入試情報 令和９年度「高校１次」生徒募集要項のお知らせ 2026-"
       }
     ],
     "apply": {
