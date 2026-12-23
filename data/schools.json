@@ -5354,21 +5354,6 @@
         "source": "みんなの高校情報",
         "url": "https://www.minkou.jp/hischool/school/review/96276/",
         "fetchedAt": "2026-09-10"
-      },
-      "openSchool": {
-        "events": [
-          {
-            "date": "2027-01-30",
-            "label": "学校説明会",
-            "reservation": "required",
-            "confidence": "high",
-            "source": "https://www2.osaka-c.ed.jp/higashiosakamirai-t/folder_0/2026gakusetu/"
-          }
-        ],
-        "reservation": "required",
-        "source": "https://www2.osaka-c.ed.jp/higashiosakamirai-t/folder_0/2026gakusetu/",
-        "checkedAt": "2026-12-23",
-        "evidence": "説明会(授業見学 )→ 申し込みフォームは こちら 第６回 １／３０（土） 学校説明会(個別相談会 ) 個別相談は随時行っています。 お問い合わせは、下記の連絡先までお願いします。 受付開始は、各説明会開催日の約１カ月前を予定"
       }
     },
     {
@@ -5701,29 +5686,7 @@
         }
       ],
       "photoSource": "Wikimedia Commons",
-      "photoFetchedAt": "2026-09-10",
-      "openSchool": {
-        "events": [
-          {
-            "date": "2026-12-24",
-            "label": "オープンスクール",
-            "reservation": "none",
-            "confidence": "high",
-            "source": "https://www3.osaka-c.ed.jp/owa/juniorhs/post-104/"
-          },
-          {
-            "date": "2027-01-30",
-            "label": "個別相談会",
-            "reservation": null,
-            "confidence": "high",
-            "source": "https://www3.osaka-c.ed.jp/owa/juniorhs/post-104/"
-          }
-        ],
-        "reservation": "none",
-        "source": "https://www3.osaka-c.ed.jp/owa/juniorhs/post-104/",
-        "checkedAt": "2026-12-23",
-        "evidence": "ました。 １０/３１（土） １３：００〜１６：００ 第３回 オープンスクール →事前 申込は終了しました。当日受付がありますのでぜひお越しください。 １２/２４（木）１３：００〜１６：００ 学校説明会・個別相談会 １/３０（土）１３：３０～１６：００ 学校公式SNS 学校の様子について発信を行っております"
-      }
+      "photoFetchedAt": "2026-09-10"
     },
     {
       "id": "pref-sakuranomiya",
@@ -16038,7 +16001,7 @@
         "checkedAt": "2026-12-23",
         "applyUrl": "https://mirai-compass.net/usr/oygh/event/evtIndex.jsf",
         "applyLabel": "入試イベント申込",
-        "evidence": "--> 2026.12.16 お知らせ 教員募集について【2027年1月12日(火)必着】 2026.09.03 お知らせ ※終了しました※【9月12日(土)】教員採用説明会を実施します 2026.08.28 お知らせ 【四條畷市･なわて教育フェスティバル】 2026.06.10 お知らせ 新しいパンフレットが完"
+        "evidence": "--> 2026.12.23 お知らせ 教員募集について【2027年1月12日(火)必着】 2026.09.03 お知らせ ※終了しました※【9月12日(土)】教員採用説明会を実施します 2026.08.28 お知らせ 【四條畷市･なわて教育フェスティバル】 2026.06.10 お知らせ 新しいパンフレットが完"
       }
     },
     {
@@ -16292,24 +16255,7 @@
         }
       ],
       "photoSource": "Wikimedia Commons",
-      "photoFetchedAt": "2026-09-10",
-      "openSchool": {
-        "events": [
-          {
-            "date": "2027-01-23",
-            "label": "説明会",
-            "reservation": null,
-            "confidence": "high",
-            "source": "https://kaimei.ed.jp/"
-          }
-        ],
-        "reservation": "required",
-        "source": "https://kaimei.ed.jp/",
-        "checkedAt": "2026-12-23",
-        "applyUrl": "https://mirai-compass.net/usr/kaimeij/event/evtIndex.jsf",
-        "applyLabel": "中学校イベント申込",
-        "evidence": "）開催｜「中学」授業見学会 2026-12-16 入試情報 １/23（土）開催｜「中学」授業見学会 2026-10-31 入試情報 「中学個別見学会」開催のお知らせ 2026-10-07 入試情報 外部説明会（８月～11月開催分） 2026-06-24 入試情報 令和９年度「高校１次」生徒募集要項のお知らせ 2026-"
-      }
+      "photoFetchedAt": "2026-09-10"
     },
     {
       "id": "priv-kaorugaoka-liberte",
