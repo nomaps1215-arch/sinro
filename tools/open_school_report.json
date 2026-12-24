@@ -916,11 +916,11 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www.midoriseiho.jp/junior/session/index.php",
-        "evidence": "願いいたします。 ・自動車での来校はご遠慮ください。 第３回学校説明会 日時 令和９年２月１３日（土）１０時～１１時 内容 説明会・校内見学&ensp; （＊部活動体験は行っておりません） 持 ち 物 筆記用具・上履き・下靴を入れる袋 申込期"
+        "evidence": "令和８年度学校説明会チラシ (pdf:2.70Mb) 第３回学校説明会 日時 令和９年２月１３日（土）１０時～１１時 内容 説明会・校内見学&ensp; （＊部活動体験は行っておりません） 持 ち 物 筆記用具・上履き・下靴を入れる袋 申込期"
       }
     ],
     "apply": {
-      "url": "https://forms.gle/PH7Ei3sSY9LpWTPt8",
+      "url": "https://forms.gle/cWFH3j67CUKJdV6J7",
       "label": "申し込みフォームはこちらから"
     },
     "note": ""
@@ -1013,7 +1013,16 @@
     "website": "https://www3.osaka-c.ed.jp/owa",
     "reached": true,
     "pages": 1,
-    "events": [],
+    "events": [
+      {
+        "date": "2027-01-30",
+        "label": "学校説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www3.osaka-c.ed.jp/owa/",
+        "evidence": "高等学校 アニメーションを停止 News ​重要なお知らせ 2026/12/24 1/30(土)学校説明会・個別相談会の開催について 2026/12/23 【重要】年末年始学校閉庁日にかかる証明書（卒業証明書、調査書等）発行について 2026/1"
+      }
+    ],
     "apply": null,
     "note": ""
   },
@@ -2135,12 +2144,28 @@
     "pages": 4,
     "events": [
       {
+        "date": "2027-01-20",
+        "label": "体験入学",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www2.osaka-c.ed.jp/momodani-p/folder_0/post-42/",
+        "evidence": "入学 令和８年１２月２４日 令和８年度 体験入学 第５，６回体験入学について 第５回（１月２０日（水））の申込はこちら 第６回（１月２１日（木））の申込はこちら ①１月２０日（水）１，２限（17:20～19:05 途中５分休憩含む）※希望があれば３限も可能 &nbsp; 言語文化＜国語＞、歴史総合＜社会＞（生涯学習単独"
+      },
+      {
+        "date": "2027-01-21",
+        "label": "体験入学",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www2.osaka-c.ed.jp/momodani-p/folder_0/post-42/",
+        "evidence": "入学 令和８年１２月２４日 令和８年度 体験入学 第５，６回体験入学について 第５回（１月２０日（水））の申込はこちら 第６回（１月２１日（木））の申込はこちら ①１月２０日（水）１，２限（17:20～19:05 途中５分休憩含む）※希望があれば３限も可能 &nbsp; 言語文化＜国語＞、歴史総合＜社会＞（生涯学習単独"
+      },
+      {
         "date": "2027-02-06",
         "label": "学校説明会",
         "reservation": null,
         "confidence": "high",
         "source": "https://www2.osaka-c.ed.jp/momodani-p/folder_0/gakkou-setsumeikai/",
-        "evidence": "しました &nbsp; 春季入学者選抜（４月入学） に関する学校説明会 （中卒・ 編入・転入 ） &nbsp;令和９年２月６日（土） ・12時00分受付 ・12時30分開始 ※通信制も同日開催 ①11時 ②14時30分 &nbsp;１月８日～２月４日 &nbsp; 春季入"
+        "evidence": "しました &nbsp; 春季入学者選抜（４月入学） に関する学校説明会 （中卒・ 編入・転入 ） &nbsp;令和９年２月６日（土） ・12時00分受付 ・12時30分開始 ※通信制も同日開催 ①11時 ②14時30分 通信制の申込ページはこちら ※それぞれの課程で申込を"
       },
       {
         "date": "2027-02-25",
@@ -2148,10 +2173,13 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www2.osaka-c.ed.jp/momodani-p/folder_0/gakkou-setsumeikai/",
-        "evidence": "月４日 &nbsp; 春季入学者選抜 （４月入学） に関する学校説明会 （ 編入・転入 ） &nbsp;令和９年２月２５日（木） ・17時30分受付 ・18時00分開始 &nbsp;２月４日～２月２３日 問い合わせ先： 桃谷高等学校 定時制の課程 TEL：06-671"
+        "evidence": "月４日 &nbsp; 春季入学者選抜 （４月入学） に関する学校説明会 （ 編入・転入 ） &nbsp;令和９年２月２５日（木） ・17時30分受付 ・18時00分開始 申込期間：２月４日～２月２３日 問い合わせ先： 桃谷高等学校 定時制の課程 TEL：06-6712"
       }
     ],
-    "apply": null,
+    "apply": {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfUwEhWpvQFuyZdNsMbQ6fYoXpxp7mq9ibX6farv4J9dZiQeQ/viewform?usp=header",
+      "label": "第５回（１月２０日（水））の申込はこちら"
+    },
     "note": ""
   },
   {
@@ -2962,8 +2990,28 @@
     "website": "http://www.kinran.ed.jp",
     "reached": true,
     "pages": 4,
-    "events": [],
-    "apply": null,
+    "events": [
+      {
+        "date": "2027-03-13",
+        "label": "学校説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://kinran.ed.jp/",
+        "evidence": "年12月24日 イベント情報 【2028年度以降の中学入試】3/13(土)学校説明会 2026年12月24日 イベント情報 【2028年度以降の高校入試】3/20(土)学校説明会 2026年12月24日 イベント情報 【イベ"
+      },
+      {
+        "date": "2027-03-20",
+        "label": "学校説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://kinran.ed.jp/",
+        "evidence": "年12月24日 イベント情報 【2028年度以降の高校入試】3/20(土)学校説明会 2026年12月24日 イベント情報 【イベントレポート】9/26開催オープンスクール 2026年9月28日 イベント情報 【イベントレポ"
+      }
+    ],
+    "apply": {
+      "url": "https://kinran.ed.jp/entry-events/event-49118/",
+      "label": "受付中 3.13（土） 2027年3月13日 広尾学園大阪中学校 学校説明会 ›"
+    },
     "note": ""
   },
   {
