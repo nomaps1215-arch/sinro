@@ -286,11 +286,23 @@
     "id": "pref-kongo-hs",
     "name": "大阪府立金剛高等学校",
     "website": "https://kongo-hs.com/index.html",
-    "reached": false,
-    "pages": 0,
-    "events": [],
-    "apply": null,
-    "note": "取得できず（The read operation timed out）"
+    "reached": true,
+    "pages": 2,
+    "events": [
+      {
+        "date": "2027-01-23",
+        "label": "学校説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://kongo-hs.com/open_school.html",
+        "evidence": "ォームに必要事項をご入力ください --> 令和８年度 第３回学校説明会のご案内 1月23日（土）、本校において第3回学校説明会を実施いたします。時間は午前10時から午前11時、内容は学校の紹介・説明です。 希望者には個別相談と校舎案内を"
+      }
+    ],
+    "apply": {
+      "url": "https://kongo-hs.com/pdf/open_school/school-guidance-schedule-2026.pdf",
+      "label": "チラシをみる 令和8年度 第1回学校説明会のご案内 9月19日（土）、本校体育館"
+    },
+    "note": ""
   },
   {
     "id": "pref-tondabayashi",
@@ -316,23 +328,11 @@
     "id": "pref-otsuka",
     "name": "大阪府立大塚高等学校",
     "website": "https://www.otsuka.ed.jp/",
-    "reached": true,
-    "pages": 4,
-    "events": [
-      {
-        "date": "2027-01-16",
-        "label": "説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.otsuka.ed.jp/school_briefing/outline/",
-        "evidence": "なたでも参加できます 第６回 学校説明会 普通科・体育科合同説明会 クラブ見学 1月16日（土） 10：00～ □事前申し込み不要 当日受付でどなたでも参加できます 投稿日 : 2026年5月8日 カテゴリー : カテゴリー : タグ"
-      }
-    ],
-    "apply": {
-      "url": "https://forms.gle/D6mLtUf4aGigLjpw7",
-      "label": "申込フォーム"
-    },
-    "note": ""
+    "reached": false,
+    "pages": 0,
+    "events": [],
+    "apply": null,
+    "note": "robots.txt で拒否"
   },
   {
     "id": "pref-ikuno",
@@ -1503,11 +1503,11 @@
     "id": "pref-osaka-city-ib",
     "name": "大阪府立水都国際高等学校",
     "website": "https://osaka-city-ib.jp/",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 4,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "note": ""
   },
   {
     "id": "pref-sumiyoshi-b",
@@ -1607,8 +1607,20 @@
     "website": "https://www2.osaka-c.ed.jp/nagayoshi",
     "reached": true,
     "pages": 4,
-    "events": [],
-    "apply": null,
+    "events": [
+      {
+        "date": "2027-01-09",
+        "label": "学校説明会",
+        "reservation": "none",
+        "confidence": "high",
+        "source": "https://www2.osaka-c.ed.jp/nagayoshi/folder/openschool3/",
+        "evidence": "選抜)への 申込はこちらから ※当日参加も可能です。 第3回学校説明会について 2027/01/09(土) 9：15～10:00 受付開始 &nbsp; &nbsp;10:00～11:00 全体説明会 &nbsp; &nbsp;11:00～&nb"
+      }
+    ],
+    "apply": {
+      "url": "https://forms.gle/xGguJbJYghhmFny96",
+      "label": "申込フォーム"
+    },
     "note": ""
   },
   {
@@ -2391,11 +2403,11 @@
     "id": "priv-josei",
     "name": "ヴェリタス城星学園高等学校",
     "website": "http://www.josei.ed.jp/",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 1,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "note": ""
   },
   {
     "id": "priv-eishingakuen",
@@ -2421,11 +2433,11 @@
     "id": "priv-otemon-jh",
     "name": "追手門学院高等学校",
     "website": "https://www.otemon-jh.ed.jp",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 4,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "note": ""
   },
   {
     "id": "priv-otemon-js",
@@ -2956,7 +2968,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://kinran.ed.jp/",
-        "evidence": "年12月25日 イベント情報 【2028年度以降の高校入試】3/20(土)学校説明会 2026年12月25日 イベント情報 【イベントレポート】9/26開催オープンスクール 2026年9月28日 イベント情報 【イベントレポ"
+        "evidence": "年12月25日 イベント情報 【2028年度以降の高校入試】3/20(土)学校説明会 2026年12月25日 イベント情報 【イベントレポート】9/26開催オープンスクール 2026年9月28日 お知らせ 年末年始の休業につ"
       }
     ],
     "apply": {
@@ -3121,21 +3133,21 @@
     "id": "priv-stnnj",
     "name": "四天王寺高等学校",
     "website": "https://www.shitennoji.ed.jp/stnnj/",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 4,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "note": ""
   },
   {
     "id": "priv-sgjh",
     "name": "四天王寺東高等学校",
     "website": "http://www.shitennojigakuen.ed.jp/sgjh/",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 2,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "note": ""
   },
   {
     "id": "priv-shuoh",
@@ -3307,7 +3319,7 @@
     "pages": 0,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "note": "robots.txt で拒否"
   },
   {
     "id": "priv-takatsuki",
@@ -3365,11 +3377,11 @@
     "id": "priv-tokai-gyosei",
     "name": "東海大学付属大阪仰星高等学校",
     "website": "https://www.tokai-gyosei.ed.jp/",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 4,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "note": ""
   },
   {
     "id": "priv-kori-doshisha",
@@ -3473,8 +3485,20 @@
     "website": "http://www.hdk.ed.jp/",
     "reached": true,
     "pages": 4,
-    "events": [],
-    "apply": null,
+    "events": [
+      {
+        "date": "2027-03-25",
+        "label": "説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.hdk.ed.jp/entrance/",
+        "evidence": "日に、学校指定品の購入・制服採寸等を行う。（来校日） 入学者説明会 専願者・併願者 令和9年3月25日（木） ※入学者（入学手続きが完了した者）は全員出席が必要。 受験資格 2027年3月中学校卒業見込みの者および2026年3月卒業生 募集人員 普"
+      }
+    ],
+    "apply": {
+      "url": "https://www.hdk.ed.jp/news/baag0k0000002tax.html",
+      "label": "2026.12.10 入試情報 個別相談・学校見学について！（事前申込制）"
+    },
     "note": ""
   },
   {
@@ -3595,8 +3619,28 @@
     "website": "http://www.yashima.ac.jp/hs/",
     "reached": true,
     "pages": 4,
-    "events": [],
-    "apply": null,
+    "events": [
+      {
+        "date": "2027-03-06",
+        "label": "説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://hs.yashima.ac.jp/news_detail.php?id=141",
+        "evidence": "語・書道作品作り 2月9日（火）・13日（土）中学2年生対象説明会 3月6日（土）創作：写真立て ●池袋キャンパス 1月16日（土）通信制高校まるわかりガイダンス 2月6日（土）通信制高校まるわかりガイダンス 3月20日（"
+      },
+      {
+        "date": "2027-03-20",
+        "label": "学校説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://hs.yashima.ac.jp/news_detail.php?id=141",
+        "evidence": "りガイダンス 2月6日（土）通信制高校まるわかりガイダンス 3月20日（土）通信制高校ガイダンス ※各イベントの開催時間はキャンパスによって異なります。詳細は下記の予約ページよりご確認ください。 体験イベント・学校説明会のご予約はこちら！ 学校説明会・体験入学会予約 一覧に戻る HOME このページの上部へ 在校生・卒"
+      }
+    ],
+    "apply": {
+      "url": "https://hs.yashima.ac.jp/entry.php",
+      "label": "申込フォーム"
+    },
     "note": ""
   },
   {

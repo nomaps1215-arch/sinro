@@ -1819,7 +1819,7 @@
         ],
         "reservation": "required",
         "source": "https://kongo-hs.com/open_school.html",
-        "checkedAt": "2026-12-24",
+        "checkedAt": "2026-12-25",
         "applyUrl": "https://kongo-hs.com/pdf/open_school/school-guidance-schedule-2026.pdf",
         "applyLabel": "チラシをみる 令和8年度 第1回学校説明会のご案内 9月19日（土）、本校体育館",
         "evidence": "ォームに必要事項をご入力ください --> 令和８年度 第３回学校説明会のご案内 1月23日（土）、本校において第3回学校説明会を実施いたします。時間は午前10時から午前11時、内容は学校の紹介・説明です。 希望者には個別相談と校舎案内を"
@@ -9264,7 +9264,24 @@
         }
       ],
       "photoSource": "Wikimedia Commons",
-      "photoFetchedAt": "2026-09-10"
+      "photoFetchedAt": "2026-09-10",
+      "openSchool": {
+        "events": [
+          {
+            "date": "2027-01-09",
+            "label": "学校説明会",
+            "reservation": "none",
+            "confidence": "high",
+            "source": "https://www2.osaka-c.ed.jp/nagayoshi/folder/openschool3/"
+          }
+        ],
+        "reservation": "none",
+        "source": "https://www2.osaka-c.ed.jp/nagayoshi/folder/openschool3/",
+        "checkedAt": "2026-12-25",
+        "applyUrl": "https://forms.gle/xGguJbJYghhmFny96",
+        "applyLabel": "申込フォーム",
+        "evidence": "選抜)への 申込はこちらから ※当日参加も可能です。 第3回学校説明会について 2027/01/09(土) 9：15～10:00 受付開始 &nbsp; &nbsp;10:00～11:00 全体説明会 &nbsp; &nbsp;11:00～&nb"
+      }
     },
     {
       "id": "pref-imamiya-t",
@@ -20672,7 +20689,24 @@
         }
       ],
       "photoSource": "Wikimedia Commons",
-      "photoFetchedAt": "2026-09-10"
+      "photoFetchedAt": "2026-09-10",
+      "openSchool": {
+        "events": [
+          {
+            "date": "2027-03-25",
+            "label": "説明会",
+            "reservation": null,
+            "confidence": "high",
+            "source": "https://www.hdk.ed.jp/entrance/"
+          }
+        ],
+        "reservation": "required",
+        "source": "https://www.hdk.ed.jp/entrance/",
+        "checkedAt": "2026-12-25",
+        "applyUrl": "https://www.hdk.ed.jp/news/baag0k0000002tax.html",
+        "applyLabel": "2026.12.10 入試情報 個別相談・学校見学について！（事前申込制）",
+        "evidence": "日に、学校指定品の購入・制服採寸等を行う。（来校日） 入学者説明会 専願者・併願者 令和9年3月25日（木） ※入学者（入学手続きが完了した者）は全員出席が必要。 受験資格 2027年3月中学校卒業見込みの者および2026年3月卒業生 募集人員 普"
+      }
     },
     {
       "id": "priv-school",
@@ -21562,7 +21596,31 @@
         }
       ],
       "photoSource": "Wikimedia Commons",
-      "photoFetchedAt": "2026-09-10"
+      "photoFetchedAt": "2026-09-10",
+      "openSchool": {
+        "events": [
+          {
+            "date": "2027-03-06",
+            "label": "説明会",
+            "reservation": null,
+            "confidence": "high",
+            "source": "https://hs.yashima.ac.jp/news_detail.php?id=141"
+          },
+          {
+            "date": "2027-03-20",
+            "label": "学校説明会",
+            "reservation": null,
+            "confidence": "high",
+            "source": "https://hs.yashima.ac.jp/news_detail.php?id=141"
+          }
+        ],
+        "reservation": "required",
+        "source": "https://hs.yashima.ac.jp/news_detail.php?id=141",
+        "checkedAt": "2026-12-25",
+        "applyUrl": "https://hs.yashima.ac.jp/entry.php",
+        "applyLabel": "申込フォーム",
+        "evidence": "語・書道作品作り 2月9日（火）・13日（土）中学2年生対象説明会 3月6日（土）創作：写真立て ●池袋キャンパス 1月16日（土）通信制高校まるわかりガイダンス 2月6日（土）通信制高校まるわかりガイダンス 3月20日（"
+      }
     },
     {
       "id": "priv-tondabayashi",
