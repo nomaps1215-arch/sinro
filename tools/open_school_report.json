@@ -286,23 +286,11 @@
     "id": "pref-kongo-hs",
     "name": "大阪府立金剛高等学校",
     "website": "https://kongo-hs.com/index.html",
-    "reached": true,
-    "pages": 2,
-    "events": [
-      {
-        "date": "2027-01-23",
-        "label": "学校説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://kongo-hs.com/open_school.html",
-        "evidence": "ォームに必要事項をご入力ください --> 令和８年度 第３回学校説明会のご案内 1月23日（土）、本校において第3回学校説明会を実施いたします。時間は午前10時から午前11時、内容は学校の紹介・説明です。 希望者には個別相談と校舎案内を"
-      }
-    ],
-    "apply": {
-      "url": "https://kongo-hs.com/pdf/open_school/school-guidance-schedule-2026.pdf",
-      "label": "チラシをみる 令和8年度 第1回学校説明会のご案内 9月19日（土）、本校体育館"
-    },
-    "note": ""
+    "reached": false,
+    "pages": 0,
+    "events": [],
+    "apply": null,
+    "note": "取得できず（The read operation timed out）"
   },
   {
     "id": "pref-tondabayashi",
@@ -1020,7 +1008,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www3.osaka-c.ed.jp/owa/",
-        "evidence": "高等学校 アニメーションを停止 News ​重要なお知らせ 2026/12/24 1/30(土)学校説明会・個別相談会の開催について 2026/12/23 【重要】年末年始学校閉庁日にかかる証明書（卒業証明書、調査書等）発行について 2026/1"
+        "evidence": "2026/12/25 中学生向け特設サイトを公開しました！ 2026/12/25 1/30(土)学校説明会・個別相談会の開催について 2026/12/25 【中学生・小学生対象】高校生のワークショップと探究発表を体験！「桜和遊び・学びサミット」参"
       }
     ],
     "apply": null,
@@ -1051,16 +1039,7 @@
     "website": "https://www3.osaka-c.ed.jp/higashi",
     "reached": true,
     "pages": 1,
-    "events": [
-      {
-        "date": "2026-12-24",
-        "label": "オープンスクール",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www3.osaka-c.ed.jp/higashi/",
-        "evidence": "！ ＊部活動一覧、更新しました 2026/11/20 第４回オープンスクールのご案内 〔12/24(木)開催〕 2026/11/18 本校公式&amp;生徒会作成 各SNSです！ 2026/08/17 1学期終業式を行いました 2026/08/"
-      }
-    ],
+    "events": [],
     "apply": null,
     "note": ""
   },
@@ -1277,7 +1256,16 @@
     "website": "https://www3.osaka-c.ed.jp/yodo-b",
     "reached": true,
     "pages": 1,
-    "events": [],
+    "events": [
+      {
+        "date": "2027-01-16",
+        "label": "学校説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www3.osaka-c.ed.jp/yodo-b/",
+        "evidence": "等学校 ​ ​ ★YODO SHOWTIME​★ お知らせ 2026/12/25 1月16日（土）学校説明会開催！参加申し込み受付中！ 2026/12/16 第12回「淀翔モール」大盛況のうちに閉店いたしました！ 2026/12/12 マカロンの消"
+      }
+    ],
     "apply": null,
     "note": ""
   },
@@ -1515,11 +1503,11 @@
     "id": "pref-osaka-city-ib",
     "name": "大阪府立水都国際高等学校",
     "website": "https://osaka-city-ib.jp/",
-    "reached": true,
-    "pages": 4,
+    "reached": false,
+    "pages": 0,
     "events": [],
     "apply": null,
-    "note": ""
+    "note": "取得できず（<urlopen error timed out>）"
   },
   {
     "id": "pref-sumiyoshi-b",
@@ -1722,14 +1710,6 @@
     "reached": true,
     "pages": 3,
     "events": [
-      {
-        "date": "2026-12-24",
-        "label": "学校説明会",
-        "reservation": "required",
-        "confidence": "high",
-        "source": "https://www.osaka-c.ed.jp/tomioka/school-orientation.html",
-        "evidence": "開始まで、しばらくお待ちください。 ミニ学校説明会概要 ミニ学校説明会 日時 ① 2026年12月24日（木）14:00～ ② 2027年1月16日（土） 10:00～ ③ 2027年2月13日（土） 10:00～ 参加方法 参加を希望される場合は各回の申し込みフォームから必要事項をご入力ください。定員になり次第、受付"
-      },
       {
         "date": "2027-01-16",
         "label": "学校説明会",
@@ -2035,7 +2015,7 @@
         "reservation": "required",
         "confidence": "high",
         "source": "https://www2.osaka-c.ed.jp/kaizukaminami/",
-        "evidence": "​ 進路指導 部活動 ボランティア活動 卒業生の皆さまへ​ １月３０日(土)冬のオープンスクール申し込み​ News 重要なお知らせ 2026/12/24 令和8年度第2学期終業式 式辞 2026/12/24 ✨🆕✨【新着】校長ブログ更"
+        "evidence": "​ 進路指導 部活動 ボランティア活動 卒業生の皆さまへ​ １月３０日(土)冬のオープンスクール申し込み​ News 重要なお知らせ 2026/12/25 ✨🆕✨【新着】校長ブログ更新(R8.12.24) 2026/12/24 令和8年"
       }
     ],
     "apply": {
@@ -2279,16 +2259,7 @@
     "website": "https://ikeda-h.ed.jp/",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2027-02-13",
-        "label": "学校説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://ikeda-h.ed.jp/exam/openschool.html",
-        "evidence": "〜 12/7（月）16:00 詳細は こちら &nbsp; 2/13（土） 第４回学校説明会 ページトップへ 学校紹介 ご挨拶 沿革・歴史 歴代校長 校章・校歌 情報公開 &nbsp; 教育方針 コース紹介 教育目標 教育課程 スク"
-      }
-    ],
+    "events": [],
     "apply": null,
     "note": ""
   },
@@ -2420,11 +2391,11 @@
     "id": "priv-josei",
     "name": "ヴェリタス城星学園高等学校",
     "website": "http://www.josei.ed.jp/",
-    "reached": true,
-    "pages": 1,
+    "reached": false,
+    "pages": 0,
     "events": [],
     "apply": null,
-    "note": ""
+    "note": "取得できず（<urlopen error timed out>）"
   },
   {
     "id": "priv-eishingakuen",
@@ -2450,11 +2421,11 @@
     "id": "priv-otemon-jh",
     "name": "追手門学院高等学校",
     "website": "https://www.otemon-jh.ed.jp",
-    "reached": true,
-    "pages": 4,
+    "reached": false,
+    "pages": 0,
     "events": [],
     "apply": null,
-    "note": ""
+    "note": "取得できず（<urlopen error timed out>）"
   },
   {
     "id": "priv-otemon-js",
@@ -2763,7 +2734,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www.oyg.ed.jp/",
-        "evidence": "--> 2026.12.23 お知らせ 教員募集について【2027年1月12日(火)必着】 2026.09.03 お知らせ ※終了しました※【9月12日(土)】教員採用説明会を実施します 2026.08.28 お知らせ 【四條畷市･なわて教育フェスティバル】 2026.06.10 お知らせ 新しいパンフレットが完"
+        "evidence": "--> 2026.12.24 お知らせ 教員募集について【2027年1月12日(火)必着】 2026.09.03 お知らせ ※終了しました※【9月12日(土)】教員採用説明会を実施します 2026.08.28 お知らせ 【四條畷市･なわて教育フェスティバル】 2026.06.10 お知らせ 新しいパンフレットが完"
       }
     ],
     "apply": {
@@ -2939,29 +2910,9 @@
     "name": "近畿大阪高等学校",
     "website": "https://koutoku.ac.jp/kinkiosaka/",
     "reached": true,
-    "pages": 1,
-    "events": [
-      {
-        "date": "2027-01-09",
-        "label": "オープンスクール",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://koutoku.ac.jp/kinkiosaka/index.html",
-        "evidence": "、LINE・Instagramでお知らせします。 阪南本校のオープンスクールを予約する（Googleフォーム） 姫路キャンパス 11月21日（土） 11月29日（日） 12月12日（土） 12月20日（日） 2027年 1月9日（土） 3月13日（土） 第1部 10:30〜12:00 第2部 13:30〜15:00 山"
-      },
-      {
-        "date": "2027-03-13",
-        "label": "オープンスクール",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://koutoku.ac.jp/kinkiosaka/index.html",
-        "evidence": "、LINE・Instagramでお知らせします。 阪南本校のオープンスクールを予約する（Googleフォーム） 姫路キャンパス 11月21日（土） 11月29日（日） 12月12日（土） 12月20日（日） 2027年 1月9日（土） 3月13日（土） 第1部 10:30〜12:00 第2部 13:30〜15:00 山"
-      }
-    ],
-    "apply": {
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfQ6NmHc4KrPvlsuu_eURaOpAZrW973-sCv63mBGuCXIt3AFw/viewform",
-      "label": "申込フォーム"
-    },
+    "pages": 4,
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -2997,7 +2948,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://kinran.ed.jp/",
-        "evidence": "年12月24日 イベント情報 【2028年度以降の中学入試】3/13(土)学校説明会 2026年12月24日 イベント情報 【2028年度以降の高校入試】3/20(土)学校説明会 2026年12月24日 イベント情報 【イベ"
+        "evidence": "年12月25日 イベント情報 【2028年度以降の中学入試】3/13(土)学校説明会 2026年12月25日 イベント情報 【2028年度以降の高校入試】3/20(土)学校説明会 2026年12月25日 イベント情報 【イベ"
       },
       {
         "date": "2027-03-20",
@@ -3005,7 +2956,7 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://kinran.ed.jp/",
-        "evidence": "年12月24日 イベント情報 【2028年度以降の高校入試】3/20(土)学校説明会 2026年12月24日 イベント情報 【イベントレポート】9/26開催オープンスクール 2026年9月28日 イベント情報 【イベントレポ"
+        "evidence": "年12月25日 イベント情報 【2028年度以降の高校入試】3/20(土)学校説明会 2026年12月25日 イベント情報 【イベントレポート】9/26開催オープンスクール 2026年9月28日 イベント情報 【イベントレポ"
       }
     ],
     "apply": {
@@ -3170,21 +3121,21 @@
     "id": "priv-stnnj",
     "name": "四天王寺高等学校",
     "website": "https://www.shitennoji.ed.jp/stnnj/",
-    "reached": true,
-    "pages": 4,
+    "reached": false,
+    "pages": 0,
     "events": [],
     "apply": null,
-    "note": ""
+    "note": "取得できず（<urlopen error timed out>）"
   },
   {
     "id": "priv-sgjh",
     "name": "四天王寺東高等学校",
     "website": "http://www.shitennojigakuen.ed.jp/sgjh/",
-    "reached": true,
-    "pages": 2,
+    "reached": false,
+    "pages": 0,
     "events": [],
     "apply": null,
-    "note": ""
+    "note": "取得できず（<urlopen error timed out>）"
   },
   {
     "id": "priv-shuoh",
@@ -3356,7 +3307,7 @@
     "pages": 0,
     "events": [],
     "apply": null,
-    "note": "robots.txt で拒否"
+    "note": "取得できず（<urlopen error timed out>）"
   },
   {
     "id": "priv-takatsuki",
@@ -3414,11 +3365,11 @@
     "id": "priv-tokai-gyosei",
     "name": "東海大学付属大阪仰星高等学校",
     "website": "https://www.tokai-gyosei.ed.jp/",
-    "reached": true,
-    "pages": 4,
+    "reached": false,
+    "pages": 0,
     "events": [],
     "apply": null,
-    "note": ""
+    "note": "取得できず（<urlopen error timed out>）"
   },
   {
     "id": "priv-kori-doshisha",
@@ -3502,20 +3453,8 @@
     "website": "http://www.baika-jh.ed.jp",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-24",
-        "label": "個別相談会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.baika-jh.ed.jp/high-school/exam/infosession/",
-        "evidence": "年生、保護者対象 詳細 WEB お申し込み 申し込み受付中 個別相談会 日時 12/16（水）～12/24（木） ※12/20（日）をのぞく 対象 中学3年生、保護者対象 詳細 WEB お申し込み 12/1~お申し込み開始 申し込み受付中 --> 20"
-      }
-    ],
-    "apply": {
-      "url": "https://www.baika-jh.ed.jp/contact/form4/",
-      "label": "申し込み受付中"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
