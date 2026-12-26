@@ -1441,20 +1441,8 @@
     "website": "https://kogei-osaka.ed.jp/",
     "reached": true,
     "pages": 4,
-    "events": [
-      {
-        "date": "2026-12-25",
-        "label": "オープンキャンパス",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://kogei-osaka.ed.jp/exam/opencampus/",
-        "evidence": "ス 【終了】実技講習会 基礎的描写・総合的表現にチャレンジ 12月25日（金） 申込期間：6月3日（水）〜12月8日（火） オープンキャンパス・実技講習会とは 建築デザイン科の体験実習 美術科の体験実習 初めてのデッサンに挑戦！ こんなに上手に描けました！ テーマを決めて絵を描いて"
-      }
-    ],
-    "apply": {
-      "url": "https://kogei-osaka.ed.jp/exam/opencampus/%e3%81%82%e3%82%8c%e3%81%93%e3%82%8c%e8%a6%8b%e5%ad%a6%ef%bc%882026%ef%bc%89/",
-      "label": "オープンキャンパス 【終了】あれこれ見学 授業見学、作品展示、学校・学科説明会な"
-    },
+    "events": [],
+    "apply": null,
     "note": ""
   },
   {
@@ -2658,7 +2646,7 @@
     "name": "大阪星光学院高等学校",
     "website": "http://www.osakaseiko.ac.jp/",
     "reached": true,
-    "pages": 3,
+    "pages": 4,
     "events": [],
     "apply": null,
     "note": ""
