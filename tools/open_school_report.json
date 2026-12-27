@@ -45,7 +45,16 @@
     "website": "https://www3.osaka-c.ed.jp/ichiritsu",
     "reached": true,
     "pages": 1,
-    "events": [],
+    "events": [
+      {
+        "date": "2027-01-03",
+        "label": "説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www3.osaka-c.ed.jp/ichiritsu/",
+        "evidence": "s 重要なお知らせ 2026/12/27 12/29(火)～1/3(日)学校閉庁日のお知らせ 2026/12/23 中学３年生対象「個別説明会」について 2026/12/18 令和８年度学校説明会・オープンスクールについてはこちら 2026/11/08 令和8年度オープンスクールに"
+      }
+    ],
     "apply": null,
     "note": ""
   },
@@ -1082,14 +1091,6 @@
     "reached": true,
     "pages": 1,
     "events": [
-      {
-        "date": "2026-12-26",
-        "label": "オープンスクール",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www3.osaka-c.ed.jp/sakuyakonohana/",
-        "evidence": "日（土）実施）について 【演劇科】２年生公演の公開ゲネプロ（12/26（土））のご案内 令和８年度 第２回 オープンスクール（12月12日（土）実施）について 令和８年度 第１回 オープンスクール（10月10日（土）実施）について 令和８年度オープンスクール・学校"
-      },
       {
         "date": "2027-01-09",
         "label": "学校説明会",
@@ -2517,14 +2518,6 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-26",
-        "label": "個別相談会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.kun-ei.jp/admission/jhs_events/",
-        "evidence": "00 2026年10月25日(日) 14:00～15:00 個別相談会 11月28日(土) 10:00～16:00 12月12日(土) 10:00～16:00 12月19日(土) 10:00～16:00 12月26日(土) 10:00～16:00 最終受付時間は15：00 12/1～25の平日も実施します。電話にてご予"
-      },
-      {
         "date": "2027-01-21",
         "label": "プレテスト",
         "reservation": null,
@@ -2773,14 +2766,6 @@
     "pages": 4,
     "events": [
       {
-        "date": "2026-12-26",
-        "label": "説明会",
-        "reservation": null,
-        "confidence": "high",
-        "source": "https://www.osk-ohtani.ed.jp/",
-        "evidence": "vents 入試イベント情報 中学入試EVENTS Sat 12/26 (土) ハルカスミニ説明会［12/26］ Thu 1/7 (木) ハルカスミニ説明会［1/7］ 中学入試イベント情報一覧 高校入試EVENTS デイリー個別相談 (高"
-      },
-      {
         "date": "2027-01-07",
         "label": "説明会",
         "reservation": null,
@@ -2840,7 +2825,7 @@
     "name": "関西大学高等学校",
     "website": "https://www.kansai-u.ac.jp/senior/",
     "reached": true,
-    "pages": 3,
+    "pages": 4,
     "events": [],
     "apply": null,
     "note": ""
