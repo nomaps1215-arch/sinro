@@ -104,8 +104,20 @@
     "website": "https://www.osaka-c.ed.jp/hirakatanagisa/",
     "reached": true,
     "pages": 4,
-    "events": [],
-    "apply": null,
+    "events": [
+      {
+        "date": "2027-01-23",
+        "label": "個別相談会",
+        "reservation": "none",
+        "confidence": "high",
+        "source": "https://www.osaka-c.ed.jp/hirakatanagisa/",
+        "evidence": "ram --> 緊急時のお知らせ 内容 --> 学校説明会＆個別相談会について 開催日：令和９年１月23日（土） 時 間：９時30分～12時終了予定 ９時30分～ 説明会 10時～ 個別相談会 ご予約不要でご参加いただけます。ぜひともこの機会にご来場く"
+      }
+    ],
+    "apply": {
+      "url": "https://forms.gle/Qpw9KzHHAgkXKeAg8",
+      "label": "申込フォーム"
+    },
     "note": ""
   },
   {
@@ -1504,11 +1516,11 @@
     "id": "pref-osaka-city-ib",
     "name": "大阪府立水都国際高等学校",
     "website": "https://osaka-city-ib.jp/",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 4,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "note": ""
   },
   {
     "id": "pref-sumiyoshi-b",
@@ -2404,11 +2416,11 @@
     "id": "priv-josei",
     "name": "ヴェリタス城星学園高等学校",
     "website": "http://www.josei.ed.jp/",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 1,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "note": ""
   },
   {
     "id": "priv-eishingakuen",
@@ -2434,11 +2446,11 @@
     "id": "priv-otemon-jh",
     "name": "追手門学院高等学校",
     "website": "https://www.otemon-jh.ed.jp",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 4,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "note": ""
   },
   {
     "id": "priv-otemon-js",
@@ -2771,7 +2783,15 @@
         "reservation": null,
         "confidence": "high",
         "source": "https://www.osk-ohtani.ed.jp/",
-        "evidence": "2/26 (土) ハルカスミニ説明会［12/26］ Thu 1/7 (木) ハルカスミニ説明会［1/7］ 中学入試イベント情報一覧 高校入試EVENTS デイリー個別相談 (高校入試広報部) 高校入試イベント情報一覧 受け継がれる大谷"
+        "evidence": "vents 入試イベント情報 中学入試EVENTS Thu 1/7 (木) ハルカスミニ説明会［1/7］ Sat 1/9 (土) ハルカスミニ説明会［1/9］ 中学入試イベント情報一覧 高校入試EVENTS デイリー個別相談 (高校入"
+      },
+      {
+        "date": "2027-01-09",
+        "label": "説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://www.osk-ohtani.ed.jp/",
+        "evidence": "hu 1/7 (木) ハルカスミニ説明会［1/7］ Sat 1/9 (土) ハルカスミニ説明会［1/9］ 中学入試イベント情報一覧 高校入試EVENTS デイリー個別相談 (高校入試広報部) 高校入試イベント情報一覧 受け継がれる大谷"
       }
     ],
     "apply": {
@@ -3118,21 +3138,21 @@
     "id": "priv-stnnj",
     "name": "四天王寺高等学校",
     "website": "https://www.shitennoji.ed.jp/stnnj/",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 4,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "note": ""
   },
   {
     "id": "priv-sgjh",
     "name": "四天王寺東高等学校",
     "website": "http://www.shitennojigakuen.ed.jp/sgjh/",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 2,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "note": ""
   },
   {
     "id": "priv-shuoh",
@@ -3290,11 +3310,11 @@
     "id": "priv-daisho",
     "name": "大商学園高等学校",
     "website": "http://www.daisho.ac.jp",
-    "reached": true,
-    "pages": 4,
+    "reached": false,
+    "pages": 0,
     "events": [],
     "apply": null,
-    "note": ""
+    "note": "取得できず（<urlopen error timed out>）"
   },
   {
     "id": "priv-hs-2",
@@ -3304,7 +3324,7 @@
     "pages": 0,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "note": "robots.txt で拒否"
   },
   {
     "id": "priv-takatsuki",
@@ -3362,11 +3382,11 @@
     "id": "priv-tokai-gyosei",
     "name": "東海大学付属大阪仰星高等学校",
     "website": "https://www.tokai-gyosei.ed.jp/",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 4,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "note": ""
   },
   {
     "id": "priv-kori-doshisha",
