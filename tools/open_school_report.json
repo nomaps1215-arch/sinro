@@ -2806,8 +2806,20 @@
     "website": "https://www.kaimei.ed.jp/",
     "reached": true,
     "pages": 4,
-    "events": [],
-    "apply": null,
+    "events": [
+      {
+        "date": "2027-01-30",
+        "label": "学校見学会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://kaimei.ed.jp/",
+        "evidence": "。 中高入試・イベント情報 2026-12-23 入試情報 １/30（土）開催｜「中学」学校見学会 2026-12-16 入試情報 １/23（土）開催｜「中学」授業見学会 2026-10-31 入試情報 「中学個別見学会」開催のお知らせ"
+      }
+    ],
+    "apply": {
+      "url": "https://mirai-compass.net/usr/kaimeij/event/evtIndex.jsf",
+      "label": "中学校イベント申込"
+    },
     "note": ""
   },
   {
@@ -3310,11 +3322,11 @@
     "id": "priv-daisho",
     "name": "大商学園高等学校",
     "website": "http://www.daisho.ac.jp",
-    "reached": false,
-    "pages": 0,
+    "reached": true,
+    "pages": 4,
     "events": [],
     "apply": null,
-    "note": "取得できず（<urlopen error timed out>）"
+    "note": ""
   },
   {
     "id": "priv-hs-2",
