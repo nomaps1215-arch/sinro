@@ -916,6 +916,14 @@
         "confidence": "high",
         "source": "https://fuse.ed.jp/",
         "evidence": "校説明会について 2026.12.21 学校見学会・説明会 令和９年1月1６日（土）学校説明会 【日時・場所】 令和９年1月1６日（土）大阪府立布施高等学校 視聴覚室 【内容】 ① 全体説明会（Googleフォームにて予約必要） 1回"
+      },
+      {
+        "date": "2028-01-22",
+        "label": "学校説明会",
+        "reservation": null,
+        "confidence": "high",
+        "source": "https://fuse.ed.jp/",
+        "evidence": "休校のお知らせ １月２２日 2022年01月18日 中学生 1/22（土）学校説明会時の部活動の有無について 2022年01月07日 中学生 1/22（土）学校説明会 受付終了 2021年11月18日 中学生 2021年11"
       }
     ],
     "apply": {
@@ -3491,7 +3499,7 @@
     "name": "羽衣学園高等学校",
     "website": "http://www.hagoromogakuen.ed.jp/",
     "reached": true,
-    "pages": 4,
+    "pages": 1,
     "events": [],
     "apply": null,
     "note": ""
