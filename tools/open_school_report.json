@@ -777,11 +777,11 @@
     "id": "pref-osaka-fukui",
     "name": "大阪府立福井高等学校",
     "website": "https://osaka-fukui.ed.jp/",
-    "reached": true,
-    "pages": 4,
+    "reached": false,
+    "pages": 0,
     "events": [],
     "apply": null,
-    "note": ""
+    "note": "取得できず（<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'osaka-fukui.ed.jp'. (_ssl.c:1035)>）"
   },
   {
     "id": "pref-settsu",
@@ -3499,7 +3499,7 @@
     "name": "羽衣学園高等学校",
     "website": "http://www.hagoromogakuen.ed.jp/",
     "reached": true,
-    "pages": 1,
+    "pages": 4,
     "events": [],
     "apply": null,
     "note": ""
